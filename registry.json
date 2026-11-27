@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "license": "GPL-3.0-only",
+  "updatedAt": "2026-11-27T11:44:00Z",
+  "mirrors": [
+    {
+      "id": "r2",
+      "name": "官方加速 (R2)",
+      "baseUrl": "https://resdw.qbhx123.top"
+    },
+    {
+      "id": "cnb",
+      "name": "国内直连 (CNB)",
+      "baseUrl": "https://cnb.cool/resdw/resdw-github-sync/-/git/raw/main"
+    },
+    {
+      "id": "github",
+      "name": "GitHub 官方",
+      "baseUrl": "https://raw.githubusercontent.com/qbhx224/resdw-registry/main"
+    }
+  ],
+  "smapi": {
+    "version": "4.5.2.0",
+    "minGameVersion": "1.6.15.3",
+    "changelog": "适配星露谷物语 1.6.15.3，包含性能优化与 v2 外部插件总线支持。",
+    "path": "smapi/smapi-core-4.5.2.0.zip",
+    "sizeBytes": 2066427,
+    "sha256": "f8dd05a926e930f94f7c4a120d0e0bbe86b5c7af48fb9f75d06886822d9ad8a4"
+  },
+  "sharedLib": {
+    "version": "2.0.0",
+    "path": "plugins/SDWModFixes.Shared-2.0.0.zip",
+    "sizeBytes": 2103,
+    "sha256": "eb8050c273ca97b11fd43c13b3c41e0899e7f22d53a7a0ceee20f5008fc064a3"
+  },
+  "plugins": [
+    {
+      "id": "TitleExitButton",
+      "name": "主界面退出按钮",
+      "version": "2.0.0",
+      "description": "在主界面右下角语言按钮上方加一个星露谷风格的退出按钮，点击即可安全关闭游戏并返回启动器。",
+      "targetModId": "",
+      "configEditor": "schema",
+      "hotReload": true,
+      "path": "plugins/TitleExitButton-2.0.0.zip",
+      "sizeBytes": 9994,
+      "sha256": "da448004366d9cee05b7178bbdfd4bf225f55c43d3497058d68974388c08e607"
+    },
+    {
+      "id": "FarmTypeManagerFix",
+      "name": "刷怪与采集点模组适配（FTM）",
+      "version": "2.0.0",
+      "description": "修复扩展地图里的怪物、矿石和采集点在手机端可能引发报错的问题。",
+      "targetModId": "Esca.FarmTypeManager",
+      "configEditor": "none",
+      "hotReload": false,
+      "path": "plugins/FarmTypeManagerFix-2.0.0.zip",
+      "sizeBytes": 4054,
+      "sha256": "63622c2cc15ad7d3f44109fcfb8ad7e86eb85055edae1158f982f81120dd1b15"
+    },
+    {
+      "id": "HeavyModPerfFix",
+      "name": "大型模组流畅优化",
+      "version": "2.0.0",
+      "description": "优化自动化机器与小地图村民图标的刷新节奏，减少安装大量模组时的卡顿掉帧。",
+      "targetModId": "",
+      "configEditor": "schema",
+      "hotReload": false,
+      "path": "plugins/HeavyModPerfFix-2.0.0.zip",
+      "sizeBytes": 9113,
+      "sha256": "899101366f2ee91b5e54fc1ac929478b9b168cf862f2fd27b224725413d4e3c5"
+    },
+    {
+      "id": "ScreenKeyOverlay",
+      "name": "屏幕快捷键",
+      "version": "2.0.0",
+      "description": "在游戏画面上显示可自定义的快捷按键，长按图标可拖动位置，方便手机点按打开模组菜单。",
+      "targetModId": "",
+      "configEditor": "screen_key_overlay",
+      "hotReload": true,
+      "path": "plugins/ScreenKeyOverlay-2.0.0.zip",
+      "sizeBytes": 19870,
+      "sha256": "33a07200716bec55bb3c53911c7335894f04d6396da1986fdc42f29cb5458079"
+    },
+    {
+      "id": "FashionSenseModFix",
+      "name": "时尚装扮模组适配（Fashion Sense）",
+      "version": "2.0.0",
+      "description": "修复自定义发型服饰装扮界面里应用按钮和滑动条在手机屏上错位点不到的问题。",
+      "targetModId": "PeacefulEnd.FashionSense",
+      "configEditor": "none",
+      "hotReload": false,
+      "path": "plugins/FashionSenseModFix-2.0.0.zip",
+      "sizeBytes": 3909,
+      "sha256": "79c4d3f9ec2b721f2419eb96366d139183cd8d9dc77f9f277ad7952951541947"
+    },
+    {
+      "id": "SveFix",
+      "name": "星露谷扩展适配（SVE）",
+      "version": "2.0.0",
+      "description": "修复星露谷扩展大地图在手机端传送后角色朝向错误和地图加载异常的问题。",
+      "targetModId": "FlashShifter.StardewValleyExpandedALL",
+      "configEditor": "none",
+      "hotReload": false,
+      "path": "plugins/SveFix-2.0.0.zip",
+      "sizeBytes": 4313,
+      "sha256": "fca480bbd60afceff7af4e588878441a59efb05cb8eac3fc3d822430b34fe717"
+    },
+    {
+      "id": "SmartSaveBackup",
+      "name": "智能即时存档与防损保护",
+      "version": "2.0.0",
+      "description": "白天随时保存独立进度，不会覆盖当天早上 6 点的主存档，大退重进更安心。",
+      "targetModId": "",
+      "configEditor": "schema",
+      "hotReload": true,
+      "path": "plugins/SmartSaveBackup-2.0.0.zip",
+      "sizeBytes": 17507,
+      "sha256": "53f806493660291e052b53cc6f2659e4ad6b675dbb51836fe1073b83b40442f4"
+    },
+    {
+      "id": "GenericConfigMenuModFix",
+      "name": "游戏内模组设置界面修复（GMCM）",
+      "version": "2.0.0",
+      "description": "修复游戏里打开模组设置菜单时层级错乱、按钮被遮挡点不到的问题。",
+      "targetModId": "spacechase0.GenericModConfigMenu",
+      "configEditor": "none",
+      "hotReload": false,
+      "path": "plugins/GenericConfigMenuModFix-2.0.0.zip",
+      "sizeBytes": 3481,
+      "sha256": "e695d320966ca2a7d11534164b3a8136d119339420c989cf07335add40d3cb50"
+    },
+    {
+      "id": "MenuAutoFit",
+      "name": "电脑端界面自动缩放",
+      "version": "2.0.0",
+      "description": "自动把超出手机屏幕的电脑版模组弹窗缩小居中，方便触控点击，不会被屏幕裁切。",
+      "targetModId": "",
+      "configEditor": "schema",
+      "hotReload": false,
+      "path": "plugins/MenuAutoFit-2.0.0.zip",
+      "sizeBytes": 12773,
+      "sha256": "2a07516147276207977e782ecb7ade4fcac803c21e66ff39118c7776a4013fe3"
+    },
+    {
+      "id": "SpaceCoreFix",
+      "name": "空间核心模组适配（SpaceCore）",
+      "version": "2.0.0",
+      "description": "修复空间核心前置模组在手机端容易报错闪退的问题，并加快启动与读档速度。",
+      "targetModId": "spacechase0.SpaceCore",
+      "configEditor": "none",
+      "hotReload": false,
+      "path": "plugins/SpaceCoreFix-2.0.0.zip",
+      "sizeBytes": 4028,
+      "sha256": "d065ab0240c2d8fbe390ee1b239b72370942077b335686218371cc89b3647eb1"
+    },
+    {
+      "id": "MobileCoopEnhancer",
+      "name": "联机大厅与局域网增强",
+      "version": "2.0.0",
+      "description": "解锁主界面「合作」按钮，支持自动搜索附近局域网房间、输入或粘贴地址直连好友、收藏常用房间、查看与复制房主地址，并提醒双方模组差异。",
+      "targetModId": "",
+      "configEditor": "schema",
+      "hotReload": true,
+      "path": "plugins/MobileCoopEnhancer-2.0.0.zip",
+      "sizeBytes": 40394,
+      "sha256": "6f6a23efc08866229c0f369c0767c077e5add45a64ddb3e07cf99569883565b4"
+    },
+    {
+      "id": "UnlockableBundlesModFix",
+      "name": "自定义献祭包模组适配",
+      "version": "2.0.0",
+      "description": "修复手机端打开自定义献祭包菜单后背包格子显示错乱的问题。",
+      "targetModId": "DeLiXx.UnlockableBundles",
+      "configEditor": "none",
+      "hotReload": false,
+      "path": "plugins/UnlockableBundlesModFix-2.0.0.zip",
+      "sizeBytes": 3952,
+      "sha256": "d229364bac882fb57bc0fa67ed9ec3bf6b6b79f4e81e1e92d62119df406a41dc"
+    }
+  ]
+}
