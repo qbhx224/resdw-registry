@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-11-27T12:14:11Z",
+  "updatedAt": "2026-11-27T13:28:09Z",
   "mirrors": [
     {
       "id": "r2",
@@ -133,14 +133,14 @@
     {
       "id": "MenuAutoFit",
       "name": "电脑端界面自动缩放",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "description": "自动把超出手机屏幕的电脑版模组弹窗缩小居中，方便触控点击，不会被屏幕裁切。",
       "targetModId": "",
       "configEditor": "schema",
       "hotReload": false,
-      "path": "plugins/MenuAutoFit-2.0.0.zip",
-      "sizeBytes": 12773,
-      "sha256": "2a07516147276207977e782ecb7ade4fcac803c21e66ff39118c7776a4013fe3"
+      "path": "plugins/MenuAutoFit-2.0.1.zip",
+      "sizeBytes": 13060,
+      "sha256": "4f85274ef4fda62f4607f64acc3ee07623ba82f74bc1839a9f0e2ca4687cbd81"
     },
     {
       "id": "SpaceCoreFix",
