@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-11-28T11:23:48Z",
+  "updatedAt": "2026-11-28T14:30:25Z",
   "mirrors": [
     {
       "id": "r2",
@@ -85,14 +85,14 @@
     {
       "id": "ScreenKeyOverlay",
       "name": "屏幕快捷键",
-      "version": "2.0.0",
-      "description": "在游戏画面上加一排可自定义的虚拟按键，方便手机按键盘快捷键打开模组菜单（比如 CJB）；长按开关图标就能拖动摆放位置。",
+      "version": "2.0.1",
+      "description": "在游戏画面上加一排可自定义的虚拟按键，方便手机按键盘快捷键打开模组菜单；支持在启动器扫描模组快捷键并在游戏内随 GMCM 改键实时同步。",
       "targetModId": "",
       "configEditor": "screen_key_overlay",
       "hotReload": true,
-      "path": "plugins/ScreenKeyOverlay-2.0.0.zip",
-      "sizeBytes": 20001,
-      "sha256": "430859fccf6738bb8b732146f4b1a2a3c8a234cc9fc88382cb87d83d3a9b6ee0"
+      "path": "plugins/ScreenKeyOverlay-2.0.1.zip",
+      "sizeBytes": 23060,
+      "sha256": "ca1eea502c9db3022819559a2c56e04d66646c2d20bd36b62609588e72f6ecd6"
     },
     {
       "id": "FashionSenseModFix",
@@ -145,14 +145,14 @@
     {
       "id": "GenericConfigMenuModFix",
       "name": "模组设置菜单修复（GMCM）",
-      "version": "2.0.0",
-      "description": "装了 GMCM 模组必开：修复游戏里打开模组配置菜单时，界面被遮挡或按钮点不到的问题。",
+      "version": "2.0.1",
+      "description": "装了 GMCM 模组必开：修复界面遮挡与按钮失灵，解除手机端隐藏快捷键的限制，并提供触屏选键面板可直接改键。",
       "targetModId": "spacechase0.GenericModConfigMenu",
       "configEditor": "none",
       "hotReload": false,
-      "path": "plugins/GenericConfigMenuModFix-2.0.0.zip",
-      "sizeBytes": 3484,
-      "sha256": "6f713ff00aafdcea02da2516e2a03e99660ac2055c4f2925c3767de68edb1638"
+      "path": "plugins/GenericConfigMenuModFix-2.0.1.zip",
+      "sizeBytes": 12363,
+      "sha256": "e9accf68b998e445218ece810ab979e3d5697071f371e2e2896364701725283c"
     },
     {
       "id": "UnlockableBundlesModFix",
