@@ -10,6 +10,7 @@ import hashlib
 import json
 import os
 import re
+import struct
 import zipfile
 from datetime import datetime, timezone
 from pathlib import Path
@@ -44,6 +45,76 @@ def extract_version_from_name(filename: str) -> str:
     return m.group(1) if m else "1.0.0"
 
 
+def read_pe_file_version(dll_bytes: bytes) -> tuple[int, int, int, int] | None:
+    """Read Windows PE VS_FIXEDFILEINFO FileVersion (major, minor, build, revision) without external deps."""
+    sig = b"\xbd\x04\xef\xfe"  # 0xFEEF04BD little-endian
+    offset = 0
+    while True:
+        idx = dll_bytes.find(sig, offset)
+        if idx < 0 or idx + 16 > len(dll_bytes):
+            return None
+        _, struc_ver, ms, ls = struct.unpack_from("<IIII", dll_bytes, idx)
+        # Standard VS_FIXEDFILEINFO dwStrucVersion is 0x00010000
+        if struc_ver == 0x00010000:
+            return (ms >> 16, ms & 0xFFFF, ls >> 16, ls & 0xFFFF)
+        offset = idx + 4
+
+
+def verify_smapi_zip(zip_path: Path, declared_version: str) -> None:
+    """Verify SMAPI core zip omits SkiaSharp.dll and embeds matching FileVersion in StardewModdingAPI.dll."""
+    smapi_dll_bytes = None
+    with zipfile.ZipFile(zip_path, "r") as zf:
+        for name in zf.namelist():
+            base = os.path.basename(name.replace("\\", "/").lstrip("/")).lower()
+            if base == "skiasharp.dll":
+                raise SystemExit(f"ERROR: {zip_path.name} must not contain SkiaSharp.dll (found '{name}')")
+            if base == "stardewmoddingapi.dll":
+                smapi_dll_bytes = zf.read(name)
+
+    if smapi_dll_bytes is None:
+        raise SystemExit(f"ERROR: {zip_path.name} does not contain StardewModdingAPI.dll")
+
+    pe_ver = read_pe_file_version(smapi_dll_bytes)
+    if pe_ver is None:
+        raise SystemExit(f"ERROR: Could not read PE FileVersion from StardewModdingAPI.dll inside {zip_path.name}")
+
+    expected = semver_key(declared_version)
+    actual_prefix = pe_ver[: len(expected)]
+    if actual_prefix != expected:
+        pe_str = ".".join(str(x) for x in pe_ver)
+        raise SystemExit(
+            f"ERROR: StardewModdingAPI.dll FileVersion ({pe_str}) in {zip_path.name} "
+            f"does not match declared SMAPI version ({declared_version})"
+        )
+
+
+def verify_shared_lib_zip(zip_path: Path, declared_version: str) -> None:
+    """Verify SDWModFixes.Shared.dll inside zip embeds a FileVersion matching declared_version."""
+    dll_bytes = None
+    with zipfile.ZipFile(zip_path, "r") as zf:
+        for name in zf.namelist():
+            base = os.path.basename(name.replace("\\", "/").lstrip("/")).lower()
+            if base == "sdwmodfixes.shared.dll":
+                dll_bytes = zf.read(name)
+                break
+
+    if dll_bytes is None:
+        raise SystemExit(f"ERROR: {zip_path.name} does not contain SDWModFixes.Shared.dll")
+
+    pe_ver = read_pe_file_version(dll_bytes)
+    if pe_ver is None:
+        raise SystemExit(f"ERROR: Could not read PE FileVersion from SDWModFixes.Shared.dll inside {zip_path.name}")
+
+    expected = semver_key(declared_version)
+    actual_prefix = pe_ver[: len(expected)]
+    if actual_prefix != expected:
+        pe_str = ".".join(str(x) for x in pe_ver)
+        raise SystemExit(
+            f"ERROR: SDWModFixes.Shared.dll FileVersion ({pe_str}) in {zip_path.name} "
+            f"does not match sharedLib.version ({declared_version})"
+        )
+
+
 def build_smapi_entry() -> dict | None:
     if not SMAPI_DIR.exists():
         return None
@@ -59,6 +130,7 @@ def build_smapi_entry() -> dict | None:
     # Pick highest version zip
     best = max(zips, key=lambda p: semver_key(extract_version_from_name(p.name)))
     version = str(meta.get("version") or extract_version_from_name(best.name))
+    verify_smapi_zip(best, version)
     return {
         "version": version,
         "minGameVersion": str(meta.get("minGameVersion") or "1.6.15.3"),
@@ -96,6 +168,7 @@ def build_plugins() -> tuple[dict | None, list[dict]]:
     for zip_path in sorted(PLUGINS_DIR.glob("*.zip")):
         if zip_path.name.lower().startswith("sdwmodfixes.shared"):
             ver = extract_version_from_name(zip_path.name)
+            verify_shared_lib_zip(zip_path, ver)
             candidate = {
                 "version": ver,
                 "path": f"plugins/{zip_path.name}",

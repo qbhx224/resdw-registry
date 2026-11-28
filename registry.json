@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-11-28T16:03:22Z",
+  "updatedAt": "2026-11-28T16:33:01Z",
   "mirrors": [
     {
       "id": "r2",
@@ -20,18 +20,18 @@
     }
   ],
   "smapi": {
-    "version": "4.5.2.0",
+    "version": "4.5.2.1",
     "minGameVersion": "1.6.15.3",
-    "changelog": "适配星露谷物语 1.6.15.3，包含核心性能优化、v2 外部插件总线、新存档默认日期框 110 及标题页版本信息自动避让模组按钮（不含冗余 SkiaSharp.dll）。",
-    "path": "smapi/smapi-core-4.5.2.0.zip",
-    "sizeBytes": 1487618,
-    "sha256": "d0a4209aef7534386fb582507462e4e4644d5fa8297783c6b446332c6edd913e"
+    "changelog": "适配星露谷物语 1.6.15.3：跳过 Game1.InitializeRunner 内部 FilesDir 迁移避免污染启动器数据、新增 Mod 重写缓存自动淘汰（14 天 / 64 MB 上限）、每日自动存档备份保留数降至 5 份，保留新存档默认日期框 110 及标题页版本信息自动避让模组按钮（不含冗余 SkiaSharp.dll）。",
+    "path": "smapi/smapi-core-4.5.2.1.zip",
+    "sizeBytes": 1490290,
+    "sha256": "82bb6cf082a478cbe2b01551842988d99c11acf91f1533fdb92e7727e89e4ca6"
   },
   "sharedLib": {
-    "version": "2.0.0",
-    "path": "plugins/SDWModFixes.Shared-2.0.0.zip",
-    "sizeBytes": 2103,
-    "sha256": "eb8050c273ca97b11fd43c13b3c41e0899e7f22d53a7a0ceee20f5008fc064a3"
+    "version": "2.0.1",
+    "path": "plugins/SDWModFixes.Shared-2.0.1.zip",
+    "sizeBytes": 2106,
+    "sha256": "dfefea94689dbcccd7787199f26cd295a12b693414c13b51919dad0bcb1baeac"
   },
   "plugins": [
     {
