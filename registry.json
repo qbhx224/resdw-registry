@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-11-28T14:30:43Z",
+  "updatedAt": "2026-11-28T16:03:07Z",
   "mirrors": [
     {
       "id": "r2",
@@ -22,10 +22,10 @@
   "smapi": {
     "version": "4.5.2.0",
     "minGameVersion": "1.6.15.3",
-    "changelog": "适配星露谷物语 1.6.15.3，包含核心性能优化、v2 外部插件总线支持，并移除冗余的 SkiaSharp.dll。",
+    "changelog": "适配星露谷物语 1.6.15.3，包含核心性能优化、v2 外部插件总线、新存档默认日期框 110 及标题页版本信息自动避让模组按钮（不含冗余 SkiaSharp.dll）。",
     "path": "smapi/smapi-core-4.5.2.0.zip",
-    "sizeBytes": 1486505,
-    "sha256": "28e8c506c4a8d5f8045c878feb7e7448fc1c616431d1e0dcf0791b8489a3dcbf"
+    "sizeBytes": 1487618,
+    "sha256": "d0a4209aef7534386fb582507462e4e4644d5fa8297783c6b446332c6edd913e"
   },
   "sharedLib": {
     "version": "2.0.0",
