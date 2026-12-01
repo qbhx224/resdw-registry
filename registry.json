@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-11-29T06:58:18Z",
+  "updatedAt": "2026-12-01T09:19:13Z",
   "mirrors": [
     {
       "id": "r2",
@@ -20,12 +20,12 @@
     }
   ],
   "smapi": {
-    "version": "4.5.2.2",
+    "version": "4.5.2.3",
     "minGameVersion": "1.6.15.3",
-    "changelog": "适配星露谷物语 1.6.15.3：优化游玩流畅度与稳定性，减少转屏异常与画面掉帧；支持启动器显示加载进度并在模组加载期间防止误触；降低后台日志开销，提升模组加载兼容性。",
-    "path": "smapi/smapi-core-4.5.2.2.zip",
-    "sizeBytes": 1492932,
-    "sha256": "cfd9a0e720126d6093c2c3ab8ec1789b77ae5063dc6eaa51177a1cf0532e4713"
+    "changelog": "适配星露谷物语 1.6.15.3：优化模组音频加载速度，跳过未变化的音频重复重载并将音频解析移至后台，减少游戏中卡顿，修复重载音频时误弹出加载遮罩的问题。",
+    "path": "smapi/smapi-core-4.5.2.3.zip",
+    "sizeBytes": 1496159,
+    "sha256": "b736e0a5b48876184047960a7340684c4f4a53f45e6ed1ac7de29965d05c5cd4"
   },
   "sharedLib": {
     "version": "2.0.1",
@@ -49,14 +49,14 @@
     {
       "id": "FarmTypeManagerFix",
       "name": "刷怪与采集修复（FTM）",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "description": "装了 FTM（常见于 SVE 等大扩展）建议开启：修复扩展地图里刷怪、矿石和采集点报错的问题，单人游玩时还能减轻怪物寻路卡顿。",
       "targetModId": "Esca.FarmTypeManager",
       "configEditor": "none",
       "hotReload": false,
-      "path": "plugins/FarmTypeManagerFix-2.0.0.zip",
-      "sizeBytes": 4102,
-      "sha256": "e14bdb9138bb955edabcc62292f3bc8738f2d1970e5b5a30d6e0b53b92ed70d2"
+      "path": "plugins/FarmTypeManagerFix-2.0.1.zip",
+      "sizeBytes": 4135,
+      "sha256": "acfe9d97845f0ce2ecb3131502b4b8168df0a0b1b55d08b492b96bc3cca238f2"
     },
     {
       "id": "MobileCoopEnhancer",
@@ -109,14 +109,14 @@
     {
       "id": "SveFix",
       "name": "星露谷扩展修复（SVE）",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "description": "装了 SVE 扩展模组建议开启：修复手机端进出扩展地图时，角色传送朝向不对或切图异常的问题。",
       "targetModId": "FlashShifter.StardewValleyExpandedALL",
       "configEditor": "none",
       "hotReload": false,
-      "path": "plugins/SveFix-2.0.0.zip",
-      "sizeBytes": 4333,
-      "sha256": "f1fd621c15cdf123f24dcb9f2ddb20d245a243f8a87cea780b75a74f0e276249"
+      "path": "plugins/SveFix-2.0.1.zip",
+      "sizeBytes": 4532,
+      "sha256": "d724b11158caf881a4256098d3845d05e1867cfcc2ce8d9a1bb7412d3f17b9ac"
     },
     {
       "id": "SmartSaveBackup",
