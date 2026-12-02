@@ -16,6 +16,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+LAUNCHER_DIR = ROOT / "launcher"
 SMAPI_DIR = ROOT / "smapi"
 PLUGINS_DIR = ROOT / "plugins"
 OUTPUT = ROOT / "registry.json"
@@ -113,6 +114,43 @@ def verify_shared_lib_zip(zip_path: Path, declared_version: str) -> None:
             f"ERROR: SDWModFixes.Shared.dll FileVersion ({pe_str}) in {zip_path.name} "
             f"does not match sharedLib.version ({declared_version})"
         )
+
+
+def build_launcher_entry() -> dict | None:
+    if not LAUNCHER_DIR.exists():
+        return None
+    meta_path = LAUNCHER_DIR / "meta.json"
+    meta: dict = {}
+    if meta_path.exists():
+        meta = json.loads(meta_path.read_text(encoding="utf-8"))
+
+    target_file = str(meta.get("file") or "").strip()
+    apk_path: Path | None = None
+    if target_file:
+        candidate = LAUNCHER_DIR / target_file
+        if not candidate.exists():
+            raise SystemExit(f"ERROR: launcher/meta.json references missing APK '{target_file}'")
+        apk_path = candidate
+    else:
+        apks = sorted(LAUNCHER_DIR.glob("*.apk"))
+        if not apks:
+            return None
+        apk_path = apks[-1]
+
+    version = str(meta.get("version") or "").strip()
+    if not version:
+        m = re.search(r"resdw-launcher-(.+)\.apk$", apk_path.name, re.IGNORECASE)
+        version = m.group(1) if m else "0.0.0"
+
+    return {
+        "version": version,
+        "versionCode": int(meta.get("versionCode") or 0),
+        "publishedAt": str(meta.get("publishedAt") or ""),
+        "changelog": str(meta.get("changelog") or ""),
+        "path": f"launcher/{apk_path.name}",
+        "sizeBytes": apk_path.stat().st_size,
+        "sha256": sha256_file(apk_path),
+    }
 
 
 def build_smapi_entry() -> dict | None:
@@ -213,6 +251,7 @@ def main() -> None:
     cnb_repo = os.environ.get("CNB_REPO_PATH", "resdw/resdw-github-sync").strip("/")
     gh_repo = os.environ.get("GITHUB_REPOSITORY", "qbhx224/resdw-registry").strip("/")
 
+    launcher = build_launcher_entry()
     smapi = build_smapi_entry()
     shared_lib, plugins = build_plugins()
 
@@ -225,13 +264,18 @@ def main() -> None:
             {"id": "cnb", "name": "国内直连 (CNB)", "baseUrl": f"https://cnb.cool/{cnb_repo}/-/git/raw/main"},
             {"id": "github", "name": "GitHub 官方", "baseUrl": f"https://raw.githubusercontent.com/{gh_repo}/main"},
         ],
+        "launcher": launcher,
         "smapi": smapi,
         "sharedLib": shared_lib,
         "plugins": plugins,
     }
 
     OUTPUT.write_text(json.dumps(registry, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Generated {OUTPUT.name}: smapi={smapi['version'] if smapi else 'none'}, sharedLib={shared_lib['version'] if shared_lib else 'none'}, plugins={len(plugins)}")
+    print(
+        f"Generated {OUTPUT.name}: launcher={launcher['version'] if launcher else 'none'}, "
+        f"smapi={smapi['version'] if smapi else 'none'}, "
+        f"sharedLib={shared_lib['version'] if shared_lib else 'none'}, plugins={len(plugins)}"
+    )
 
 
 if __name__ == "__main__":

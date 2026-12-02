@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-12-01T09:19:29Z",
+  "updatedAt": "2026-12-02T04:35:21Z",
   "mirrors": [
     {
       "id": "r2",
@@ -19,13 +19,22 @@
       "baseUrl": "https://raw.githubusercontent.com/qbhx224/resdw-registry/main"
     }
   ],
+  "launcher": {
+    "version": "0.9.0-beta.1",
+    "versionCode": 100,
+    "publishedAt": "2026-12-02",
+    "changelog": "• 全新双进程架构与自适应界面：启动器与游戏分进程运行，不占游戏内存；支持深浅色与动态取色，适配手机与平板。\n• 一键部署游戏与 SMAPI：自动识别《星露谷物语》1.6.15.3+ 本体，内置 CNB / R2 / GitHub 三线路一键安装更新 SMAPI 核心。\n• 模组与方案管理：支持从 QQ/微信/文件管理器直接分享 .zip / .7z 导入模组；支持多套模组方案、批量启停、编辑配置与缺失依赖提醒。\n• 存档管理与备份恢复：支持存档导入导出、绑定方案启动，以及模组与存档一键备份和随时还原。\n• 兼容性补丁与虚拟按键：内置在线补丁商店（SVE/FTM/虚拟按键等）与可视化参数配置。\n• 日志排障与测试诊断包：内置中文报错解读、AI 诊断及一键导出脱敏诊断包。\n• 应用内检查更新：支持三线路检测新版本、校验下载并直接覆盖安装。",
+    "path": "launcher/resdw-launcher-0.9.0-beta.1.apk",
+    "sizeBytes": 40615664,
+    "sha256": "2bb8594bfb3b92950fffe8e70670e3c06f0e5effa7ea088b2c7d28c0f22d4d82"
+  },
   "smapi": {
     "version": "4.5.2.3",
     "minGameVersion": "1.6.15.3",
-    "changelog": "适配星露谷物语 1.6.15.3：优化模组音频加载速度，跳过未变化的音频重复重载并将音频解析移至后台，减少游戏中卡顿，修复重载音频时误弹出加载遮罩的问题。",
+    "changelog": "适配星露谷物语 1.6.15.3：优化模组音频加载速度，跳过未变化的音频重复重载并将音频解析移至后台，减少游戏中卡顿；修复重载音频时误弹出加载遮罩的问题；兼容带测试后缀（如 -beta.1）的启动器版本号。",
     "path": "smapi/smapi-core-4.5.2.3.zip",
-    "sizeBytes": 1496159,
-    "sha256": "b736e0a5b48876184047960a7340684c4f4a53f45e6ed1ac7de29965d05c5cd4"
+    "sizeBytes": 1496571,
+    "sha256": "cfb3c6f93430b0748cc9768fe094389e1cef858d7eb71a7e95549c8e6701ec31"
   },
   "sharedLib": {
     "version": "2.0.1",

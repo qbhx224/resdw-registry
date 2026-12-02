@@ -5,6 +5,7 @@ on:
     branches:
       - main
     paths:
+      - 'launcher/**'
       - 'smapi/**'
       - 'plugins/**'
       - 'scripts/**'
@@ -61,6 +62,12 @@ jobs:
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
         run: |
           ENDPOINT="https://${R2_ACCOUNT_ID}.r2.cloudflarestorage.com"
+          if [ -d "launcher" ]; then
+            aws s3 sync launcher/ "s3://${R2_BUCKET}/launcher/" \
+              --endpoint-url "${ENDPOINT}" \
+              --delete \
+              --cache-control "public, max-age=31536000, immutable"
+          fi
           aws s3 sync smapi/ "s3://${R2_BUCKET}/smapi/" \
             --endpoint-url "${ENDPOINT}" \
             --delete \
