@@ -1,5 +1,5 @@
 {
   "version": "4.5.2.3",
   "minGameVersion": "1.6.15.3",
-  "changelog": "适配星露谷物语 1.6.15.3：优化模组音频加载速度，跳过未变化的音频重复重载并将音频解析移至后台，减少游戏中卡顿；修复重载音频时误弹出加载遮罩的问题；兼容带测试后缀（如 -beta.1）的启动器版本号。"
+  "changelog": "适配星露谷物语 1.6.15.3：修复音频桥接方法访问权限与 IL 调用指令（解决 UI Info Suite 2 / 手机版UI2 启动报 MethodAccessException）；新增 SkiaSharp 2.x 表面创建桥接（保留 16KB 页对齐并兼容易谷 EasyValley 等模组）；修复 LetterViewerMenu / KeyEventHandler 重写目标可见性；优化模组音频加载并兼容带测试后缀的启动器版本号。"
 }
