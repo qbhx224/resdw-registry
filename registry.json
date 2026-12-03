@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-12-02T15:54:36Z",
+  "updatedAt": "2026-12-03T08:04:30Z",
   "mirrors": [
     {
       "id": "r2",
@@ -29,12 +29,12 @@
     "sha256": "a8b8f58462646038c032aeb2437e6cc662b97618f7abb0c13085aff6a9d655b0"
   },
   "smapi": {
-    "version": "4.5.2.3",
+    "version": "4.5.2.4",
     "minGameVersion": "1.6.15.3",
-    "changelog": "适配星露谷物语 1.6.15.3：修复音频桥接方法访问权限与 IL 调用指令（解决 UI Info Suite 2 / 手机版UI2 启动报 MethodAccessException）；新增 SkiaSharp 2.x 表面创建桥接（保留 16KB 页对齐并兼容易谷 EasyValley 等模组）；修复 LetterViewerMenu / KeyEventHandler 重写目标可见性；优化模组音频加载并兼容带测试后缀的启动器版本号。",
-    "path": "smapi/smapi-core-4.5.2.3.zip",
-    "sizeBytes": 1490690,
-    "sha256": "5d7b5d453802d6f1d17b8755f97441805a88e24cb03f58ec439b6fb3c0ca1dfb"
+    "changelog": "适配星露谷物语 1.6.15.3：修复音频声道主动回收与 MonoGame 后台音频线程并发竞态导致的播放音效 NullReferenceException（如 shiny4）；保留 16KB 页对齐与 SkiaSharp 2.x 桥接、音频加载优化及测试版启动器版本号兼容。",
+    "path": "smapi/smapi-core-4.5.2.4.zip",
+    "sizeBytes": 1476871,
+    "sha256": "c91138889b4476a6190e2f27833f69ebb276d111b41114bda9fcec10d6cbe25c"
   },
   "sharedLib": {
     "version": "2.0.1",
@@ -196,8 +196,8 @@
       "configEditor": "none",
       "hotReload": false,
       "path": "plugins/HarvestWithScytheFix-2.0.0.zip",
-      "sizeBytes": 7462,
-      "sha256": "652a8db7f980d68b227030b779dda618d0a9268d3a8a6a4a1a39482b330b6482"
+      "sizeBytes": 7546,
+      "sha256": "09a4005f0a3a085e21a8ad7d36f42995ea5598badc4c7f7e3fe98fb250e842bf"
     }
   ]
 }

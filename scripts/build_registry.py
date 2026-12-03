@@ -180,12 +180,16 @@ def build_smapi_entry() -> dict | None:
 
 
 def inspect_plugin_zip(zip_path: Path) -> tuple[str | None, dict]:
-    """Return (plugin_id, info_dict) from inside a plugin zip."""
+    """Return (plugin_id, info_dict) from inside a plugin zip and enforce <pluginId>/ wrapper dir."""
     plugin_id = None
     info: dict = {}
+    file_entries: list[str] = []
     with zipfile.ZipFile(zip_path, "r") as zf:
         for name in zf.namelist():
             norm = name.replace("\\", "/").lstrip("/")
+            if not norm or norm.endswith("/"):
+                continue
+            file_entries.append(norm)
             base = os.path.basename(norm)
             if base.lower() == "info.json":
                 try:
@@ -194,6 +198,15 @@ def inspect_plugin_zip(zip_path: Path) -> tuple[str | None, dict]:
                     info = {}
             elif base.lower().endswith(".dll") and base.lower() != "sdwmodfixes.shared.dll":
                 plugin_id = base[:-4]
+
+    if plugin_id:
+        expected_prefix = f"{plugin_id.lower()}/"
+        bad = [p for p in file_entries if not p.lower().startswith(expected_prefix)]
+        if bad:
+            raise SystemExit(
+                f"ERROR: {zip_path.name} must wrap all plugin files inside '{plugin_id}/' "
+                f"(invalid entries: {', '.join(bad[:5])})"
+            )
     return plugin_id, info
 
 
