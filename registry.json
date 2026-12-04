@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-12-03T08:05:04Z",
+  "updatedAt": "2026-12-04T12:55:31Z",
   "mirrors": [
     {
       "id": "r2",
@@ -20,29 +20,65 @@
     }
   ],
   "launcher": {
-    "version": "0.9.0-beta.2",
-    "versionCode": 101,
-    "publishedAt": "2026-12-02",
-    "changelog": "• 修复更新或重装 SMAPI 核心时误删 SkiaSharp.dll 导致 StardewUI 等模组无法加载的问题，已受影响的设备将自动补全。\n• 修复游戏仍在后台运行时点击「开始游戏」误报「请先退出游戏后再更新 SMAPI」的问题：未切换方案时直接切回前台游戏，切换方案时给出明确提示。\n• 优化错误提示弹窗，去掉冗余的技术报错前缀，提示更清晰易读。\n• 修复非 UTF-8（GBK/GB18030）编码的汉化模组 manifest.json 被误判为「损坏」及中文显示乱码的问题。\n• 提示：更新后建议前往「SMAPI」页面重新安装一次 4.5.2.3 核心（修复 UI Info Suite 2 与易谷兼容），有需要可在补丁列表安装新增的「镰刀收割修复」。",
-    "path": "launcher/resdw-launcher-0.9.0-beta.2.apk",
-    "sizeBytes": 40759024,
-    "sha256": "a8b8f58462646038c032aeb2437e6cc662b97618f7abb0c13085aff6a9d655b0"
+    "version": "0.9.0-beta.3",
+    "versionCode": 102,
+    "publishedAt": "2026-12-04",
+    "changelog": "• 新增在线 Mod 兼容性检查（支持断网离线兜底与热更）：模组页自动标出已知不兼容或缺少配套补丁的模组，展开即可一键禁用模组、一键安装或开启对应兼容性补丁；启动前对高危强退模组（如 Bigger Backpack）弹出确认提醒，支持一键禁用并启动。\n• 屏幕快捷键全面联动升级：模组方案与按键方案自动一对一关联（新建/切换/重命名/删除同步联动），卸载或关闭模组自动清理对应按键；扫描出的模组快捷键支持点选切换增删与一键全部添加/移除；横屏编辑器支持拖动总开关整体平移且撞边不变形；新增「按下快捷键后自动收起」开关并默认启用「进游戏默认隐藏」。\n• 模组列表新增内容包框架徽章（AT / CP / FS 等），优化关于页更新日志版本匹配与底部悬浮提示层级。\n• 将游戏内性能悬浮条（FPS / 内存监控）移至屏幕顶部居中，彻底避开右上角剧情跳过按钮与所有关闭/返回按钮。\n• 提示：更新后建议前往「SMAPI」页升级至 4.5.2.5 核心，并在「兼容性补丁」刷新更新/安装新增补丁（推荐开启「Mod 界面触控与键盘适配」）。",
+    "path": "launcher/resdw-launcher-0.9.0-beta.3.apk",
+    "sizeBytes": 40795965,
+    "sha256": "22cb2f95b6f9f4cc4ddc4fcfdd0273ca47d5e2fe4131abcd0151dda7e73f1d7c"
   },
   "smapi": {
-    "version": "4.5.2.4",
+    "version": "4.5.2.5",
     "minGameVersion": "1.6.15.3",
-    "changelog": "适配星露谷物语 1.6.15.3：修复音频声道主动回收与 MonoGame 后台音频线程并发竞态导致的播放音效 NullReferenceException（如 shiny4）；保留 16KB 页对齐与 SkiaSharp 2.x 桥接、音频加载优化及测试版启动器版本号兼容。",
-    "path": "smapi/smapi-core-4.5.2.4.zip",
-    "sizeBytes": 1476871,
-    "sha256": "c91138889b4476a6190e2f27833f69ebb276d111b41114bda9fcec10d6cbe25c"
+    "changelog": "适配星露谷物语 1.6.15.3：补齐官方 Nexus 版 SpaceCore 1.28.4 存档序列化支持；新增衣柜分页（修复 Furniture Framework）、音频流构造重映射（修复 Tractor Mod）及 Mono 非公有字段访问桥接（修复 LookupAnything 等模组报 FieldAccessException）；保留音频声道回收修复与 SkiaSharp 2.x 桥接。",
+    "path": "smapi/smapi-core-4.5.2.5.zip",
+    "sizeBytes": 1480979,
+    "sha256": "b3260208e6069ca711e6bdd6d89ed188e2b4fe042020913b7a2e246f3e5f790b"
   },
   "sharedLib": {
-    "version": "2.0.1",
-    "path": "plugins/SDWModFixes.Shared-2.0.1.zip",
-    "sizeBytes": 2106,
-    "sha256": "dfefea94689dbcccd7787199f26cd295a12b693414c13b51919dad0bcb1baeac"
+    "version": "2.0.2",
+    "path": "plugins/SDWModFixes.Shared-2.0.2.zip",
+    "sizeBytes": 2205,
+    "sha256": "3502e794450226da4f1cfee35a4b9bfb734f1feddc3d48e0d1632c2399d76569"
   },
   "plugins": [
+    {
+      "id": "CjbItemSpawnerFix",
+      "name": "CJB 物品生成手机适配",
+      "version": "1.0.0",
+      "description": "手机上打开 CJB 物品生成器时显示完整的 36 格物品栏，修正翻页箭头和搜索键盘，并支持在物品栏上下滑动翻页。",
+      "targetModId": "CJBok.ItemSpawner",
+      "configEditor": "none",
+      "hotReload": false,
+      "path": "plugins/CjbItemSpawnerFix-1.0.0.zip",
+      "sizeBytes": 9311,
+      "sha256": "8c7575adf47517875fffb7a851518587738430f05cac3f6d973df6c5da5c1e32"
+    },
+    {
+      "id": "LookupAnythingFix",
+      "name": "LookupAnything 手机适配",
+      "version": "1.0.0",
+      "description": "修正 LookupAnything 模组的手机搜索键盘和页面裁剪，支持上下滑动、按查询键后点选目标，以及在地图上原地长按查询。",
+      "targetModId": "Pathoschild.LookupAnything",
+      "configEditor": "schema",
+      "hotReload": false,
+      "path": "plugins/LookupAnythingFix-1.0.0.zip",
+      "sizeBytes": 13974,
+      "sha256": "b38549013dc123ba4a4ecefe4884e44e72264a2138a75f57fa3d2f0903a07088"
+    },
+    {
+      "id": "MobileModUiFix",
+      "name": "Mod 界面触控与键盘适配",
+      "version": "1.1.0",
+      "description": "为第三方模组的搜索框和命名框补全软键盘，为缺少返回按钮的界面补上原生按钮，并放大剧情跳过按钮。",
+      "targetModId": "",
+      "configEditor": "schema",
+      "hotReload": false,
+      "path": "plugins/MobileModUiFix-1.1.0.zip",
+      "sizeBytes": 16959,
+      "sha256": "f495284cc834e8cfaea0d27b8e7abac2c670f7a9923b8c7581472b48c53c6239"
+    },
     {
       "id": "TitleExitButton",
       "name": "主界面退出按钮",
@@ -82,50 +118,50 @@
     {
       "id": "SpaceCoreFix",
       "name": "太空核心修复（SpaceCore）",
-      "version": "2.0.0",
-      "description": "装了 SpaceCore 前置模组必开：修复它在手机上容易报错闪退的问题，还能加快启动和读档速度。",
+      "version": "2.1.0",
+      "description": "原生兼容 Nexus 官方原版 SpaceCore，也支持 NRT 改版。修复安卓版补丁加载、存档序列化和技能增益兼容问题。",
       "targetModId": "spacechase0.SpaceCore",
       "configEditor": "none",
       "hotReload": false,
-      "path": "plugins/SpaceCoreFix-2.0.0.zip",
-      "sizeBytes": 4029,
-      "sha256": "22d011c655e8228a855cf35502ba06bcbafc798d68e39fe3c6ca62e3d0af1118"
+      "path": "plugins/SpaceCoreFix-2.1.0.zip",
+      "sizeBytes": 9533,
+      "sha256": "b1132e5cc5b884406a87632483c6803186325b819d1f9760ebf240332c1b7302"
     },
     {
       "id": "ScreenKeyOverlay",
       "name": "屏幕快捷键",
-      "version": "2.0.1",
+      "version": "2.1.0",
       "description": "在游戏画面上加一排可自定义的虚拟按键，方便手机按键盘快捷键打开模组菜单；支持在启动器扫描模组快捷键并在游戏内随 GMCM 改键实时同步。",
       "targetModId": "",
       "configEditor": "screen_key_overlay",
       "hotReload": true,
-      "path": "plugins/ScreenKeyOverlay-2.0.1.zip",
-      "sizeBytes": 23060,
-      "sha256": "ca1eea502c9db3022819559a2c56e04d66646c2d20bd36b62609588e72f6ecd6"
+      "path": "plugins/ScreenKeyOverlay-2.1.0.zip",
+      "sizeBytes": 23534,
+      "sha256": "d18329a1a0ccbbb292c739b544ada1803a1f4aeb2e93d39a7479e7835b67115b"
     },
     {
       "id": "FashionSenseModFix",
       "name": "时尚装扮界面修复（Fashion Sense）",
-      "version": "2.0.0",
-      "description": "装了 Fashion Sense 换装模组必开：修复手机端换发型、换衣服界面按钮失效和滑块数字歪掉的问题。",
+      "version": "2.0.2",
+      "description": "装了 Fashion Sense 换装模组必开：修复手机端换发型、换衣服界面按钮失效和滑块数字歪掉的问题，输入套装名称后立即刷新确定按钮，点击右上角关闭可返回套装列表。",
       "targetModId": "PeacefulEnd.FashionSense",
       "configEditor": "none",
       "hotReload": false,
-      "path": "plugins/FashionSenseModFix-2.0.0.zip",
-      "sizeBytes": 3901,
-      "sha256": "50560dab652b4346a44e2eadad7cc8e9a726bcc09c89da7a9a03e70266d09c45"
+      "path": "plugins/FashionSenseModFix-2.0.2.zip",
+      "sizeBytes": 5385,
+      "sha256": "0261e452e05c0c36acb331abfd469f22e3cf7e654747c8b7bde8bb8e2545c367"
     },
     {
       "id": "SveFix",
       "name": "星露谷扩展修复（SVE）",
-      "version": "2.0.1",
-      "description": "装了 SVE 扩展模组建议开启：修复手机端进出扩展地图时，角色传送朝向不对或切图异常的问题。",
+      "version": "2.0.2",
+      "description": "装了 SVE 扩展模组建议开启：修复手机端进出扩展地图时，角色传送朝向不对或切图异常的问题，并修复铁匠铺环境音效尚未初始化时反复出现的空引用报错。",
       "targetModId": "FlashShifter.StardewValleyExpandedALL",
       "configEditor": "none",
       "hotReload": false,
-      "path": "plugins/SveFix-2.0.1.zip",
-      "sizeBytes": 4532,
-      "sha256": "d724b11158caf881a4256098d3845d05e1867cfcc2ce8d9a1bb7412d3f17b9ac"
+      "path": "plugins/SveFix-2.0.2.zip",
+      "sizeBytes": 6286,
+      "sha256": "7ed88ba4cda11e323e8adbefbb5ee74a6a13e4772fd9e15936b33ab71019fac9"
     },
     {
       "id": "SmartSaveBackup",
@@ -142,14 +178,14 @@
     {
       "id": "MenuAutoFit",
       "name": "模组界面自动缩放",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "description": "很多电脑模组的窗口在手机上太大、按钮点不到，这个插件会自动把超出的弹窗缩进屏幕中间，方便触屏点击。",
       "targetModId": "",
       "configEditor": "schema",
       "hotReload": false,
-      "path": "plugins/MenuAutoFit-2.0.1.zip",
-      "sizeBytes": 13121,
-      "sha256": "fb618dac758edc400def605ad9c08943b4dc6b03756bd409c07d9d3fe0cc9b28"
+      "path": "plugins/MenuAutoFit-2.0.2.zip",
+      "sizeBytes": 14306,
+      "sha256": "3adb9dd968747bccbf514a8b6674036205660a271229eae76c51debff9f797f1"
     },
     {
       "id": "GenericConfigMenuModFix",
@@ -199,5 +235,13 @@
       "sizeBytes": 7546,
       "sha256": "09a4005f0a3a085e21a8ad7d36f42995ea5598badc4c7f7e3fe98fb250e842bf"
     }
-  ]
+  ],
+  "compat": {
+    "version": "2026.12.04.1",
+    "updatedAt": "2026-12-04T11:10:00Z",
+    "ruleCount": 44,
+    "path": "compat/mod-compat.json",
+    "sizeBytes": 17776,
+    "sha256": "7c293d3336de143c6bd14d8a999fb5e984c82fb70fde96ff58ea56caeea7fffc"
+  }
 }

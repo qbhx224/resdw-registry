@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parent.parent
 LAUNCHER_DIR = ROOT / "launcher"
 SMAPI_DIR = ROOT / "smapi"
 PLUGINS_DIR = ROOT / "plugins"
+COMPAT_DIR = ROOT / "compat"
 OUTPUT = ROOT / "registry.json"
 
 
@@ -259,6 +260,37 @@ def build_plugins() -> tuple[dict | None, list[dict]]:
     return shared_lib, ordered
 
 
+def build_compat_entry() -> dict | None:
+    path = COMPAT_DIR / "mod-compat.json"
+    if not path.exists():
+        return None
+
+    try:
+        contents = path.read_bytes()
+        data = json.loads(contents)
+    except (OSError, UnicodeError, json.JSONDecodeError) as error:
+        raise SystemExit(f"ERROR: Invalid compat/mod-compat.json: {error}") from error
+
+    if (
+        not isinstance(data, dict)
+        or type(data.get("schemaVersion")) is not int
+        or data["schemaVersion"] != 1
+        or not isinstance(data.get("version"), str)
+        or not data["version"].strip()
+        or not isinstance(data.get("rules"), list)
+    ):
+        raise SystemExit("ERROR: compat/mod-compat.json requires schemaVersion 1, a version, and a rules array")
+
+    return {
+        "version": data["version"],
+        "updatedAt": data.get("updatedAt", ""),
+        "ruleCount": len(data["rules"]),
+        "path": "compat/mod-compat.json",
+        "sizeBytes": len(contents),
+        "sha256": hashlib.sha256(contents).hexdigest(),
+    }
+
+
 def main() -> None:
     r2_base = os.environ.get("R2_PUBLIC_BASE_URL", "https://resdw.qbhx123.top").rstrip("/")
     cnb_repo = os.environ.get("CNB_REPO_PATH", "resdw/resdw-github-sync").strip("/")
@@ -267,6 +299,7 @@ def main() -> None:
     launcher = build_launcher_entry()
     smapi = build_smapi_entry()
     shared_lib, plugins = build_plugins()
+    compat = build_compat_entry()
 
     registry = {
         "schemaVersion": 1,
@@ -282,12 +315,15 @@ def main() -> None:
         "sharedLib": shared_lib,
         "plugins": plugins,
     }
+    if compat is not None:
+        registry["compat"] = compat
 
     OUTPUT.write_text(json.dumps(registry, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(
         f"Generated {OUTPUT.name}: launcher={launcher['version'] if launcher else 'none'}, "
         f"smapi={smapi['version'] if smapi else 'none'}, "
-        f"sharedLib={shared_lib['version'] if shared_lib else 'none'}, plugins={len(plugins)}"
+        f"sharedLib={shared_lib['version'] if shared_lib else 'none'}, plugins={len(plugins)}, "
+        f"compat={compat['version'] if compat else 'none'}"
     )
 
 

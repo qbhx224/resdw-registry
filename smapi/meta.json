@@ -1,5 +1,5 @@
 {
-  "version": "4.5.2.4",
+  "version": "4.5.2.5",
   "minGameVersion": "1.6.15.3",
-  "changelog": "适配星露谷物语 1.6.15.3：修复音频声道主动回收与 MonoGame 后台音频线程并发竞态导致的播放音效 NullReferenceException（如 shiny4）；保留 16KB 页对齐与 SkiaSharp 2.x 桥接、音频加载优化及测试版启动器版本号兼容。"
+  "changelog": "适配星露谷物语 1.6.15.3：补齐官方 Nexus 版 SpaceCore 1.28.4 存档序列化支持；新增衣柜分页（修复 Furniture Framework）、音频流构造重映射（修复 Tractor Mod）及 Mono 非公有字段访问桥接（修复 LookupAnything 等模组报 FieldAccessException）；保留音频声道回收修复与 SkiaSharp 2.x 桥接。"
 }
