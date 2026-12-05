@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026.12.04.1",
-  "updatedAt": "2026-12-04T11:10:00Z",
+  "version": "2026.12.05.1",
+  "updatedAt": "2026-12-05T09:50:00Z",
   "rules": [
     {
       "modId": "spacechase0.BiggerBackpack",
@@ -63,6 +63,7 @@
       "minSmapiVersion": "4.5.2.5",
       "minModVersion": "",
       "maxModVersion": "",
+      "testedMaxVersion": "1.28.4",
       "recommendedPlugins": [
         "SpaceCoreFix"
       ],
@@ -93,6 +94,7 @@
       "minSmapiVersion": "",
       "minModVersion": "",
       "maxModVersion": "",
+      "testedMaxVersion": "1.26.1",
       "recommendedPlugins": [
         "FarmTypeManagerFix"
       ],
@@ -108,6 +110,7 @@
       "minSmapiVersion": "",
       "minModVersion": "",
       "maxModVersion": "",
+      "testedMaxVersion": "7.5.0",
       "recommendedPlugins": [
         "HarvestWithScytheFix"
       ],
@@ -123,6 +126,7 @@
       "minSmapiVersion": "",
       "minModVersion": "",
       "maxModVersion": "",
+      "testedMaxVersion": "1.16.0",
       "recommendedPlugins": [
         "GenericConfigMenuModFix"
       ],
@@ -138,6 +142,7 @@
       "minSmapiVersion": "",
       "minModVersion": "",
       "maxModVersion": "",
+      "testedMaxVersion": "7.6.0",
       "recommendedPlugins": [
         "FashionSenseModFix",
         "MobileModUiFix"
@@ -156,6 +161,7 @@
       "minSmapiVersion": "",
       "minModVersion": "",
       "maxModVersion": "",
+      "testedMaxVersion": "4.3.1",
       "recommendedPlugins": [
         "UnlockableBundlesModFix"
       ],
@@ -171,6 +177,7 @@
       "minSmapiVersion": "",
       "minModVersion": "",
       "maxModVersion": "",
+      "testedMaxVersion": "2.5.6",
       "recommendedPlugins": [
         "CjbItemSpawnerFix"
       ],
@@ -186,11 +193,12 @@
       "minSmapiVersion": "4.5.2.5",
       "minModVersion": "",
       "maxModVersion": "",
+      "testedMaxVersion": "1.55.0",
       "recommendedPlugins": [
         "LookupAnythingFix"
       ],
       "title": "需要更新核心并开启补丁",
-      "reason": "万能查询的部分游戏字段访问、搜索键盘和菜单裁剪需要安卓适配。",
+      "reason": "LookupAnything 的部分游戏字段访问、搜索键盘和菜单裁剪需要安卓适配。",
       "suggestion": "请升级 SMAPI，并安装或启用下列兼容性补丁。"
     },
     {
@@ -361,6 +369,7 @@
       "minSmapiVersion": "",
       "minModVersion": "",
       "maxModVersion": "",
+      "testedMaxVersion": "1.42.0",
       "recommendedPlugins": [],
       "title": "已实测兼容",
       "reason": "已在安卓环境实测。",

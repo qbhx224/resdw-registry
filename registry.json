@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-12-04T13:04:03Z",
+  "updatedAt": "2026-12-05T10:12:17Z",
   "mirrors": [
     {
       "id": "r2",
@@ -20,21 +20,21 @@
     }
   ],
   "launcher": {
-    "version": "0.9.0-beta.3",
-    "versionCode": 102,
-    "publishedAt": "2026-12-04",
-    "changelog": "• 新增在线 Mod 兼容性检查（支持断网离线兜底与热更）：模组页自动标出已知不兼容或缺少配套补丁的模组，展开即可一键禁用模组、一键安装或开启对应兼容性补丁；启动前对高危强退模组（如 Bigger Backpack）弹出确认提醒，支持一键禁用并启动。\n• 屏幕快捷键全面联动升级：模组方案与按键方案自动一对一关联（新建/切换/重命名/删除同步联动），卸载或关闭模组自动清理对应按键；扫描出的模组快捷键支持点选切换增删与一键全部添加/移除；横屏编辑器支持拖动总开关整体平移且撞边不变形；新增「按下快捷键后自动收起」开关并默认启用「进游戏默认隐藏」。\n• 模组列表新增内容包框架徽章（AT / CP / FS 等），优化关于页更新日志版本匹配与底部悬浮提示层级。\n• 将游戏内性能悬浮条（FPS / 内存监控）移至屏幕顶部居中，彻底避开右上角剧情跳过按钮与所有关闭/返回按钮。\n• 提示：更新后建议前往「SMAPI」页升级至 4.5.2.5 核心，并在「兼容性补丁」刷新更新/安装新增补丁（推荐开启「Mod 界面触控与键盘适配」）。",
-    "path": "launcher/resdw-launcher-0.9.0-beta.3.apk",
-    "sizeBytes": 40795965,
-    "sha256": "22cb2f95b6f9f4cc4ddc4fcfdd0273ca47d5e2fe4131abcd0151dda7e73f1d7c"
+    "version": "0.9.0-beta.4",
+    "versionCode": 103,
+    "publishedAt": "2026-12-05",
+    "changelog": "• 自动检测 Mod 更新：打开启动器会自动检查已装 Mod 是否有新版，首页直接展示提醒，不用一个个手动去查；展开可更新的 Mod 可一键前往下载页，也能选择「这次不更新」或「忽略更新」（随时可恢复提醒）。\n• Mod 新版适配提醒：为已验证适配的常用 Mod 记录已测版本；如果 Mod 推出尚未在手机上测试的新版，更新前和安装后都会给出温和提示，避免贸然升级遇到闪退或界面异常。\n• Mod 管理页排版更顺手：统一「Mod 管理」标题大小与右上角加号按钮样式，展开卡片后的操作栏更精简紧凑。\n• 提示：升级后建议前往「SMAPI」页更新至 4.5.2.6 核心（明显减轻发热与卡顿），并在「兼容性补丁」刷新更新「重型模组优化」2.1.0（降低长时间游玩闪退风险）。",
+    "path": "launcher/resdw-launcher-0.9.0-beta.4.apk",
+    "sizeBytes": 40709831,
+    "sha256": "ae3f83868840161090aacfffc93778b8c31c174cd5abe185b93554eb05fc0aa6"
   },
   "smapi": {
-    "version": "4.5.2.5",
+    "version": "4.5.2.6",
     "minGameVersion": "1.6.15.3",
-    "changelog": "适配星露谷物语 1.6.15.3：补齐官方 Nexus 版 SpaceCore 1.28.4 存档序列化支持；新增衣柜分页（修复 Furniture Framework）、音频流构造重映射（修复 Tractor Mod）及 Mono 非公有字段访问桥接（修复 LookupAnything 等模组报 FieldAccessException）；保留音频声道回收修复与 SkiaSharp 2.x 桥接。",
-    "path": "smapi/smapi-core-4.5.2.5.zip",
-    "sizeBytes": 1480979,
-    "sha256": "b3260208e6069ca711e6bdd6d89ed188e2b4fe042020913b7a2e246f3e5f790b"
+    "changelog": "适配星露谷物语 1.6.15.3，重点优化性能与内存峰值：修复持续游玩下的异常 CPU 占用，显著降低手机发热与耗电；优化非英文环境下退回标题页的贴图重复重载峰值（受影响贴图大幅减少，内存峰值下降超 200 MB）；优化模组状态监听、首屏分帧加载、音频池复用与后台音频签名计算，并移除热路径冗余日志与死代码；配合启动器原生加载遮罩跳过旧版启动日志绘制，消除进游戏时的黑屏日志闪现。",
+    "path": "smapi/smapi-core-4.5.2.6.zip",
+    "sizeBytes": 1478196,
+    "sha256": "63bacc8231200a46a6701f91e8e4ab557f1a1a959bc3e3952aa3740d8d1c0a74"
   },
   "sharedLib": {
     "version": "2.0.2",
@@ -214,14 +214,14 @@
     {
       "id": "HeavyModPerfFix",
       "name": "重型模组优化",
-      "version": "2.0.0",
-      "description": "专门给「自动化（Automate）」和「小地图（NPCMapLocations）」两个吃性能的模组减负，减少过图卡顿和掉帧；没装这两个模组时不会占用任何性能。",
+      "version": "2.1.0",
+      "description": "为自动化（Automate）分批刷新机器，减少小地图（NPCMapLocations）的重复计算，并在过夜黑屏或退回标题页时清理闲置贴图与内存，降低长时间游玩的闪退风险。",
       "targetModId": "",
       "configEditor": "schema",
       "hotReload": false,
-      "path": "plugins/HeavyModPerfFix-2.0.0.zip",
-      "sizeBytes": 9250,
-      "sha256": "46ae00c14cf683afc5866c62569a4f541c6eb9e9df8435a6ae888db4b136f57b"
+      "path": "plugins/HeavyModPerfFix-2.1.0.zip",
+      "sizeBytes": 14455,
+      "sha256": "02826c9ef49384ccf2b864e89a7f4d29e5a5f552701f06500df4e79cbdb1fe78"
     },
     {
       "id": "HarvestWithScytheFix",
@@ -237,11 +237,11 @@
     }
   ],
   "compat": {
-    "version": "2026.12.04.1",
-    "updatedAt": "2026-12-04T11:10:00Z",
+    "version": "2026.12.05.1",
+    "updatedAt": "2026-12-05T09:50:00Z",
     "ruleCount": 44,
     "path": "compat/mod-compat.json",
-    "sizeBytes": 17776,
-    "sha256": "7c293d3336de143c6bd14d8a999fb5e984c82fb70fde96ff58ea56caeea7fffc"
+    "sizeBytes": 18099,
+    "sha256": "c7e765ec4650a8765b72f8db3b4a4d3363f300563a8840e0163961fa17623196"
   }
 }
