@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-12-05T10:23:58Z",
+  "updatedAt": "2026-12-07T06:36:37Z",
   "mirrors": [
     {
       "id": "r2",
@@ -20,21 +20,21 @@
     }
   ],
   "launcher": {
-    "version": "0.9.0-beta.4",
-    "versionCode": 103,
-    "publishedAt": "2026-12-05",
-    "changelog": "• 自动检测 Mod 更新：打开启动器会自动检查已装 Mod 是否有新版，首页直接展示提醒，不用一个个手动去查；展开可更新的 Mod 可一键前往下载页，也能选择「这次不更新」或「忽略更新」（随时可恢复提醒）。\n• Mod 新版适配提醒：为已验证适配的常用 Mod 记录已测版本；如果 Mod 推出尚未在手机上测试的新版，更新前和安装后都会给出温和提示，避免贸然升级遇到闪退或界面异常。\n• Mod 管理页排版更顺手：统一「Mod 管理」标题大小与右上角加号按钮样式，展开卡片后的操作栏更精简紧凑。\n• 提示：升级后建议前往「SMAPI」页更新至 4.5.2.6 核心（明显减轻发热与卡顿），并在「兼容性补丁」刷新更新「重型模组优化」2.1.0（降低长时间游玩闪退风险）。",
-    "path": "launcher/resdw-launcher-0.9.0-beta.4.apk",
-    "sizeBytes": 40709831,
-    "sha256": "ae3f83868840161090aacfffc93778b8c31c174cd5abe185b93554eb05fc0aa6"
+    "version": "0.9.0-beta.5",
+    "versionCode": 104,
+    "publishedAt": "2026-12-07",
+    "changelog": "• 支持 RAR 压缩包直接导入：支持在启动器内选文件或通过外部分享直接导入 .rar（RAR4/RAR5）格式的 Mod、存档与方案压缩包，采用原生 Rust 引擎高速解压。\n• 大文件导入进度条与等待提示：导入大型压缩包或批量导入时，界面底部实时显示读取与解压进度条及百分比，不再以为卡死。\n• Mod 自定义别名与 Nexus 尾号：可为任意 Mod 设置自定义中文别名（支持按别名搜索与排序），展开卡片可直接查看并一键复制 Nexus 尾号。\n• 优化更新弹窗与启动稳定性：重新排版发现新版本弹窗底部按钮更易点按；修复部分华为鸿蒙 NEXT 容器环境下的启动兼容问题，增强后台防卡死与异常诊断日志收集。\n• 提示：升级后建议前往「SMAPI」页更新至 4.5.2.7 核心，并在「兼容性补丁」中更新「模组界面自动缩放」2.0.3 与「Mod 界面触控与键盘适配」1.2.0。",
+    "path": "launcher/resdw-launcher-0.9.0-beta.5.apk",
+    "sizeBytes": 42958535,
+    "sha256": "e3b2e93391b8b2cc8e2579505c8500d0c23bf6d75eece05dc85c6ec9803cc07f"
   },
   "smapi": {
-    "version": "4.5.2.6",
+    "version": "4.5.2.7",
     "minGameVersion": "1.6.15.3",
-    "changelog": "适配星露谷物语 1.6.15.3，重点优化性能与内存峰值：修复持续游玩下的异常 CPU 占用，显著降低手机发热与耗电；优化非英文环境下退回标题页的贴图重复重载峰值（受影响贴图大幅减少，内存峰值下降超 200 MB）；优化模组状态监听、首屏分帧加载、音频池复用与后台音频签名计算，并移除热路径冗余日志与死代码；配合启动器原生加载遮罩跳过旧版启动日志绘制，消除进游戏时的黑屏日志闪现。",
-    "path": "smapi/smapi-core-4.5.2.6.zip",
-    "sizeBytes": 1478196,
-    "sha256": "63bacc8231200a46a6701f91e8e4ab557f1a1a959bc3e3952aa3740d8d1c0a74"
+    "changelog": "适配星露谷物语 1.6.15.3，重点扩充 PC-to-Android IL 兼容重写与移动端界面修复：新增 DynamicFieldGetter 内置重写规则与 AndroidReflectionBridge.CreateFieldGetter，将 StardewUI 等模组的 DynamicMethod 私有字段访问替换为安全反射闭包，彻底解决 Mono .NET 9 Android 下的 FieldAccessException；修正 InputKeyEventArgs 为 class : EventArgs 并补齐 InstructionMetadata.MapType 与栈平衡的 GameWindowRewriter（KeyDown/KeyUp），修复点击 StardewUI 输入框触发的 TypeLoadException；补全 DeepClonerRewriter 对 ShallowCloneTo/DeepCloneTo/ShallowClone 的泛型重写（修复 BirbCore）；新增 Type.GetConstructor 尾部可选/额外参数兼容桥接（修复 SecretNoteFramework）；新增 CarpenterMenuRewriter 与 AndroidMenuCompatRewriter 并修复 HeuristicMethodRewriter 分支目标指针缺陷；优化 MobileFarmChooserPatcher 扩展农场自适应居中与左右循环翻页，并修复联机建房界面选中红框错位。",
+    "path": "smapi/smapi-core-4.5.2.7.zip",
+    "sizeBytes": 1486272,
+    "sha256": "c0d41bf532e4a3e9a2a780edde267c922fcd3b68f95f7d0063973fc44246cee5"
   },
   "sharedLib": {
     "version": "2.0.2",
@@ -70,14 +70,14 @@
     {
       "id": "MobileModUiFix",
       "name": "Mod 界面触控与键盘适配",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "为第三方模组的搜索框和命名框补全软键盘，为缺少返回按钮的界面补上原生按钮，并放大剧情跳过按钮。",
       "targetModId": "",
       "configEditor": "schema",
       "hotReload": false,
-      "path": "plugins/MobileModUiFix-1.1.0.zip",
-      "sizeBytes": 16959,
-      "sha256": "f495284cc834e8cfaea0d27b8e7abac2c670f7a9923b8c7581472b48c53c6239"
+      "path": "plugins/MobileModUiFix-1.2.0.zip",
+      "sizeBytes": 18244,
+      "sha256": "08c95bfa0030112ceaaf34fe9775b553e2f6fcd67b188a98f5b0e22ef911328f"
     },
     {
       "id": "TitleExitButton",
@@ -178,14 +178,14 @@
     {
       "id": "MenuAutoFit",
       "name": "模组界面自动缩放",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "description": "很多电脑模组的窗口在手机上太大、按钮点不到，这个插件会自动把超出的弹窗缩进屏幕中间，方便触屏点击。",
       "targetModId": "",
       "configEditor": "schema",
       "hotReload": false,
-      "path": "plugins/MenuAutoFit-2.0.2.zip",
-      "sizeBytes": 14306,
-      "sha256": "3adb9dd968747bccbf514a8b6674036205660a271229eae76c51debff9f797f1"
+      "path": "plugins/MenuAutoFit-2.0.3.zip",
+      "sizeBytes": 14788,
+      "sha256": "4633d7f4def50f5407a344f5ce91965a5a7e0a5e4ee84590cfb97b88c90f9912"
     },
     {
       "id": "GenericConfigMenuModFix",
@@ -237,11 +237,11 @@
     }
   ],
   "compat": {
-    "version": "2026.12.05.1",
-    "updatedAt": "2026-12-05T09:50:00Z",
-    "ruleCount": 44,
+    "version": "2026.12.07.1",
+    "updatedAt": "2026-12-07T03:35:00Z",
+    "ruleCount": 50,
     "path": "compat/mod-compat.json",
-    "sizeBytes": 18099,
-    "sha256": "c7e765ec4650a8765b72f8db3b4a4d3363f300563a8840e0163961fa17623196"
+    "sizeBytes": 21453,
+    "sha256": "eee8c7869066f887a2bb2c77507157c17369f70fabf0e324d45c47b760405e6b"
   }
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026.12.05.1",
-  "updatedAt": "2026-12-05T09:50:00Z",
+  "version": "2026.12.07.1",
+  "updatedAt": "2026-12-07T03:35:00Z",
   "rules": [
     {
       "modId": "spacechase0.BiggerBackpack",
@@ -54,6 +54,32 @@
       "title": "东悬崖理发店组件不兼容",
       "reason": "此规则只涉及东悬崖理发店子组件，单独禁用不影响东悬崖主体剧情、NPC 和存档。",
       "suggestion": "请仅禁用或卸载理发店子组件。"
+    },
+    {
+      "modId": "Platonymous.Toolkit",
+      "aliases": [],
+      "status": "incompatible",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "1.24.0",
+      "recommendedPlugins": [],
+      "title": "星露谷 1.5 旧版前置已失效",
+      "reason": "PyTK Lite 1.24.0 及更早版本依赖 SMAPI 3.x 已移除的内部接口，在星露谷 1.6 与 SMAPI 4.x（包含电脑端和手机端）均无法运行。",
+      "suggestion": "请禁用或卸载此模组，如有贴图包依赖请更换适用于 1.6 的替代方案。"
+    },
+    {
+      "modId": "leclair.bettercrafting",
+      "aliases": [],
+      "status": "incompatible",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "recommendedPlugins": [],
+      "title": "制作界面与手机版不兼容",
+      "reason": "此模组按电脑版制作菜单与鼠标悬停/右键操作设计，在手机版背包制作页会出现背景透明、布局错位及下方物品栏缺失，触屏交互也不完整。",
+      "suggestion": "请禁用或卸载此模组，直接使用手机版原版制作界面。"
     },
     {
       "modId": "spacechase0.SpaceCore",
@@ -340,13 +366,13 @@
       "aliases": [],
       "status": "verified",
       "severity": "info",
-      "minSmapiVersion": "",
+      "minSmapiVersion": "4.5.2.7",
       "minModVersion": "",
       "maxModVersion": "",
       "recommendedPlugins": [],
       "title": "已实测兼容",
-      "reason": "已在安卓环境实测。",
-      "suggestion": ""
+      "reason": "已在安卓环境实测；需 SMAPI 4.5.2.7 及以上修复菜单绘制时的动态字段访问权限问题。",
+      "suggestion": "请确保 SMAPI 核心已更新至 4.5.2.7 或更高版本。"
     },
     {
       "modId": "Pathoschild.Automate",
@@ -610,6 +636,58 @@
       "title": "已实测兼容",
       "reason": "已在安卓环境实测。",
       "suggestion": ""
+    },
+    {
+      "modId": "ZeroMeters.SAAT.API",
+      "aliases": [],
+      "status": "incompatible",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "recommendedPlugins": [],
+      "title": "与安卓端音频架构不兼容",
+      "reason": "依赖 PC 端独有的 NVorbis 与 ISoundBank.GetCueDefinition 接口，安卓版星露谷不包含该音频实现。",
+      "suggestion": "请移除 SAAT.API 与 SAAT.Mod；星露谷 1.6 原生已支持 Data/AudioChanges 音频替换。"
+    },
+    {
+      "modId": "ZeroMeters.SAAT.Mod",
+      "aliases": [],
+      "status": "incompatible",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "recommendedPlugins": [],
+      "title": "与安卓端音频架构不兼容",
+      "reason": "依赖不兼容的 SAAT.API，安卓端无法加载。",
+      "suggestion": "请移除 SAAT.Mod 及 SAAT.API。"
+    },
+    {
+      "modId": "platinummyr.CustomBackpackFramework",
+      "aliases": [],
+      "status": "incompatible",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "recommendedPlugins": [],
+      "title": "与安卓端背包界面架构不兼容",
+      "reason": "深度改写 PC 版 InventoryMenu 像素网格与滚轮翻页，与安卓触屏背包 UI 结构冲突。",
+      "suggestion": "请禁用或移除该模组。"
+    },
+    {
+      "modId": "aedenthorn.CustomBackpack",
+      "aliases": [],
+      "status": "incompatible",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "recommendedPlugins": [],
+      "title": "与安卓端背包界面架构不兼容",
+      "reason": "深度改写 PC 版 InventoryMenu 像素网格并依赖 PC 独有的 uiScreen/InventoryPage 内部结构，与安卓触屏背包界面冲突。",
+      "suggestion": "请禁用或移除该模组。"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "version": "4.5.2.6",
+  "version": "4.5.2.7",
   "minGameVersion": "1.6.15.3",
-  "changelog": "适配星露谷物语 1.6.15.3，重点优化性能与内存峰值：修复持续游玩下的异常 CPU 占用，显著降低手机发热与耗电；优化非英文环境下退回标题页的贴图重复重载峰值（受影响贴图大幅减少，内存峰值下降超 200 MB）；优化模组状态监听、首屏分帧加载、音频池复用与后台音频签名计算，并移除热路径冗余日志与死代码；配合启动器原生加载遮罩跳过旧版启动日志绘制，消除进游戏时的黑屏日志闪现。"
+  "changelog": "适配星露谷物语 1.6.15.3，重点扩充 PC-to-Android IL 兼容重写与移动端界面修复：新增 DynamicFieldGetter 内置重写规则与 AndroidReflectionBridge.CreateFieldGetter，将 StardewUI 等模组的 DynamicMethod 私有字段访问替换为安全反射闭包，彻底解决 Mono .NET 9 Android 下的 FieldAccessException；修正 InputKeyEventArgs 为 class : EventArgs 并补齐 InstructionMetadata.MapType 与栈平衡的 GameWindowRewriter（KeyDown/KeyUp），修复点击 StardewUI 输入框触发的 TypeLoadException；补全 DeepClonerRewriter 对 ShallowCloneTo/DeepCloneTo/ShallowClone 的泛型重写（修复 BirbCore）；新增 Type.GetConstructor 尾部可选/额外参数兼容桥接（修复 SecretNoteFramework）；新增 CarpenterMenuRewriter 与 AndroidMenuCompatRewriter 并修复 HeuristicMethodRewriter 分支目标指针缺陷；优化 MobileFarmChooserPatcher 扩展农场自适应居中与左右循环翻页，并修复联机建房界面选中红框错位。"
 }
