@@ -1,5 +1,5 @@
 {
-  "version": "4.5.2.7",
+  "version": "4.5.2.8",
   "minGameVersion": "1.6.15.3",
-  "changelog": "适配星露谷物语 1.6.15.3，重点扩充 PC-to-Android IL 兼容重写与移动端界面修复：新增 DynamicFieldGetter 内置重写规则与 AndroidReflectionBridge.CreateFieldGetter，将 StardewUI 等模组的 DynamicMethod 私有字段访问替换为安全反射闭包，彻底解决 Mono .NET 9 Android 下的 FieldAccessException；修正 InputKeyEventArgs 为 class : EventArgs 并补齐 InstructionMetadata.MapType 与栈平衡的 GameWindowRewriter（KeyDown/KeyUp），修复点击 StardewUI 输入框触发的 TypeLoadException；补全 DeepClonerRewriter 对 ShallowCloneTo/DeepCloneTo/ShallowClone 的泛型重写（修复 BirbCore）；新增 Type.GetConstructor 尾部可选/额外参数兼容桥接（修复 SecretNoteFramework）；新增 CarpenterMenuRewriter 与 AndroidMenuCompatRewriter 并修复 HeuristicMethodRewriter 分支目标指针缺陷；优化 MobileFarmChooserPatcher 扩展农场自适应居中与左右循环翻页，并修复联机建房界面选中红框错位。"
+  "changelog": "适配星露谷物语 1.6.15.3，完成安卓运行时核心架构模块化重构：将兼容重写层（AndroidInstructionMetadata / AndroidMethodRedirectHandler / Menu、SaveGame、Graphics、PlatformApi 兼容桥）、宿主与分帧加载调度层（AndroidRuntimeBootstrap / AndroidModBootCoordinator / AndroidContentBootGate / AndroidSaveLoadScheduler / AndroidSaveArchiveService）及音频流解码层全面重构并迁入 StardewModdingAPI.AndroidRuntime；音频兼容层改用 ConditionalWeakTable 追踪音高状态避免音效实例泄漏，Ogg/Vorbis 流解码改为 BinaryPrimitives 直写 PCM16 环形缓冲降低播放期临时内存分配；保留 Mobile/ 下 IMobileFixPlugin v2 与 MobileCommandTool/MobileInputTool 公共契约以完全兼容全部兼容性补丁与虚拟按键模组，更新后自动刷新模组重写缓存。"
 }

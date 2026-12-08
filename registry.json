@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-12-08T14:30:34Z",
+  "updatedAt": "2026-12-08T15:46:15Z",
   "mirrors": [
     {
       "id": "r2",
@@ -20,21 +20,21 @@
     }
   ],
   "launcher": {
-    "version": "0.9.0-beta.5",
-    "versionCode": 104,
-    "publishedAt": "2026-12-07",
-    "changelog": "• 支持 RAR 压缩包直接导入：支持在启动器内选文件或通过外部分享直接导入 .rar（RAR4/RAR5）格式的 Mod、存档与方案压缩包，采用原生 Rust 引擎高速解压。\n• 大文件导入进度条与等待提示：导入大型压缩包或批量导入时，界面底部实时显示读取与解压进度条及百分比，不再以为卡死。\n• Mod 自定义别名与 Nexus 尾号：可为任意 Mod 设置自定义中文别名（支持按别名搜索与排序），展开卡片可直接查看并一键复制 Nexus 尾号。\n• 优化更新弹窗与启动稳定性：重新排版发现新版本弹窗底部按钮更易点按；修复部分华为鸿蒙 NEXT 容器环境下的启动兼容问题，增强后台防卡死与异常诊断日志收集。\n• 提示：升级后建议前往「SMAPI」页更新至 4.5.2.7 核心，并在「兼容性补丁」中更新「模组界面自动缩放」2.0.3 与「Mod 界面触控与键盘适配」1.2.0。",
-    "path": "launcher/resdw-launcher-0.9.0-beta.5.apk",
-    "sizeBytes": 42958535,
-    "sha256": "e3b2e93391b8b2cc8e2579505c8500d0c23bf6d75eece05dc85c6ec9803cc07f"
+    "version": "0.9.0-beta.6",
+    "versionCode": 105,
+    "publishedAt": "2026-12-08",
+    "changelog": "• 智能 Mod 汉化导入与保留：支持直接导入纯 i18n 汉化压缩包或单个 .json 汉化文件，自动识别并匹配已装 Mod（多候选可手动选择）；Mod 原地升级时自动保留汉化，删除时同步清理。\n• 旧版 XNB Mod 拦截提醒：导入早期 .xnb 替换文件或纯 XNB 压缩包时自动拒绝并弹窗提示改用 Content Patcher（CP）内容包，不影响正常带 manifest.json 的 CP 模组。\n• 更新提醒与主页精简：移除主页「运行环境」常驻的 Mod 更新行，保留顶部新版本横幅；Mod 管理页更新横幅支持一键「忽略这次更新」或「永不提醒这些模组」（删除重装或新装 Mod 仍会正常提醒）。\n• 屏幕快捷键全面优化：移除冗余预设并忽略「原版无模组」方案；默认方案及新建方案自动预置「表情（Y）」与「SMAPI 命令」按钮，配合新版「屏幕快捷键」2.2.0 实现中文自适应宽度、自动避让工具栏与打开菜单自动收起。\n• 提示：升级后建议前往「SMAPI」页更新至 4.5.2.8 核心，并在「兼容性补丁」刷新更新「屏幕快捷键」2.2.0 与新增的「额外机器与动物配置修复」1.0.0。",
+    "path": "launcher/resdw-launcher-0.9.0-beta.6.apk",
+    "sizeBytes": 42979015,
+    "sha256": "95efe0c6079c12262b6b577890bad634598abe45cdbd4cf662551f9a67502d3d"
   },
   "smapi": {
-    "version": "4.5.2.7",
+    "version": "4.5.2.8",
     "minGameVersion": "1.6.15.3",
-    "changelog": "适配星露谷物语 1.6.15.3，重点扩充 PC-to-Android IL 兼容重写与移动端界面修复：新增 DynamicFieldGetter 内置重写规则与 AndroidReflectionBridge.CreateFieldGetter，将 StardewUI 等模组的 DynamicMethod 私有字段访问替换为安全反射闭包，彻底解决 Mono .NET 9 Android 下的 FieldAccessException；修正 InputKeyEventArgs 为 class : EventArgs 并补齐 InstructionMetadata.MapType 与栈平衡的 GameWindowRewriter（KeyDown/KeyUp），修复点击 StardewUI 输入框触发的 TypeLoadException；补全 DeepClonerRewriter 对 ShallowCloneTo/DeepCloneTo/ShallowClone 的泛型重写（修复 BirbCore）；新增 Type.GetConstructor 尾部可选/额外参数兼容桥接（修复 SecretNoteFramework）；新增 CarpenterMenuRewriter 与 AndroidMenuCompatRewriter 并修复 HeuristicMethodRewriter 分支目标指针缺陷；优化 MobileFarmChooserPatcher 扩展农场自适应居中与左右循环翻页，并修复联机建房界面选中红框错位。",
-    "path": "smapi/smapi-core-4.5.2.7.zip",
-    "sizeBytes": 1497861,
-    "sha256": "a1f8bda1590b7017025396b701252e3c01f62066dabf706f2e3ff60545879787"
+    "changelog": "适配星露谷物语 1.6.15.3，完成安卓运行时核心架构模块化重构：将兼容重写层（AndroidInstructionMetadata / AndroidMethodRedirectHandler / Menu、SaveGame、Graphics、PlatformApi 兼容桥）、宿主与分帧加载调度层（AndroidRuntimeBootstrap / AndroidModBootCoordinator / AndroidContentBootGate / AndroidSaveLoadScheduler / AndroidSaveArchiveService）及音频流解码层全面重构并迁入 StardewModdingAPI.AndroidRuntime；音频兼容层改用 ConditionalWeakTable 追踪音高状态避免音效实例泄漏，Ogg/Vorbis 流解码改为 BinaryPrimitives 直写 PCM16 环形缓冲降低播放期临时内存分配；保留 Mobile/ 下 IMobileFixPlugin v2 与 MobileCommandTool/MobileInputTool 公共契约以完全兼容全部兼容性补丁与虚拟按键模组，更新后自动刷新模组重写缓存。",
+    "path": "smapi/smapi-core-4.5.2.8.zip",
+    "sizeBytes": 1482957,
+    "sha256": "f5f6f26c76e031dff67c5e96a4c7cfd117ad5238891f949dc0f957a73a02ab7f"
   },
   "sharedLib": {
     "version": "2.0.2",
@@ -130,14 +130,14 @@
     {
       "id": "ScreenKeyOverlay",
       "name": "屏幕快捷键",
-      "version": "2.1.0",
-      "description": "在游戏画面上加一排可自定义的虚拟按键，方便手机按键盘快捷键打开模组菜单；支持在启动器扫描模组快捷键并在游戏内随 GMCM 改键实时同步。",
+      "version": "2.2.0",
+      "description": "在游戏画面上加一排可自定义的虚拟按键，方便手机按键盘快捷键打开模组菜单；默认自带「表情」与「SMAPI 调试命令」按钮，支持中文自适应宽度、避让工具栏、打开菜单自动收起、防连点误触与 GMCM 实时同步。",
       "targetModId": "",
       "configEditor": "screen_key_overlay",
       "hotReload": true,
-      "path": "plugins/ScreenKeyOverlay-2.1.0.zip",
-      "sizeBytes": 23534,
-      "sha256": "d18329a1a0ccbbb292c739b544ada1803a1f4aeb2e93d39a7479e7835b67115b"
+      "path": "plugins/ScreenKeyOverlay-2.2.0.zip",
+      "sizeBytes": 25238,
+      "sha256": "c5ea08276cc5ae0d440ac48b9d33a28c9fc61f9f7744d2567844fe4e3d721024"
     },
     {
       "id": "FashionSenseModFix",
