@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-12-07T06:41:26Z",
+  "updatedAt": "2026-12-08T14:29:48Z",
   "mirrors": [
     {
       "id": "r2",
@@ -33,8 +33,8 @@
     "minGameVersion": "1.6.15.3",
     "changelog": "适配星露谷物语 1.6.15.3，重点扩充 PC-to-Android IL 兼容重写与移动端界面修复：新增 DynamicFieldGetter 内置重写规则与 AndroidReflectionBridge.CreateFieldGetter，将 StardewUI 等模组的 DynamicMethod 私有字段访问替换为安全反射闭包，彻底解决 Mono .NET 9 Android 下的 FieldAccessException；修正 InputKeyEventArgs 为 class : EventArgs 并补齐 InstructionMetadata.MapType 与栈平衡的 GameWindowRewriter（KeyDown/KeyUp），修复点击 StardewUI 输入框触发的 TypeLoadException；补全 DeepClonerRewriter 对 ShallowCloneTo/DeepCloneTo/ShallowClone 的泛型重写（修复 BirbCore）；新增 Type.GetConstructor 尾部可选/额外参数兼容桥接（修复 SecretNoteFramework）；新增 CarpenterMenuRewriter 与 AndroidMenuCompatRewriter 并修复 HeuristicMethodRewriter 分支目标指针缺陷；优化 MobileFarmChooserPatcher 扩展农场自适应居中与左右循环翻页，并修复联机建房界面选中红框错位。",
     "path": "smapi/smapi-core-4.5.2.7.zip",
-    "sizeBytes": 1486272,
-    "sha256": "c0d41bf532e4a3e9a2a780edde267c922fcd3b68f95f7d0063973fc44246cee5"
+    "sizeBytes": 1497861,
+    "sha256": "a1f8bda1590b7017025396b701252e3c01f62066dabf706f2e3ff60545879787"
   },
   "sharedLib": {
     "version": "2.0.2",
@@ -70,14 +70,14 @@
     {
       "id": "MobileModUiFix",
       "name": "Mod 界面触控与键盘适配",
-      "version": "1.2.0",
-      "description": "为第三方模组的搜索框和命名框补全软键盘，为缺少返回按钮的界面补上原生按钮，并放大剧情跳过按钮。",
+      "version": "1.3.0",
+      "description": "为第三方模组的搜索框和命名框补全软键盘，为缺少返回按钮的界面补上原生按钮，放大剧情跳过按钮，并修复部分模组在安卓端的绘图兼容问题。",
       "targetModId": "",
       "configEditor": "schema",
       "hotReload": false,
-      "path": "plugins/MobileModUiFix-1.2.0.zip",
-      "sizeBytes": 18244,
-      "sha256": "08c95bfa0030112ceaaf34fe9775b553e2f6fcd67b188a98f5b0e22ef911328f"
+      "path": "plugins/MobileModUiFix-1.3.0.zip",
+      "sizeBytes": 19859,
+      "sha256": "9cc93f8a2cc2eb6d6506a70529e25b6e81d1ce11230006669ba89b60a4c37a36"
     },
     {
       "id": "TitleExitButton",
@@ -94,14 +94,14 @@
     {
       "id": "FarmTypeManagerFix",
       "name": "刷怪与采集修复（FTM）",
-      "version": "2.0.1",
-      "description": "装了 FTM（常见于 SVE 等大扩展）建议开启：修复扩展地图里刷怪、矿石和采集点报错的问题，单人游玩时还能减轻怪物寻路卡顿。",
+      "version": "2.1.0",
+      "description": "装了 FTM（常见于 SVE 等大扩展）建议开启：修复扩展地图里刷怪、矿石和采集点报错的问题，单人游玩减轻怪物寻路卡顿，并跳过未变更配置的重复写盘。",
       "targetModId": "Esca.FarmTypeManager",
       "configEditor": "none",
       "hotReload": false,
-      "path": "plugins/FarmTypeManagerFix-2.0.1.zip",
-      "sizeBytes": 4135,
-      "sha256": "acfe9d97845f0ce2ecb3131502b4b8168df0a0b1b55d08b492b96bc3cca238f2"
+      "path": "plugins/FarmTypeManagerFix-2.1.0.zip",
+      "sizeBytes": 6089,
+      "sha256": "694c63540e55c15605a6bf65476f3471f758794b04ac97806f5e7cfafa770cec"
     },
     {
       "id": "MobileCoopEnhancer",
@@ -118,14 +118,14 @@
     {
       "id": "SpaceCoreFix",
       "name": "太空核心修复（SpaceCore）",
-      "version": "2.1.0",
-      "description": "原生兼容 Nexus 官方原版 SpaceCore，也支持 NRT 改版。修复安卓版补丁加载、存档序列化和技能增益兼容问题。",
+      "version": "2.2.0",
+      "description": "原生兼容 Nexus 官方原版 SpaceCore，也支持社区安卓改版。修复安卓版补丁加载、存档序列化和技能增益兼容问题。",
       "targetModId": "spacechase0.SpaceCore",
       "configEditor": "none",
       "hotReload": false,
-      "path": "plugins/SpaceCoreFix-2.1.0.zip",
-      "sizeBytes": 9533,
-      "sha256": "b1132e5cc5b884406a87632483c6803186325b819d1f9760ebf240332c1b7302"
+      "path": "plugins/SpaceCoreFix-2.2.0.zip",
+      "sizeBytes": 10018,
+      "sha256": "76f94952856225611b7bdee8f67c7fec73df613eaf90fcc2b76cb067d7041f87"
     },
     {
       "id": "ScreenKeyOverlay",
@@ -214,14 +214,14 @@
     {
       "id": "HeavyModPerfFix",
       "name": "重型模组优化",
-      "version": "2.1.0",
-      "description": "为自动化（Automate）分批刷新机器，减少小地图（NPCMapLocations）的重复计算，并在过夜黑屏或退回标题页时清理闲置贴图与内存，降低长时间游玩的闪退风险。",
+      "version": "2.2.0",
+      "description": "为自动化（Automate）分批刷新机器，减少小地图（NPCMapLocations）与生产进度条（ObjectProgressBars）的重复计算与内存分配，并在过夜黑屏或退回标题页时清理闲置贴图与内存。",
       "targetModId": "",
       "configEditor": "schema",
       "hotReload": false,
-      "path": "plugins/HeavyModPerfFix-2.1.0.zip",
-      "sizeBytes": 14455,
-      "sha256": "02826c9ef49384ccf2b864e89a7f4d29e5a5f552701f06500df4e79cbdb1fe78"
+      "path": "plugins/HeavyModPerfFix-2.2.0.zip",
+      "sizeBytes": 16218,
+      "sha256": "253fd38786befc1e603eff6571ba125f7345a5d85d524546581a6ad5b9506c20"
     },
     {
       "id": "HarvestWithScytheFix",
@@ -234,14 +234,26 @@
       "path": "plugins/HarvestWithScytheFix-2.0.0.zip",
       "sizeBytes": 7546,
       "sha256": "09a4005f0a3a085e21a8ad7d36f42995ea5598badc4c7f7e3fe98fb250e842bf"
+    },
+    {
+      "id": "SelphModsFix",
+      "name": "额外机器与动物配置修复（ExtraMachineConfig / ExtraAnimalConfig）",
+      "version": "1.0.0",
+      "description": "装了「额外机器配置（ExtraMachineConfig）」或「额外动物配置（ExtraAnimalConfig）」建议开启：修复安卓版合成页与畜棚交互字节码差异导致的启动报错，让两款前置框架完整生效。",
+      "targetModId": "selph.ExtraMachineConfig",
+      "configEditor": "none",
+      "hotReload": false,
+      "path": "plugins/SelphModsFix-1.0.0.zip",
+      "sizeBytes": 9390,
+      "sha256": "63c853d2b48f6a7391c86a6ba0ba1e5bbbae0f985d9f343c40591ed717594385"
     }
   ],
   "compat": {
-    "version": "2026.12.07.1",
-    "updatedAt": "2026-12-07T03:35:00Z",
-    "ruleCount": 50,
+    "version": "2026.12.08.1",
+    "updatedAt": "2026-12-08T14:25:00Z",
+    "ruleCount": 52,
     "path": "compat/mod-compat.json",
-    "sizeBytes": 21453,
-    "sha256": "eee8c7869066f887a2bb2c77507157c17369f70fabf0e324d45c47b760405e6b"
+    "sizeBytes": 22592,
+    "sha256": "b11d339ab85362fdf90d987dbfdd4928f6eba60fc4450050aa460a10f9523892"
   }
 }

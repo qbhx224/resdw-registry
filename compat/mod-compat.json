@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026.12.07.1",
-  "updatedAt": "2026-12-07T03:35:00Z",
+  "version": "2026.12.08.1",
+  "updatedAt": "2026-12-08T14:25:00Z",
   "rules": [
     {
       "modId": "spacechase0.BiggerBackpack",
@@ -142,6 +142,38 @@
       ],
       "title": "需要镰刀收割兼容性补丁",
       "reason": "手机版的采集交互与 PC 版不同，原版的相关字节码补丁无法完整应用。",
+      "suggestion": "请安装或启用下列兼容性补丁。"
+    },
+    {
+      "modId": "selph.ExtraMachineConfig",
+      "aliases": [],
+      "status": "needs_patch",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "testedMaxVersion": "1.18.1",
+      "recommendedPlugins": [
+        "SelphModsFix"
+      ],
+      "title": "需要额外机器配置兼容性补丁",
+      "reason": "手机版的合成页面与悬停提示实现与 PC 版存在差异，原版相关字节码补丁无法直接匹配。",
+      "suggestion": "请安装或启用下列兼容性补丁。"
+    },
+    {
+      "modId": "selph.ExtraAnimalConfig",
+      "aliases": [],
+      "status": "needs_patch",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "testedMaxVersion": "1.9.15",
+      "recommendedPlugins": [
+        "SelphModsFix"
+      ],
+      "title": "需要额外动物配置兼容性补丁",
+      "reason": "手机版的畜棚交互字节码与 PC 版存在差异，原版相关字节码补丁无法直接匹配。",
       "suggestion": "请安装或启用下列兼容性补丁。"
     },
     {
