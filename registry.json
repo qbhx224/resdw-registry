@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-12-08T15:46:50Z",
+  "updatedAt": "2026-12-09T15:21:59Z",
   "mirrors": [
     {
       "id": "r2",
@@ -29,31 +29,31 @@
     "sha256": "95efe0c6079c12262b6b577890bad634598abe45cdbd4cf662551f9a67502d3d"
   },
   "smapi": {
-    "version": "4.5.2.8",
+    "version": "4.5.2.9",
     "minGameVersion": "1.6.15.3",
-    "changelog": "适配星露谷物语 1.6.15.3，完成安卓运行时核心架构模块化重构：将兼容重写层（AndroidInstructionMetadata / AndroidMethodRedirectHandler / Menu、SaveGame、Graphics、PlatformApi 兼容桥）、宿主与分帧加载调度层（AndroidRuntimeBootstrap / AndroidModBootCoordinator / AndroidContentBootGate / AndroidSaveLoadScheduler / AndroidSaveArchiveService）及音频流解码层全面重构并迁入 StardewModdingAPI.AndroidRuntime；音频兼容层改用 ConditionalWeakTable 追踪音高状态避免音效实例泄漏，Ogg/Vorbis 流解码改为 BinaryPrimitives 直写 PCM16 环形缓冲降低播放期临时内存分配；保留 Mobile/ 下 IMobileFixPlugin v2 与 MobileCommandTool/MobileInputTool 公共契约以完全兼容全部兼容性补丁与虚拟按键模组，更新后自动刷新模组重写缓存。",
-    "path": "smapi/smapi-core-4.5.2.8.zip",
-    "sizeBytes": 1482957,
-    "sha256": "f5f6f26c76e031dff67c5e96a4c7cfd117ad5238891f949dc0f957a73a02ab7f"
+    "changelog": "修复 300+ 模组重负载启动卡死（语言切换订阅者异常隔离、标题页恢复与 5 秒超时保护）；修复安卓流式 WaveBank 替换空指针及 OGG 音频流尾音/停止防死锁/循环重播问题；新增地图截图自动创建父目录、Type.GetMethod(string, Type[]) 签名兼容重定向、Harmony 特性补丁尾部可选参数兜底及 CarpenterMenu.SetNewActiveBlueprint 映射，修通 DailyScreenshot、Satchels、MachineUpgradeSystem 与 MMAP 等模组；优化 AndroidSaveStreamOptimizer 按独立缓冲区记录载荷长度。",
+    "path": "smapi/smapi-core-4.5.2.9.zip",
+    "sizeBytes": 1523766,
+    "sha256": "90c6a93bebbd816c5b0f4d09e93432ad7d8d8f1a873764d381996332cb0ae7a4"
   },
   "sharedLib": {
-    "version": "2.0.2",
-    "path": "plugins/SDWModFixes.Shared-2.0.2.zip",
-    "sizeBytes": 2205,
-    "sha256": "3502e794450226da4f1cfee35a4b9bfb734f1feddc3d48e0d1632c2399d76569"
+    "version": "2.0.3",
+    "path": "plugins/SDWModFixes.Shared-2.0.3.zip",
+    "sizeBytes": 2249,
+    "sha256": "8a5a72650eee47219ad7f3303bdee31ffbafc4441d377fb993c0c0761e5c1fb0"
   },
   "plugins": [
     {
       "id": "CjbItemSpawnerFix",
       "name": "CJB 物品生成手机适配",
-      "version": "1.0.0",
+      "version": "2.0.1",
       "description": "手机上打开 CJB 物品生成器时显示完整的 36 格物品栏，修正翻页箭头和搜索键盘，并支持在物品栏上下滑动翻页。",
       "targetModId": "CJBok.ItemSpawner",
       "configEditor": "none",
       "hotReload": false,
-      "path": "plugins/CjbItemSpawnerFix-1.0.0.zip",
-      "sizeBytes": 9311,
-      "sha256": "8c7575adf47517875fffb7a851518587738430f05cac3f6d973df6c5da5c1e32"
+      "path": "plugins/CjbItemSpawnerFix-2.0.1.zip",
+      "sizeBytes": 9721,
+      "sha256": "d6d29901235aa336ef3f8ecab165ce1b6dc43b282573ab46014565209d8b6d9e"
     },
     {
       "id": "LookupAnythingFix",
@@ -140,6 +140,18 @@
       "sha256": "c5ea08276cc5ae0d440ac48b9d33a28c9fc61f9f7744d2567844fe4e3d721024"
     },
     {
+      "id": "MobilePhoneFix",
+      "name": "手机模组适配",
+      "version": "1.0.0",
+      "description": "将手机图标停靠在任务按钮左侧，固定手机界面尺寸，并修正地图缩放后的点击和拖动。",
+      "targetModId": "aedenthorn.MobilePhone",
+      "configEditor": "schema",
+      "hotReload": false,
+      "path": "plugins/MobilePhoneFix-1.0.0.zip",
+      "sizeBytes": 15392,
+      "sha256": "bb122cbcdceefcb380ecf16bdcfcd244c3f437d27a12db7c8b17544ee40e4316"
+    },
+    {
       "id": "FashionSenseModFix",
       "name": "时尚装扮界面修复（Fashion Sense）",
       "version": "2.0.2",
@@ -166,26 +178,26 @@
     {
       "id": "SmartSaveBackup",
       "name": "智能存档",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "description": "白天探索、下矿都能随时存档，不会覆盖当天早上 6 点的主存档；就算闪退重进，也能稳稳回到早上或手动读回快存。",
       "targetModId": "",
       "configEditor": "schema",
       "hotReload": true,
-      "path": "plugins/SmartSaveBackup-2.0.0.zip",
-      "sizeBytes": 17673,
-      "sha256": "54e191e75ecb06ff388fb858685f867a0edac1d77028c49533b6da278c701de7"
+      "path": "plugins/SmartSaveBackup-2.0.1.zip",
+      "sizeBytes": 20407,
+      "sha256": "e8f28c026c1d3f55473fde8e01f5109df1d13278e033e9adbdaa8613daaa4286"
     },
     {
       "id": "MenuAutoFit",
       "name": "模组界面自动缩放",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "description": "很多电脑模组的窗口在手机上太大、按钮点不到，这个插件会自动把超出的弹窗缩进屏幕中间，方便触屏点击。",
       "targetModId": "",
       "configEditor": "schema",
       "hotReload": false,
-      "path": "plugins/MenuAutoFit-2.0.3.zip",
-      "sizeBytes": 14788,
-      "sha256": "4633d7f4def50f5407a344f5ce91965a5a7e0a5e4ee84590cfb97b88c90f9912"
+      "path": "plugins/MenuAutoFit-2.0.4.zip",
+      "sizeBytes": 15305,
+      "sha256": "633469484a785fe359719cdb578bfc3dd5d45cd6e6f4b78b26f98b7dcc383a88"
     },
     {
       "id": "GenericConfigMenuModFix",
@@ -249,11 +261,11 @@
     }
   ],
   "compat": {
-    "version": "2026.12.08.1",
-    "updatedAt": "2026-12-08T14:25:00Z",
-    "ruleCount": 52,
+    "version": "2026.12.09.1",
+    "updatedAt": "2026-12-09T12:45:00Z",
+    "ruleCount": 64,
     "path": "compat/mod-compat.json",
-    "sizeBytes": 22592,
-    "sha256": "b11d339ab85362fdf90d987dbfdd4928f6eba60fc4450050aa460a10f9523892"
+    "sizeBytes": 28802,
+    "sha256": "fca3a2b3583c1b82a6275b11b1a93bbd2f0fc149828cb1bd1ac55e0e5364fb54"
   }
 }

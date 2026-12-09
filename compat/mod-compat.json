@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026.12.08.1",
-  "updatedAt": "2026-12-08T14:25:00Z",
+  "version": "2026.12.09.1",
+  "updatedAt": "2026-12-09T12:45:00Z",
   "rules": [
     {
       "modId": "spacechase0.BiggerBackpack",
@@ -80,6 +80,149 @@
       "title": "制作界面与手机版不兼容",
       "reason": "此模组按电脑版制作菜单与鼠标悬停/右键操作设计，在手机版背包制作页会出现背景透明、布局错位及下方物品栏缺失，触屏交互也不完整。",
       "suggestion": "请禁用或卸载此模组，直接使用手机版原版制作界面。"
+    },
+    {
+      "modId": "Cabbose.Sage.ItsStardewTime",
+      "aliases": [],
+      "status": "incompatible",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "recommendedPlugins": [],
+      "title": "右上角时间金钱栏与手机版不兼容",
+      "reason": "此模组直接用电脑版绘制逻辑覆盖手机版右上角时间与金钱栏，会导致贴图错乱花屏并丢失手机版右上角菜单按钮。",
+      "suggestion": "请禁用或卸载此模组，如需调整时间流速请改用「时间速度（TimeSpeed）」。"
+    },
+    {
+      "modId": "shekurika.Worldmaps",
+      "aliases": [],
+      "status": "incompatible",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "recommendedPlugins": [],
+      "title": "地图界面与手机版不兼容",
+      "reason": "此模组依赖电脑版菜单接口，在手机版初始化失败，打开地图标签页时会导致整个游戏菜单崩溃退回。",
+      "suggestion": "请禁用或卸载此模组。"
+    },
+    {
+      "modId": "Spiderbuttons.SpecialPowerUtilities",
+      "aliases": [],
+      "status": "incompatible",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "recommendedPlugins": [],
+      "title": "特殊能力页显示与手机版不兼容",
+      "reason": "此模组按电脑版弹窗样式重绘特殊能力页并注入侧边标签，在手机版全屏菜单中会导致该页面背景透明、内容错位。",
+      "suggestion": "请禁用或卸载此模组。"
+    },
+    {
+      "modId": "paulsteele.fse",
+      "aliases": [],
+      "status": "incompatible",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "recommendedPlugins": [],
+      "title": "经济预测界面显示与手机版不兼容",
+      "reason": "此模组的经济预测菜单按电脑版固定像素宽度硬编码，在手机版会出现顶部下拉框超宽溢出与筛选控件重叠的显示异常。",
+      "suggestion": "请禁用或卸载此模组。"
+    },
+    {
+      "modId": "Coll1234567.RunningLate",
+      "aliases": [],
+      "status": "incompatible",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "recommendedPlugins": [],
+      "title": "时间显示补丁与手机版不兼容",
+      "reason": "此模组依赖电脑版时钟界面的底层方法，在手机版找不到对应补丁目标，功能无法生效。",
+      "suggestion": "请禁用或卸载此模组。"
+    },
+    {
+      "modId": "Jok.ModularTools",
+      "aliases": [],
+      "status": "incompatible",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "recommendedPlugins": [],
+      "title": "工具补丁与手机版不兼容",
+      "reason": "此模组依赖电脑版专有方法签名，在手机版启动阶段安装补丁失败并报错。",
+      "suggestion": "请禁用或卸载此模组。"
+    },
+    {
+      "modId": "barteke22.FishingInfoOverlays",
+      "aliases": [],
+      "status": "incompatible",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "recommendedPlugins": [],
+      "title": "钓鱼浮层与手机版不兼容",
+      "reason": "此模组反射绑定电脑版钓鱼界面内部方法，在手机版启动阶段绑定失败并崩溃。",
+      "suggestion": "请禁用或卸载此模组。"
+    },
+    {
+      "modId": "berkayylmao.ShipAnything",
+      "aliases": [],
+      "status": "incompatible",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "recommendedPlugins": [],
+      "title": "出货菜单补丁与手机版不兼容",
+      "reason": "此模组依赖电脑版 ShippingMenu.itemValues 字段，手机版出货菜单结构不同导致启动报错。",
+      "suggestion": "请禁用或卸载此模组。"
+    },
+    {
+      "modId": "mushymato.CompactSearchableShopMenu",
+      "aliases": [],
+      "status": "incompatible",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "recommendedPlugins": [],
+      "title": "商店菜单改造与手机版不兼容",
+      "reason": "此模组的网格、搜索框与批量购买补丁全部依赖电脑版商店界面，在手机版均无法生效。",
+      "suggestion": "请禁用或卸载此模组。"
+    },
+    {
+      "modId": "Night.Gaming",
+      "aliases": [],
+      "status": "incompatible",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "recommendedPlugins": [],
+      "title": "夜间工作补丁与手机版不兼容",
+      "reason": "此模组对 Game1.UpdateOther 的 IL 改写与手机版方法结构冲突，启动阶段生成无效字节码并报错。",
+      "suggestion": "请禁用或卸载此模组。"
+    },
+    {
+      "modId": "Goldenrevolver.HorseOverhaul",
+      "aliases": [],
+      "status": "incompatible",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "recommendedPlugins": [],
+      "title": "马匹大修补丁与手机版不兼容",
+      "reason": "此模组的脚步声等 IL 改写补丁依赖电脑版字节码结构，在手机版安装必需补丁失败。",
+      "suggestion": "请禁用或卸载此模组。"
     },
     {
       "modId": "spacechase0.SpaceCore",
@@ -226,6 +369,21 @@
       "title": "需要收集包兼容性补丁",
       "reason": "此模组的背包页初始化需要适配手机版。",
       "suggestion": "请安装或启用下列兼容性补丁。"
+    },
+    {
+      "modId": "aedenthorn.MobilePhone",
+      "aliases": [],
+      "status": "needs_patch",
+      "severity": "info",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "recommendedPlugins": [
+        "MobilePhoneFix"
+      ],
+      "title": "建议安装手机模组适配补丁",
+      "reason": "手机版中该模组的图标停靠位置、缩放后界面尺寸与触控拖动需要兼容性补丁辅助适配。",
+      "suggestion": "请在兼容性补丁中安装「手机模组适配」（MobilePhoneFix）。"
     },
     {
       "modId": "CJBok.ItemSpawner",

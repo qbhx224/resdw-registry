@@ -1,5 +1,5 @@
 {
-  "version": "4.5.2.8",
+  "version": "4.5.2.9",
   "minGameVersion": "1.6.15.3",
-  "changelog": "适配星露谷物语 1.6.15.3，完成安卓运行时核心架构模块化重构：将兼容重写层（AndroidInstructionMetadata / AndroidMethodRedirectHandler / Menu、SaveGame、Graphics、PlatformApi 兼容桥）、宿主与分帧加载调度层（AndroidRuntimeBootstrap / AndroidModBootCoordinator / AndroidContentBootGate / AndroidSaveLoadScheduler / AndroidSaveArchiveService）及音频流解码层全面重构并迁入 StardewModdingAPI.AndroidRuntime；音频兼容层改用 ConditionalWeakTable 追踪音高状态避免音效实例泄漏，Ogg/Vorbis 流解码改为 BinaryPrimitives 直写 PCM16 环形缓冲降低播放期临时内存分配；保留 Mobile/ 下 IMobileFixPlugin v2 与 MobileCommandTool/MobileInputTool 公共契约以完全兼容全部兼容性补丁与虚拟按键模组，更新后自动刷新模组重写缓存。"
+  "changelog": "修复 300+ 模组重负载启动卡死（语言切换订阅者异常隔离、标题页恢复与 5 秒超时保护）；修复安卓流式 WaveBank 替换空指针及 OGG 音频流尾音/停止防死锁/循环重播问题；新增地图截图自动创建父目录、Type.GetMethod(string, Type[]) 签名兼容重定向、Harmony 特性补丁尾部可选参数兜底及 CarpenterMenu.SetNewActiveBlueprint 映射，修通 DailyScreenshot、Satchels、MachineUpgradeSystem 与 MMAP 等模组；优化 AndroidSaveStreamOptimizer 按独立缓冲区记录载荷长度。"
 }
