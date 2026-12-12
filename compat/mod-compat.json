@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026.12.09.1",
-  "updatedAt": "2026-12-09T12:45:00Z",
+  "version": "2026.12.12.1",
+  "updatedAt": "2026-12-12T08:10:00Z",
   "rules": [
     {
       "modId": "spacechase0.BiggerBackpack",
@@ -878,6 +878,38 @@
       "title": "与安卓端背包界面架构不兼容",
       "reason": "深度改写 PC 版 InventoryMenu 像素网格并依赖 PC 独有的 uiScreen/InventoryPage 内部结构，与安卓触屏背包界面冲突。",
       "suggestion": "请禁用或移除该模组。"
+    },
+    {
+      "modId": "ZeroXPatch.TextureCachePurge",
+      "aliases": [],
+      "status": "caution",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "recommendedPlugins": [],
+      "conflictsWithPlugins": [
+        "HeavyModPerfFix"
+      ],
+      "title": "与「重型模组优化」功能重复",
+      "reason": "当前已开启兼容性补丁「重型模组优化（HeavyModPerfFix）」，其内置的过夜黑屏贴图清理已覆盖此模组功能；同时开启可能重复清理导致过夜卡顿或花屏。",
+      "suggestion": "建议关闭此模组；如关闭「重型模组优化」则可正常使用。"
+    },
+    {
+      "modId": "ZeroXPatch.StardewStabilizer",
+      "aliases": [],
+      "status": "caution",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "recommendedPlugins": [],
+      "conflictsWithPlugins": [
+        "HeavyModPerfFix"
+      ],
+      "title": "与「重型模组优化」功能重复",
+      "reason": "当前已开启兼容性补丁「重型模组优化（HeavyModPerfFix）」，启动器与补丁已内置安卓内存回收与原生堆归还；同时开启可能重复触发 GC 引起掉帧。",
+      "suggestion": "建议关闭此模组；如关闭「重型模组优化」则可正常使用。"
     }
   ]
 }

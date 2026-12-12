@@ -1,5 +1,5 @@
 {
-  "version": "4.5.2.9",
+  "version": "4.5.2.10",
   "minGameVersion": "1.6.15.3",
-  "changelog": "修复 300+ 模组重负载启动卡死（语言切换订阅者异常隔离、标题页恢复与 5 秒超时保护）；修复安卓流式 WaveBank 替换空指针及 OGG 音频流尾音/停止防死锁/循环重播问题；新增地图截图自动创建父目录、Type.GetMethod(string, Type[]) 签名兼容重定向、Harmony 特性补丁尾部可选参数兜底及 CarpenterMenu.SetNewActiveBlueprint 映射，修通 DailyScreenshot、Satchels、MachineUpgradeSystem 与 MMAP 等模组；优化 AndroidSaveStreamOptimizer 按独立缓冲区记录载荷长度。"
+  "changelog": "每日存档备份改为临时目录与临时压缩包原子落盘，中断后自动清理残留并支持下次启动重试；插件加载扫描跳过 QuickSaves、rolling 等数据子目录提升启动速度；地图属性缓存对外返回独立副本防止模组互相篡改；插件每帧回调与渲染步进回调去重并逐项异常隔离；统一缓存播放与流式播放对多声道（含 5.1/6 声道）OGG 音频的立体声下混处理。"
 }
