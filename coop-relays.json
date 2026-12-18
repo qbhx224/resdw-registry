@@ -1,0 +1,53 @@
+[
+  {
+    "id": "cn-sh",
+    "name": "上海公共节点",
+    "i18n": {
+      "zh_Hant": {
+        "name": "上海公共節點"
+      },
+      "en": {
+        "name": "Shanghai (CN)"
+      }
+    },
+    "uri": "tcp://et1.fuis.top:11010",
+    "region": "CN",
+    "priority": 100,
+    "enabled": true,
+    "relayCapable": true
+  },
+  {
+    "id": "cn-wh",
+    "name": "武汉 WSS 节点",
+    "i18n": {
+      "zh_Hant": {
+        "name": "武漢 WSS 節點"
+      },
+      "en": {
+        "name": "Wuhan WSS (CN)"
+      }
+    },
+    "uri": "wss://et.chinokou.cn:443",
+    "region": "CN",
+    "priority": 95,
+    "enabled": true,
+    "relayCapable": true
+  },
+  {
+    "id": "cn-gz",
+    "name": "广州移动节点",
+    "i18n": {
+      "zh_Hant": {
+        "name": "廣州移動節點"
+      },
+      "en": {
+        "name": "Guangzhou (CN)"
+      }
+    },
+    "uri": "tcp://183.230.36.171:11010",
+    "region": "CN",
+    "priority": 90,
+    "enabled": true,
+    "relayCapable": true
+  }
+]

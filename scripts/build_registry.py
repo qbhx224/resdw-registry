@@ -143,7 +143,7 @@ def build_launcher_entry() -> dict | None:
         m = re.search(r"resdw-launcher-(.+)\.apk$", apk_path.name, re.IGNORECASE)
         version = m.group(1) if m else "0.0.0"
 
-    return {
+    entry = {
         "version": version,
         "versionCode": int(meta.get("versionCode") or 0),
         "publishedAt": str(meta.get("publishedAt") or ""),
@@ -152,6 +152,9 @@ def build_launcher_entry() -> dict | None:
         "sizeBytes": apk_path.stat().st_size,
         "sha256": sha256_file(apk_path),
     }
+    if isinstance(meta.get("i18n"), dict) and meta["i18n"]:
+        entry["i18n"] = meta["i18n"]
+    return entry
 
 
 def build_smapi_entry() -> dict | None:
@@ -170,7 +173,7 @@ def build_smapi_entry() -> dict | None:
     best = max(zips, key=lambda p: semver_key(extract_version_from_name(p.name)))
     version = str(meta.get("version") or extract_version_from_name(best.name))
     verify_smapi_zip(best, version)
-    return {
+    entry = {
         "version": version,
         "minGameVersion": str(meta.get("minGameVersion") or "1.6.15.3"),
         "changelog": str(meta.get("changelog") or ""),
@@ -178,6 +181,9 @@ def build_smapi_entry() -> dict | None:
         "sizeBytes": best.stat().st_size,
         "sha256": sha256_file(best),
     }
+    if isinstance(meta.get("i18n"), dict) and meta["i18n"]:
+        entry["i18n"] = meta["i18n"]
+    return entry
 
 
 def inspect_plugin_zip(zip_path: Path) -> tuple[str | None, dict]:
@@ -251,6 +257,8 @@ def build_plugins() -> tuple[dict | None, list[dict]]:
             "sizeBytes": zip_path.stat().st_size,
             "sha256": sha256_file(zip_path),
         }
+        if isinstance(info.get("i18n"), dict) and info["i18n"]:
+            entry["i18n"] = info["i18n"]
 
         prev = plugins_by_id.get(plugin_id)
         if prev is None or semver_key(version) >= semver_key(prev["version"]):
@@ -291,6 +299,27 @@ def build_compat_entry() -> dict | None:
     }
 
 
+def build_coop_relays() -> list[dict]:
+    path = ROOT / "coop-relays.json"
+    if not path.exists():
+        return []
+    rows = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(rows, list):
+        raise SystemExit("ERROR: coop-relays.json must contain an array")
+    ids, uris = set(), set()
+    for row in rows:
+        if (not isinstance(row, dict)
+                or not all(isinstance(row.get(k), str) and row[k] for k in ("id", "name", "uri", "region"))
+                or not row["uri"].startswith(("tcp://", "wss://"))
+                or type(row.get("priority")) is not int
+                or not all(isinstance(row.get(k), bool) for k in ("enabled", "relayCapable"))
+                or row["id"] in ids or row["uri"] in uris):
+            raise SystemExit("ERROR: invalid or duplicate co-op relay")
+        ids.add(row["id"])
+        uris.add(row["uri"])
+    return rows
+
+
 def main() -> None:
     r2_base = os.environ.get("R2_PUBLIC_BASE_URL", "https://resdw.qbhx123.top").rstrip("/")
     cnb_repo = os.environ.get("CNB_REPO_PATH", "resdw/resdw-github-sync").strip("/")
@@ -306,14 +335,30 @@ def main() -> None:
         "license": "GPL-3.0-only",
         "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "mirrors": [
-            {"id": "r2", "name": "官方加速 (R2)", "baseUrl": r2_base},
-            {"id": "cnb", "name": "国内直连 (CNB)", "baseUrl": f"https://cnb.cool/{cnb_repo}/-/git/raw/main"},
-            {"id": "github", "name": "GitHub 官方", "baseUrl": f"https://raw.githubusercontent.com/{gh_repo}/main"},
+            {
+                "id": "r2",
+                "name": "官方加速 (R2)",
+                "i18n": {"zh_Hant": {"name": "官方加速 (R2)"}, "en": {"name": "Official CDN (R2)"}},
+                "baseUrl": r2_base,
+            },
+            {
+                "id": "cnb",
+                "name": "国内直连 (CNB)",
+                "i18n": {"zh_Hant": {"name": "國內直連 (CNB)"}, "en": {"name": "China Direct (CNB)"}},
+                "baseUrl": f"https://cnb.cool/{cnb_repo}/-/git/raw/main",
+            },
+            {
+                "id": "github",
+                "name": "GitHub 官方",
+                "i18n": {"zh_Hant": {"name": "GitHub 官方"}, "en": {"name": "GitHub Official"}},
+                "baseUrl": f"https://raw.githubusercontent.com/{gh_repo}/main",
+            },
         ],
         "launcher": launcher,
         "smapi": smapi,
         "sharedLib": shared_lib,
         "plugins": plugins,
+        "coopRelays": build_coop_relays(),
     }
     if compat is not None:
         registry["compat"] = compat

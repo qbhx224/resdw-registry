@@ -1,7 +1,15 @@
 {
-  "version": "0.9.0-beta.8",
-  "versionCode": 107,
-  "publishedAt": "2026-12-12",
-  "file": "resdw-launcher-0.9.0-beta.8.apk",
-  "changelog": "• 自定义 AI 日志排错与体验重排：设置页新增「AI 日志排错」，支持 DeepSeek、Kimi、硅基流动、智谱 GLM 或自定义接口并自动拉取模型列表；按日志指纹持久化缓存结果省 token，日志页重排并优先唤起豆包 / DeepSeek 客户端。\n• 存档安全、备份原子化与启动防误触：隐藏农场恢复清晨备份改为原地恢复并保留 Mod 附加文件；首次导入校验主存档文件并点名提示残缺项；手动存档/模组备份改为原子写入防半成品；启动准备期间拦截手动启停或删除模组。\n• 平铺压缩包安装与低内存流式解压：修复根目录直接放 manifest.json 的平铺模组压缩包（如 Sunberry Village）无法安装的问题；Rust 扫描器支持全字段大小写无关解析，首次准备资源改为流式分块解压显著降低内存峰值。\n• 界面精简与配套升级建议：优化设置页二级标题单行展示，备份页仅保留「存档」与「模组」筛选；升级后建议同步更新 SMAPI 核心至 4.5.2.10，并在「兼容性补丁」更新「重型模组优化」2.2.1、「多人联机增强」2.0.2、「屏幕快捷键」2.2.1、「智能存档」2.0.2 与新增的「Sunberry Village 修复」1.0.0。"
+  "version": "0.9.0-beta.9",
+  "versionCode": 108,
+  "publishedAt": "2026-12-18",
+  "file": "resdw-launcher-0.9.0-beta.9.apk",
+  "changelog": "• 异地联机（Beta，默认关闭）：在「设置 → 异地联机 (Beta)」开启后，可在启动页免 VPN 建立或加入远程房间（基于 EasyTier 双端 no_tun 组网，不冲突系统代理/加速器）；内置 3 个国内公共节点、支持智能选点 / 优先自定义 / 仅自定义策略与自建节点 Docker 指南，配套前置环境检查与一键脱敏「联机诊断」（含游戏农场 UDP 探测）。\n• 简体 / 繁体 / 英文三语本地化：启动器界面、引导页、系统弹窗、文本长按菜单、AI 日志诊断提示词与缓存、屏幕按键默认方案、游戏加载遮罩及全部 19 个兼容性补丁全面支持简体中文、繁體中文与 English，默认跟随系统语言，可在「外观与主题」及引导页随时切换。\n• Mod 方案打包分享增强：Mod 方案导出 .zip 新增可选附带关联存档（默认不勾选）、屏幕按键方案与白名单兼容性补丁配置，支持导出前体积估算；导入时隔离 Mods/ 与 Extras/、同名存档默认跳过不覆盖、保留已有 Mod 配置并支持失败回滚，完全兼容旧版导入。\n• 全局 UI 一致性与交互精修：统一二级页面、搜索框、选择框与横屏 5 Tab 侧栏适配，长标题自动单行滚动展示，日志页去除多余顶部刷新按钮保留下拉刷新，修复无障碍按钮语义与长文本截断。\n• 配套更新建议：升级后建议在「SMAPI」页将核心更新至 4.5.2.11，并在「兼容性补丁」中将「多人联机增强」更新至 2.1.0（异地联机必需）及同步更新其他补丁以获得完整多语言支持。",
+  "i18n": {
+    "zh_Hant": {
+      "changelog": "• 遠端連線（Beta，預設關閉）：於「設定 → 遠端連線 (Beta)」開啟後，可在啟動頁免 VPN 建立或加入遠端房間（基於 EasyTier 雙端 no_tun 組網，不衝突系統代理）；內建 3 個公共節點、支援智慧選點／優先自訂／僅自訂策略與自建節點 Docker 指南，提供前置環境檢查與一鍵脫敏「連線診斷」（含農場 UDP 探測）。\n• 簡體／繁體／英文三語在地化：啟動器介面、引導頁、系統彈窗、文字長按選單、AI 日誌診斷提示與快取、螢幕按鍵預設方案、遊戲載入畫面及全部 19 個相容性補丁全面支援簡體中文、繁體中文與 English，預設跟隨系統語言並可隨時切換。\n• 模組方案打包分享強化：模組方案匯出 .zip 新增可選附帶關聯存檔（預設不勾選）、螢幕按鍵方案與白名單相容性補丁設定，並支援匯出前容量估算；匯入時隔離 Mods/ 與 Extras/、同名存檔預設略過不覆蓋、保留既有模組設定且支援失敗回滾，向下相容舊版匯入。\n• 全域 UI 一致性與互動精修：統一二級頁面、搜尋框、選單與橫螢幕 5 Tab 側欄適配，過長標題自動單行捲動顯示，日誌頁移除多餘頂部重新整理按鈕並修正無障礙按鈕語意。\n• 配套更新建議：升級後建議將 SMAPI 核心更新至 4.5.2.11，並在「相容性補丁」更新「多人連線增強」至 2.1.0（遠端連線必需）及同步更新其餘補丁以獲得多語支援。"
+    },
+    "en": {
+      "changelog": "• Remote Co-op (Beta, off by default): Enable under Settings → Remote Co-op (Beta) to host or join remote rooms directly from the Start page without VPN conflicts (dual no_tun EasyTier networking). Includes relay latency probing, Smart / Prefer Custom / Custom Only node strategies, a built-in Docker self-hosting guide, environment preflight checks, and one-tap redacted Co-op Diagnostics with live farm UDP probing.\n• Full Trilingual Localization (Simplified / Traditional Chinese & English): Complete localization across the launcher UI, onboarding, system dialogs, text selection menus, AI log diagnosis prompts/cache, screen-key presets, startup loading overlay, and all 19 Compatibility Plugins, following system locale by default with instant switching.\n• Mod Profile Bundle Extras: Exporting a .zip mod profile now supports optional linked saves (unchecked by default), screen-key presets, and allowlisted Compatibility Plugin settings with live size estimation. Imports isolate Mods/ and Extras/, skip conflicting saves without overwriting, preserve existing mod configs, and roll back cleanly on failure while staying backward-compatible.\n• UI Consistency & Ergonomics: Unified MD3 styling across all sub-pages, search bars, dialogs, and compact landscape 5-tab navigation; added automatic single-line marquee for overflowing titles, removed the redundant Logs refresh button, and improved accessibility labels.\n• Recommended Companion Updates: Update SMAPI Core to 4.5.2.11 and update Multiplayer Enhancements (MobileCoopEnhancer) to 2.1.0 (required for Remote Co-op) plus other plugins under Compatibility Plugins for full multilingual support."
+    }
+  }
 }

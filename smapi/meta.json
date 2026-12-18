@@ -1,5 +1,13 @@
 {
-  "version": "4.5.2.10",
+  "version": "4.5.2.11",
   "minGameVersion": "1.6.15.3",
-  "changelog": "每日存档备份改为临时目录与临时压缩包原子落盘，中断后自动清理残留并支持下次启动重试；插件加载扫描跳过 QuickSaves、rolling 等数据子目录提升启动速度；地图属性缓存对外返回独立副本防止模组互相篡改；插件每帧回调与渲染步进回调去重并逐项异常隔离；统一缓存播放与流式播放对多声道（含 5.1/6 声道）OGG 音频的立体声下混处理。"
+  "changelog": "支持接收启动器透传的多语言加载进度文案（简体中文 / 繁體中文 / English），游戏启动遮罩提示随启动器语言实时同步。",
+  "i18n": {
+    "zh_Hant": {
+      "changelog": "支援接收啟動器透傳的多語言載入進度文案（簡體中文／繁體中文／English），遊戲啟動遮罩提示隨啟動器語言即時同步。"
+    },
+    "en": {
+      "changelog": "Reads localized startup loading and ready messages passed from the launcher via AppContext, syncing the in-game loading overlay with the selected launcher language (Simplified Chinese, Traditional Chinese, and English)."
+    }
+  }
 }
