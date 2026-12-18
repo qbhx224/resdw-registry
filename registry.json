@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-12-18T08:51:06Z",
+  "updatedAt": "2026-12-18T09:04:17Z",
   "mirrors": [
     {
       "id": "r2",
@@ -65,8 +65,8 @@
     "minGameVersion": "1.6.15.3",
     "changelog": "支持接收启动器透传的多语言加载进度文案（简体中文 / 繁體中文 / English），游戏启动遮罩提示随启动器语言实时同步。",
     "path": "smapi/smapi-core-4.5.2.11.zip",
-    "sizeBytes": 1505020,
-    "sha256": "4b6a41dd33a92fecfd22566782b465b28e0cfc83e8416813041578c0dfc18329",
+    "sizeBytes": 1505031,
+    "sha256": "1f8088fa43d42f99869871b6fc127e858fa64276d7e4c4380af065b85407bf9e",
     "i18n": {
       "zh_Hant": {
         "changelog": "支援接收啟動器透傳的多語言載入進度文案（簡體中文／繁體中文／English），遊戲啟動遮罩提示隨啟動器語言即時同步。"
@@ -560,7 +560,7 @@
     "updatedAt": "2026-12-12T08:10:00Z",
     "ruleCount": 66,
     "path": "compat/mod-compat.json",
-    "sizeBytes": 30186,
-    "sha256": "b54d408e7b235b737217f733d927acc0a39c5c19aae591af565b47773b017587"
+    "sizeBytes": 31101,
+    "sha256": "936c3896eb2140f4c8ccf52406ddd4d9d97a486686a4ee8011fca59e0276b0d4"
   }
 }
