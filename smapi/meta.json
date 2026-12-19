@@ -1,5 +1,5 @@
 {
-  "version": "4.5.2.0",
+  "version": "4.5.2.3",
   "minGameVersion": "1.6.15.3",
   "changelog": "SMAPI 4.5.2 Android 正式版基线：内置多语言启动遮罩透传、每日清晨原子备份、插件扫描剪枝、独立帧更新隔离与多声道 OGG 混音修复，完整适配 ReSDW v1.0.0。",
   "i18n": {
