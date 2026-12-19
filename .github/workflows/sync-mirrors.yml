@@ -9,6 +9,7 @@ on:
       - 'smapi/**'
       - 'plugins/**'
       - 'compat/**'
+      - 'coop-relays.json'
       - 'scripts/**'
       - 'README.md'
       - 'LICENSE'
