@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-12-18T09:05:12Z",
+  "updatedAt": "2026-12-19T09:10:46Z",
   "mirrors": [
     {
       "id": "r2",
@@ -44,35 +44,35 @@
     }
   ],
   "launcher": {
-    "version": "0.9.0-beta.9",
-    "versionCode": 108,
-    "publishedAt": "2026-12-18",
-    "changelog": "• 异地联机（Beta，默认关闭）：在「设置 → 异地联机 (Beta)」开启后，可在启动页免 VPN 建立或加入远程房间（基于 EasyTier 双端 no_tun 组网，不冲突系统代理/加速器）；内置 3 个国内公共节点、支持智能选点 / 优先自定义 / 仅自定义策略与自建节点 Docker 指南，配套前置环境检查与一键脱敏「联机诊断」（含游戏农场 UDP 探测）。\n• 简体 / 繁体 / 英文三语本地化：启动器界面、引导页、系统弹窗、文本长按菜单、AI 日志诊断提示词与缓存、屏幕按键默认方案、游戏加载遮罩及全部 19 个兼容性补丁全面支持简体中文、繁體中文与 English，默认跟随系统语言，可在「外观与主题」及引导页随时切换。\n• Mod 方案打包分享增强：Mod 方案导出 .zip 新增可选附带关联存档（默认不勾选）、屏幕按键方案与白名单兼容性补丁配置，支持导出前体积估算；导入时隔离 Mods/ 与 Extras/、同名存档默认跳过不覆盖、保留已有 Mod 配置并支持失败回滚，完全兼容旧版导入。\n• 全局 UI 一致性与交互精修：统一二级页面、搜索框、选择框与横屏 5 Tab 侧栏适配，长标题自动单行滚动展示，日志页去除多余顶部刷新按钮保留下拉刷新，修复无障碍按钮语义与长文本截断。\n• 配套更新建议：升级后建议在「SMAPI」页将核心更新至 4.5.2.11，并在「兼容性补丁」中将「多人联机增强」更新至 2.1.0（异地联机必需）及同步更新其他补丁以获得完整多语言支持。",
-    "path": "launcher/resdw-launcher-0.9.0-beta.9.apk",
-    "sizeBytes": 51371797,
-    "sha256": "b48627a4ed7aa2b9f88da40ef569a668b5917515d6c186fb711098ba3b50440a",
+    "version": "1.0.0",
+    "versionCode": 109,
+    "publishedAt": "2026-12-19",
+    "changelog": "• v1.0.0 正式版发布与开源：启动器正式进入 1.0.0 稳定阶段，源代码以 GPLv3 开源发布至 GitHub（qbhx224/ReSDW-Launcher），同步上线 SMAPI 4.5.2.0 正式基线与全套 19 个三语兼容性补丁更新。\n• 引导页与隐私说明完善：引导页第 1 页语言切换移至右上角胶囊按钮，删除第 3 页重复语言设置；隐私与联网说明同步补全启动更新检查、AI 排错与异地联机的真实联网场景。\n• 关于软件页升级与自愿赞赏：GitHub 链接指向正式开源仓库，交流群与诊断包文案切换为正式版表述；新增「支持开发」弹窗（支持支付宝一键直达付款页与微信赞赏码自动存图并跳扫一扫）。\n• 完整涵盖历次内测特性：简/繁/英全栈三语支持、异地联机（Beta，默认关闭）与联机诊断、BYOK AI 日志排错、Mod 方案附带存档/按键/插件配置打包分享及全局 MD3 UI 统一。",
+    "path": "launcher/resdw-launcher-1.0.0.apk",
+    "sizeBytes": 51806157,
+    "sha256": "53b6029587caa9226cbafec79bf9b5110e295ec8f59e22efd37c2c84f69d8a26",
     "i18n": {
       "zh_Hant": {
-        "changelog": "• 遠端連線（Beta，預設關閉）：於「設定 → 遠端連線 (Beta)」開啟後，可在啟動頁免 VPN 建立或加入遠端房間（基於 EasyTier 雙端 no_tun 組網，不衝突系統代理）；內建 3 個公共節點、支援智慧選點／優先自訂／僅自訂策略與自建節點 Docker 指南，提供前置環境檢查與一鍵脫敏「連線診斷」（含農場 UDP 探測）。\n• 簡體／繁體／英文三語在地化：啟動器介面、引導頁、系統彈窗、文字長按選單、AI 日誌診斷提示與快取、螢幕按鍵預設方案、遊戲載入畫面及全部 19 個相容性補丁全面支援簡體中文、繁體中文與 English，預設跟隨系統語言並可隨時切換。\n• 模組方案打包分享強化：模組方案匯出 .zip 新增可選附帶關聯存檔（預設不勾選）、螢幕按鍵方案與白名單相容性補丁設定，並支援匯出前容量估算；匯入時隔離 Mods/ 與 Extras/、同名存檔預設略過不覆蓋、保留既有模組設定且支援失敗回滾，向下相容舊版匯入。\n• 全域 UI 一致性與互動精修：統一二級頁面、搜尋框、選單與橫螢幕 5 Tab 側欄適配，過長標題自動單行捲動顯示，日誌頁移除多餘頂部重新整理按鈕並修正無障礙按鈕語意。\n• 配套更新建議：升級後建議將 SMAPI 核心更新至 4.5.2.11，並在「相容性補丁」更新「多人連線增強」至 2.1.0（遠端連線必需）及同步更新其餘補丁以獲得多語支援。"
+        "changelog": "• v1.0.0 正式版發佈與開源：啟動器正式進入 1.0.0 穩定階段，原始碼以 GPLv3 開源發佈至 GitHub（qbhx224/ReSDW-Launcher），同步上線 SMAPI 4.5.2.0 正式基線與全套 19 個三語相容性補丁更新。\n• 引導頁與隱私說明完善：引導頁第 1 頁語言切換移至右上角按鈕，移除第 3 頁重複語言設定；隱私與連線說明同步補全啟動更新檢查、AI 排錯與遠端連線的實際連線情境。\n• 關於軟體頁升級與自願贊助：GitHub 連結指向正式開源儲存庫，交流群與診斷報告文案切換為正式版用語；新增「支持開發」彈窗（支援支付寶一鍵直達付款頁與微信讚賞碼自動存圖跳掃一掃）。\n• 完整涵蓋歷次內測功能：簡/繁/英全棧三語支援、遠端連線（Beta，預設關閉）與連線診斷、BYOK AI 日誌排錯、模組方案打包分享及全域 MD3 UI 統一。"
       },
       "en": {
-        "changelog": "• Remote Co-op (Beta, off by default): Enable under Settings → Remote Co-op (Beta) to host or join remote rooms directly from the Start page without VPN conflicts (dual no_tun EasyTier networking). Includes relay latency probing, Smart / Prefer Custom / Custom Only node strategies, a built-in Docker self-hosting guide, environment preflight checks, and one-tap redacted Co-op Diagnostics with live farm UDP probing.\n• Full Trilingual Localization (Simplified / Traditional Chinese & English): Complete localization across the launcher UI, onboarding, system dialogs, text selection menus, AI log diagnosis prompts/cache, screen-key presets, startup loading overlay, and all 19 Compatibility Plugins, following system locale by default with instant switching.\n• Mod Profile Bundle Extras: Exporting a .zip mod profile now supports optional linked saves (unchecked by default), screen-key presets, and allowlisted Compatibility Plugin settings with live size estimation. Imports isolate Mods/ and Extras/, skip conflicting saves without overwriting, preserve existing mod configs, and roll back cleanly on failure while staying backward-compatible.\n• UI Consistency & Ergonomics: Unified MD3 styling across all sub-pages, search bars, dialogs, and compact landscape 5-tab navigation; added automatic single-line marquee for overflowing titles, removed the redundant Logs refresh button, and improved accessibility labels.\n• Recommended Companion Updates: Update SMAPI Core to 4.5.2.11 and update Multiplayer Enhancements (MobileCoopEnhancer) to 2.1.0 (required for Remote Co-op) plus other plugins under Compatibility Plugins for full multilingual support."
+        "changelog": "• v1.0.0 Stable Release & Open Source: ReSDW Launcher reaches v1.0.0 stable under GPLv3 at github.com/qbhx224/ReSDW-Launcher, shipping alongside the SMAPI 4.5.2.0 Android baseline and updated trilingual Compatibility Plugins.\n• Onboarding & Privacy Refinement: Moved the onboarding page-1 language switcher to a top-right pill button, removed the duplicate language picker on page 3, and updated the privacy notice to accurately cover startup update checks, AI diagnosis, and Remote Co-op.\n• Official About Page & Voluntary Support: Pointed GitHub links to the official repository, updated community and diagnostics copy for stable release, and added an optional Support Development sheet with direct Alipay launch and WeChat Scanner helper.\n• All Previous Highlights Included: Full Simplified/Traditional Chinese & English localization, Remote Co-op (Beta, off by default) with diagnostics, BYOK AI log diagnosis, Mod Profile bundle extras, and unified MD3 UI."
       }
     }
   },
   "smapi": {
-    "version": "4.5.2.11",
+    "version": "4.5.2.0",
     "minGameVersion": "1.6.15.3",
-    "changelog": "支持接收启动器透传的多语言加载进度文案（简体中文 / 繁體中文 / English），游戏启动遮罩提示随启动器语言实时同步。",
-    "path": "smapi/smapi-core-4.5.2.11.zip",
-    "sizeBytes": 1505031,
-    "sha256": "1f8088fa43d42f99869871b6fc127e858fa64276d7e4c4380af065b85407bf9e",
+    "changelog": "SMAPI 4.5.2 Android 正式版基线：内置多语言启动遮罩透传、每日清晨原子备份、插件扫描剪枝、独立帧更新隔离与多声道 OGG 混音修复，完整适配 ReSDW v1.0.0。",
+    "path": "smapi/smapi-core-4.5.2.0.zip",
+    "sizeBytes": 1504973,
+    "sha256": "c9b2150503a568a9139f91597dafe4bb79ccd5bf4db10d60010744ebc16abfbb",
     "i18n": {
       "zh_Hant": {
-        "changelog": "支援接收啟動器透傳的多語言載入進度文案（簡體中文／繁體中文／English），遊戲啟動遮罩提示隨啟動器語言即時同步。"
+        "changelog": "SMAPI 4.5.2 Android 正式版基線：內建多語啟動遮罩透傳、每日清晨原子備份、外掛掃描剪枝、獨立影格更新隔離與多聲道 OGG 混音修復，完整適配 ReSDW v1.0.0。"
       },
       "en": {
-        "changelog": "Reads localized startup loading and ready messages passed from the launcher via AppContext, syncing the in-game loading overlay with the selected launcher language (Simplified Chinese, Traditional Chinese, and English)."
+        "changelog": "SMAPI 4.5.2 Android stable baseline for ReSDW v1.0.0: localized startup overlay messages, atomic daily save backups, plugin scan pruning, isolated tick dispatch, and multichannel OGG downmix fixes."
       }
     }
   },
@@ -86,14 +86,14 @@
     {
       "id": "CjbItemSpawnerFix",
       "name": "CJB 物品生成手机适配",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "description": "手机上打开 CJB 物品生成器时显示完整的 36 格物品栏，修正翻页箭头和搜索键盘，并支持在物品栏上下滑动翻页。",
       "targetModId": "CJBok.ItemSpawner",
       "configEditor": "none",
       "hotReload": false,
-      "path": "plugins/CjbItemSpawnerFix-2.0.2.zip",
-      "sizeBytes": 9769,
-      "sha256": "20eb7ab9816d0af21fb60475b6d264f4fc0c067600b1c5131f9919180e1e2547",
+      "path": "plugins/CjbItemSpawnerFix-2.0.3.zip",
+      "sizeBytes": 9778,
+      "sha256": "b025ab5f124220ce915a87cf3b038de7c981552da828a0b87f667181c4717d15",
       "i18n": {
         "zh_Hant": {
           "name": "CJB 物品生成器行動版支援",
@@ -108,14 +108,14 @@
     {
       "id": "LookupAnythingFix",
       "name": "LookupAnything 手机适配",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "修正 LookupAnything 模组的手机搜索键盘和页面裁剪，支持上下滑动、按查询键后点选目标，以及在地图上原地长按查询。",
       "targetModId": "Pathoschild.LookupAnything",
       "configEditor": "schema",
       "hotReload": false,
-      "path": "plugins/LookupAnythingFix-1.0.1.zip",
-      "sizeBytes": 15170,
-      "sha256": "6fddda84820970db9004b13e77f9a1fa6598af8a43ef37948a38cfe9ca277993",
+      "path": "plugins/LookupAnythingFix-1.0.2.zip",
+      "sizeBytes": 15173,
+      "sha256": "3c44e34e7a5172e94c036e86197b1157426e822e7a25ea83facf2153f04c35f8",
       "i18n": {
         "zh_Hant": {
           "name": "LookupAnything",
@@ -130,14 +130,14 @@
     {
       "id": "MobileModUiFix",
       "name": "Mod 界面触控与键盘适配",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "description": "为第三方模组的搜索框和命名框补全软键盘，为缺少返回按钮的界面补上原生按钮，放大剧情跳过按钮，并修复部分模组在安卓端的绘图兼容问题。",
       "targetModId": "",
       "configEditor": "schema",
       "hotReload": false,
-      "path": "plugins/MobileModUiFix-1.3.1.zip",
-      "sizeBytes": 20555,
-      "sha256": "6f50f704217554b9886863c07d6390c9e1106b1f264ac7d00a509f8b975cb0a6",
+      "path": "plugins/MobileModUiFix-1.3.2.zip",
+      "sizeBytes": 20554,
+      "sha256": "301c25a7f22aeb0cb38c4767aa3ccc2dce5266638f719a5286b21102ce49df4a",
       "i18n": {
         "zh_Hant": {
           "name": "模組介面觸控與鍵盤支援",
@@ -152,14 +152,14 @@
     {
       "id": "SunberryVillageFix",
       "name": "Sunberry Village 修复",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "装了「Sunberry Village」建议开启：修复安卓 Mono 运行时提前触发 TarotManager 静态构造导致 BuffIcons 资产未注册即加载、进而使模组启动崩溃的问题。",
       "targetModId": "SunberryTeam.SBVSMAPI",
       "configEditor": "none",
       "hotReload": false,
-      "path": "plugins/SunberryVillageFix-1.0.1.zip",
+      "path": "plugins/SunberryVillageFix-1.0.2.zip",
       "sizeBytes": 4706,
-      "sha256": "e1f678e4b90e28bc34d2b671ef513ac42762f30cb3732c29e1e4bfaf671fa49f",
+      "sha256": "91e203df58653546afcc08b343ee674ff163c8a39655de35167e2988b6f3d6a8",
       "i18n": {
         "zh_Hant": {
           "name": "Sunberry Village 修正",
@@ -174,14 +174,14 @@
     {
       "id": "TitleExitButton",
       "name": "主界面退出按钮",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "description": "在游戏开始界面的右下角加一个退出按钮，点一下就能干净关闭游戏并回到启动器，不用强杀后台。",
       "targetModId": "",
       "configEditor": "schema",
       "hotReload": true,
-      "path": "plugins/TitleExitButton-2.0.1.zip",
-      "sizeBytes": 11218,
-      "sha256": "e51f23360786f7bdea9c5502aabed6f2c5fa209a7d9f96da6aeda70eb48d355d",
+      "path": "plugins/TitleExitButton-2.0.2.zip",
+      "sizeBytes": 11211,
+      "sha256": "888eabd2122150a94ca13834ca97156defc28d3da5682652ce38b8f8e43a30cd",
       "i18n": {
         "zh_Hant": {
           "name": "主畫面離開按鈕",
@@ -196,14 +196,14 @@
     {
       "id": "FarmTypeManagerFix",
       "name": "刷怪与采集修复（FTM）",
-      "version": "2.1.1",
+      "version": "2.1.2",
       "description": "装了 FTM（常见于 SVE 等大扩展）建议开启：修复扩展地图里刷怪、矿石和采集点报错的问题，单人游玩减轻怪物寻路卡顿，并跳过未变更配置的重复写盘。",
       "targetModId": "Esca.FarmTypeManager",
       "configEditor": "none",
       "hotReload": false,
-      "path": "plugins/FarmTypeManagerFix-2.1.1.zip",
-      "sizeBytes": 6416,
-      "sha256": "5318ebd70c0d216081a40beb2bf990740e6b34c8c024a7635ef3f11e33499073",
+      "path": "plugins/FarmTypeManagerFix-2.1.2.zip",
+      "sizeBytes": 6419,
+      "sha256": "e1ad1032956b36a8507e58131e624d4eec272e51475b410a77ab52bb779ab09e",
       "i18n": {
         "zh_Hant": {
           "name": "生怪與採集修正（FTM）",
@@ -218,14 +218,14 @@
     {
       "id": "MobileCoopEnhancer",
       "name": "多人联机增强",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "description": "解锁主界面「合作」按钮，支持自动找附近房间、粘贴地址直连好友、收藏常用房间，房主和客机都能随时看实时延迟，还会提醒双方模组是否一致。",
       "targetModId": "",
       "configEditor": "schema",
       "hotReload": true,
-      "path": "plugins/MobileCoopEnhancer-2.1.0.zip",
-      "sizeBytes": 52027,
-      "sha256": "df2f8b2b6a3ff438e0c0b10f7f2ae5d4b26cb61dfd32b9e5e9065f6fdcbf741d",
+      "path": "plugins/MobileCoopEnhancer-2.1.1.zip",
+      "sizeBytes": 52026,
+      "sha256": "ab5621507f0e2164c61e70dcd2edec3102aeb17d3b16b3ccc3efb981b8a97bb4",
       "i18n": {
         "zh_Hant": {
           "name": "多人連線增強",
@@ -240,14 +240,14 @@
     {
       "id": "SpaceCoreFix",
       "name": "太空核心修复（SpaceCore）",
-      "version": "2.2.1",
+      "version": "2.2.2",
       "description": "原生兼容 Nexus 官方原版 SpaceCore，也支持社区安卓改版。修复安卓版补丁加载、存档序列化和技能增益兼容问题。",
       "targetModId": "spacechase0.SpaceCore",
       "configEditor": "none",
       "hotReload": false,
-      "path": "plugins/SpaceCoreFix-2.2.1.zip",
-      "sizeBytes": 10219,
-      "sha256": "6c3d8bc13b159d09244d0cbdef193755594f4048d4ee962a13a063ddf68e9955",
+      "path": "plugins/SpaceCoreFix-2.2.2.zip",
+      "sizeBytes": 10207,
+      "sha256": "db03ae8f1f8a19ae38d27c2beb9fa56d026e94706479e603f2f57ca3105c9208",
       "i18n": {
         "zh_Hant": {
           "name": "太空核心修正（SpaceCore）",
@@ -262,14 +262,14 @@
     {
       "id": "ScreenKeyOverlay",
       "name": "屏幕快捷键",
-      "version": "2.2.2",
+      "version": "2.2.3",
       "description": "在游戏画面上加一排可自定义的虚拟按键，方便手机按键盘快捷键打开模组菜单；默认自带「表情」与「SMAPI 调试命令」按钮，支持中文自适应宽度、避让工具栏、打开菜单自动收起、防连点误触与 GMCM 实时同步。",
       "targetModId": "",
       "configEditor": "screen_key_overlay",
       "hotReload": true,
-      "path": "plugins/ScreenKeyOverlay-2.2.2.zip",
-      "sizeBytes": 26652,
-      "sha256": "230bd7d2170edac3af0c358f8476500d2cb29ad8285b3d9d8c5d722541e35726",
+      "path": "plugins/ScreenKeyOverlay-2.2.3.zip",
+      "sizeBytes": 26651,
+      "sha256": "bb783325921e3e7fb04353cf9311f105a62b9ae894ee85163c3ee0a4a25577ea",
       "i18n": {
         "zh_Hant": {
           "name": "螢幕按鍵",
@@ -284,14 +284,14 @@
     {
       "id": "MobilePhoneFix",
       "name": "手机模组适配",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "将手机图标停靠在任务按钮左侧，固定手机界面尺寸，并修正地图缩放后的点击和拖动。",
       "targetModId": "aedenthorn.MobilePhone",
       "configEditor": "schema",
       "hotReload": false,
-      "path": "plugins/MobilePhoneFix-1.0.1.zip",
-      "sizeBytes": 15316,
-      "sha256": "3da8b288e3d48e58f8570932329a9061fee16c3625a15c1c1db857842ced3dd7",
+      "path": "plugins/MobilePhoneFix-1.0.2.zip",
+      "sizeBytes": 15325,
+      "sha256": "25213bbe5519da8c760873400231d878d1553c078353b0068732861c10bfda3a",
       "i18n": {
         "zh_Hant": {
           "name": "手機模組支援",
@@ -306,14 +306,14 @@
     {
       "id": "FashionSenseModFix",
       "name": "时尚装扮界面修复（Fashion Sense）",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "description": "装了 Fashion Sense 换装模组必开：修复手机端换发型、换衣服界面按钮失效和滑块数字歪掉的问题，输入套装名称后立即刷新确定按钮，点击右上角关闭可返回套装列表。",
       "targetModId": "PeacefulEnd.FashionSense",
       "configEditor": "none",
       "hotReload": false,
-      "path": "plugins/FashionSenseModFix-2.0.3.zip",
-      "sizeBytes": 5694,
-      "sha256": "714cb6f8c89c351514998865740c666d58d64161284e7235b2c67188e7fe0a8a",
+      "path": "plugins/FashionSenseModFix-2.0.4.zip",
+      "sizeBytes": 5686,
+      "sha256": "4a168400d6d2107ba3df9bda735ae008a8b3faa640ab68624444ef8f46da1bd6",
       "i18n": {
         "zh_Hant": {
           "name": "時尚造型介面修正（Fashion Sense）",
@@ -328,14 +328,14 @@
     {
       "id": "SveFix",
       "name": "星露谷扩展修复（SVE）",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "description": "装了 SVE 扩展模组建议开启：修复手机端进出扩展地图时，角色传送朝向不对或切图异常的问题，并修复铁匠铺环境音效尚未初始化时反复出现的空引用报错。",
       "targetModId": "FlashShifter.StardewValleyExpandedALL",
       "configEditor": "none",
       "hotReload": false,
-      "path": "plugins/SveFix-2.0.3.zip",
-      "sizeBytes": 6586,
-      "sha256": "62e91b163602a92201b82a53d971d50adeeaf7f30c54f2507db364c4d1e77ac4",
+      "path": "plugins/SveFix-2.0.4.zip",
+      "sizeBytes": 6585,
+      "sha256": "749ed894b63ff7de0e5179e5862b32cd81db9ec2010f13c1b4295224486abb02",
       "i18n": {
         "zh_Hant": {
           "name": "星露谷擴充修正（SVE）",
@@ -350,14 +350,14 @@
     {
       "id": "SmartSaveBackup",
       "name": "智能存档",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "description": "白天探索、下矿都能随时存档，不会覆盖当天早上 6 点的主存档；就算闪退重进，也能稳稳回到早上或手动读回快存。",
       "targetModId": "",
       "configEditor": "schema",
       "hotReload": true,
-      "path": "plugins/SmartSaveBackup-2.0.3.zip",
-      "sizeBytes": 22597,
-      "sha256": "899c33d25e9aa45f1fbfc805e6c594c1831796d85521034c3ff5674a11708b92",
+      "path": "plugins/SmartSaveBackup-2.0.4.zip",
+      "sizeBytes": 22601,
+      "sha256": "4a43cf7f9a9185641123993b3c70efe7390096a55507590593a0e3e0bd6e8808",
       "i18n": {
         "zh_Hant": {
           "name": "智慧存檔",
@@ -372,14 +372,14 @@
     {
       "id": "MenuAutoFit",
       "name": "模组界面自动缩放",
-      "version": "2.0.5",
+      "version": "2.0.6",
       "description": "很多电脑模组的窗口在手机上太大、按钮点不到，这个插件会自动把超出的弹窗缩进屏幕中间，方便触屏点击。",
       "targetModId": "",
       "configEditor": "schema",
       "hotReload": false,
-      "path": "plugins/MenuAutoFit-2.0.5.zip",
+      "path": "plugins/MenuAutoFit-2.0.6.zip",
       "sizeBytes": 15717,
-      "sha256": "3a67e584e7f3f38c5783067e47ebad671cb81e9ff85feb6442f5e736c84dc584",
+      "sha256": "97a53fd0c7d1931e844a8edf627d49fa972008913be63a8872689e443d4dbb67",
       "i18n": {
         "zh_Hant": {
           "name": "模組介面自動縮放",
@@ -394,14 +394,14 @@
     {
       "id": "GenericConfigMenuModFix",
       "name": "模组设置菜单修复（GMCM）",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "description": "装了 GMCM 模组必开：修复界面遮挡与按钮失灵，解除手机端隐藏快捷键的限制，并提供触屏选键面板可直接改键。",
       "targetModId": "spacechase0.GenericModConfigMenu",
       "configEditor": "none",
       "hotReload": false,
-      "path": "plugins/GenericConfigMenuModFix-2.0.2.zip",
-      "sizeBytes": 13460,
-      "sha256": "9dfffac987b8bdbac1f3ce579717aea2bac24bd271f6eb663e61534cb57b6900",
+      "path": "plugins/GenericConfigMenuModFix-2.0.3.zip",
+      "sizeBytes": 13463,
+      "sha256": "fac51f623be572321cb9cb79bc6a8e06a7badba2a7b0e32696421b974b5d18ac",
       "i18n": {
         "zh_Hant": {
           "name": "模組設定選單修正（GMCM）",
@@ -416,14 +416,14 @@
     {
       "id": "UnlockableBundlesModFix",
       "name": "自定义献祭包修复（Unlockable Bundles）",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "description": "装了自定义献祭包模组必开：修复手机端打开献祭包后，背包格子和整理按钮显示错乱的问题。",
       "targetModId": "DeLiXx.UnlockableBundles",
       "configEditor": "none",
       "hotReload": false,
-      "path": "plugins/UnlockableBundlesModFix-2.0.1.zip",
-      "sizeBytes": 4208,
-      "sha256": "e7e387cfb132c4e8db862dea90a64e461c248c03d8bf728e8d3539082ae7c57b",
+      "path": "plugins/UnlockableBundlesModFix-2.0.2.zip",
+      "sizeBytes": 4203,
+      "sha256": "29cf7d0ecbdf763cefe8e69406f6918200ae3c7fe8eb262a51c3fa1c04632065",
       "i18n": {
         "zh_Hant": {
           "name": "自訂收集包修正（Unlockable Bundles）",
@@ -438,14 +438,14 @@
     {
       "id": "HeavyModPerfFix",
       "name": "重型模组优化",
-      "version": "2.2.2",
+      "version": "2.2.3",
       "description": "为自动化（Automate）分批刷新机器，减少小地图（NPCMapLocations）与生产进度条（ObjectProgressBars）的重复计算与内存分配，并在过夜黑屏或退回标题页时清理闲置贴图与内存。",
       "targetModId": "",
       "configEditor": "schema",
       "hotReload": false,
-      "path": "plugins/HeavyModPerfFix-2.2.2.zip",
-      "sizeBytes": 17369,
-      "sha256": "5eb8bc97467b1ec875b87cf6a2ca4cdb8e56acc8908d40d2f59c9afccc7d5b49",
+      "path": "plugins/HeavyModPerfFix-2.2.3.zip",
+      "sizeBytes": 17373,
+      "sha256": "a33f358d1a124357df32204d791ba830808733be8c354f75bb27ee2e26599589",
       "i18n": {
         "zh_Hant": {
           "name": "大型模組效能最佳化",
@@ -460,14 +460,14 @@
     {
       "id": "HarvestWithScytheFix",
       "name": "镰刀收割修复（Harvest With Scythe）",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "description": "装了「镰刀收割（Harvest With Scythe）」建议开启：修复安卓版采集交互字节码偏移导致的启动红字报错，让镰刀收割与采集判定完整生效。",
       "targetModId": "bcmpinc.HarvestWithScythe",
       "configEditor": "none",
       "hotReload": false,
-      "path": "plugins/HarvestWithScytheFix-2.0.1.zip",
-      "sizeBytes": 7803,
-      "sha256": "1c63b2cd12936ab42af8d4a1c5509a1b8c63c62b2c09677935f6d1cd09282323",
+      "path": "plugins/HarvestWithScytheFix-2.0.2.zip",
+      "sizeBytes": 7798,
+      "sha256": "769b08f0405aaf13dce9b5da45d1cba4bbf1396c27938014c877bf02dc0c46c4",
       "i18n": {
         "zh_Hant": {
           "name": "鐮刀收割修正（Harvest With Scythe）",
@@ -482,14 +482,14 @@
     {
       "id": "SelphModsFix",
       "name": "额外机器与动物配置修复（ExtraMachineConfig / ExtraAnimalConfig）",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "装了「额外机器配置（ExtraMachineConfig）」或「额外动物配置（ExtraAnimalConfig）」建议开启：修复安卓版合成页与畜棚交互字节码差异导致的启动报错，让两款前置框架完整生效。",
       "targetModId": "selph.ExtraMachineConfig",
       "configEditor": "none",
       "hotReload": false,
-      "path": "plugins/SelphModsFix-1.0.1.zip",
-      "sizeBytes": 9648,
-      "sha256": "e73c70b6fd4d8fde2d625e76ed4508acad57a78b3961366d28c2610f008b8a91",
+      "path": "plugins/SelphModsFix-1.0.2.zip",
+      "sizeBytes": 9655,
+      "sha256": "3274b006351e8619ad17249155de43e059ab44dd35eec126e477673ec3681e94",
       "i18n": {
         "zh_Hant": {
           "name": "額外機器與動物設定修正",
@@ -560,7 +560,7 @@
     "updatedAt": "2026-12-12T08:10:00Z",
     "ruleCount": 66,
     "path": "compat/mod-compat.json",
-    "sizeBytes": 30186,
-    "sha256": "b54d408e7b235b737217f733d927acc0a39c5c19aae591af565b47773b017587"
+    "sizeBytes": 31101,
+    "sha256": "936c3896eb2140f4c8ccf52406ddd4d9d97a486686a4ee8011fca59e0276b0d4"
   }
 }

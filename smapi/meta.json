@@ -1,13 +1,13 @@
 {
-  "version": "4.5.2.11",
+  "version": "4.5.2.0",
   "minGameVersion": "1.6.15.3",
-  "changelog": "支持接收启动器透传的多语言加载进度文案（简体中文 / 繁體中文 / English），游戏启动遮罩提示随启动器语言实时同步。",
+  "changelog": "SMAPI 4.5.2 Android 正式版基线：内置多语言启动遮罩透传、每日清晨原子备份、插件扫描剪枝、独立帧更新隔离与多声道 OGG 混音修复，完整适配 ReSDW v1.0.0。",
   "i18n": {
     "zh_Hant": {
-      "changelog": "支援接收啟動器透傳的多語言載入進度文案（簡體中文／繁體中文／English），遊戲啟動遮罩提示隨啟動器語言即時同步。"
+      "changelog": "SMAPI 4.5.2 Android 正式版基線：內建多語啟動遮罩透傳、每日清晨原子備份、外掛掃描剪枝、獨立影格更新隔離與多聲道 OGG 混音修復，完整適配 ReSDW v1.0.0。"
     },
     "en": {
-      "changelog": "Reads localized startup loading and ready messages passed from the launcher via AppContext, syncing the in-game loading overlay with the selected launcher language (Simplified Chinese, Traditional Chinese, and English)."
+      "changelog": "SMAPI 4.5.2 Android stable baseline for ReSDW v1.0.0: localized startup overlay messages, atomic daily save backups, plugin scan pruning, isolated tick dispatch, and multichannel OGG downmix fixes."
     }
   }
 }
