@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026.12.12.1",
-  "updatedAt": "2026-12-12T08:10:00Z",
+  "version": "2026.12.21.1",
+  "updatedAt": "2026-12-21T13:16:00Z",
   "rules": [
     {
       "modId": "spacechase0.BiggerBackpack",
@@ -556,13 +556,13 @@
       "aliases": [],
       "status": "verified",
       "severity": "info",
-      "minSmapiVersion": "4.5.2.7",
+      "minSmapiVersion": "4.5.2.5",
       "minModVersion": "",
       "maxModVersion": "",
       "recommendedPlugins": [],
       "title": "已实测兼容",
-      "reason": "已在安卓环境实测；需 SMAPI 4.5.2.7 及以上修复菜单绘制时的动态字段访问权限问题。",
-      "suggestion": "请确保 SMAPI 核心已更新至 4.5.2.7 或更高版本。"
+      "reason": "已在安卓环境实测；需 SMAPI 4.5.2.5 及以上修复菜单绘制时的动态字段访问权限问题。",
+      "suggestion": "请确保 SMAPI 核心已更新至 4.5.2.5 或更高版本。"
     },
     {
       "modId": "Pathoschild.Automate",
