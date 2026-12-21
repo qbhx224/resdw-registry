@@ -1,0 +1,13 @@
+{
+  "version": "4.5.2.5-beta1",
+  "minGameVersion": "1.6.15.3",
+  "changelog": "SMAPI 4.5.2.5-beta1 测试版：补齐 PC 1.6 通用菜单垫片（ItemGrabMenu / InventoryPage / DiscreteColorPicker / MenuWithInventory.trashCan，兼容 Custom Museum Framework 等菜单类模组）；音乐类 OGG 强制流式解码并去重重复音频 Cue。",
+  "i18n": {
+    "zh_Hant": {
+      "changelog": "SMAPI 4.5.2.5-beta1 測試版：補齊 PC 1.6 通用選單墊片（ItemGrabMenu / InventoryPage / DiscreteColorPicker / MenuWithInventory.trashCan，相容 Custom Museum Framework 等選單類模組）；音樂類 OGG 強制串流解碼並去重重複音訊 Cue。"
+    },
+    "en": {
+      "changelog": "SMAPI 4.5.2.5-beta1 (Beta): adds PC 1.6 menu shims (ItemGrabMenu, InventoryPage, DiscreteColorPicker, MenuWithInventory.trashCan) for mods such as Custom Museum Framework, plus forced streaming for Music OGG cues and duplicate cue deduplication."
+    }
+  }
+}

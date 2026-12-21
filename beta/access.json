@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "salt": "resdw-beta-v1",
+  "passcodeHashes": [
+    "f4745c7a416853f723bf13170bcb42e8355a29f99e8948ee42465af062c1b01b"
+  ],
+  "label": "Beta Channel (v1.0.1-beta)"
+}

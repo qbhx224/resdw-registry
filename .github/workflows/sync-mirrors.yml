@@ -9,6 +9,7 @@ on:
       - 'smapi/**'
       - 'plugins/**'
       - 'compat/**'
+      - 'beta/**'
       - 'coop-relays.json'
       - 'scripts/**'
       - 'README.md'
@@ -45,10 +46,11 @@ jobs:
 
       - name: Commit updated registry.json to main
         run: |
-          if ! git diff --quiet registry.json; then
+          if ! git diff --quiet registry.json beta/registry.json; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add registry.json
+            [ -f beta/registry.json ] && git add beta/registry.json
             git commit -m "chore(registry): rebuild registry.json checksums [skip ci]"
             git push origin HEAD:main
           else
@@ -93,6 +95,26 @@ jobs:
             --endpoint-url "${ENDPOINT}" \
             --content-type "text/plain; charset=utf-8" \
             --cache-control "public, max-age=86400"
+          if [ -d "beta" ]; then
+            aws s3 sync beta/ "s3://${R2_BUCKET}/beta/" \
+              --endpoint-url "${ENDPOINT}" \
+              --delete \
+              --exclude "registry.json" \
+              --exclude "access.json" \
+              --cache-control "public, max-age=31536000, immutable"
+            if [ -f "beta/registry.json" ]; then
+              aws s3 cp beta/registry.json "s3://${R2_BUCKET}/beta/registry.json" \
+                --endpoint-url "${ENDPOINT}" \
+                --content-type "application/json; charset=utf-8" \
+                --cache-control "public, max-age=60, must-revalidate"
+            fi
+            if [ -f "beta/access.json" ]; then
+              aws s3 cp beta/access.json "s3://${R2_BUCKET}/beta/access.json" \
+                --endpoint-url "${ENDPOINT}" \
+                --content-type "application/json; charset=utf-8" \
+                --cache-control "public, max-age=60, must-revalidate"
+            fi
+          fi
 
       - name: Mirror main branch to Tencent CNB
         env:

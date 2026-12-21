@@ -20,7 +20,9 @@ LAUNCHER_DIR = ROOT / "launcher"
 SMAPI_DIR = ROOT / "smapi"
 PLUGINS_DIR = ROOT / "plugins"
 COMPAT_DIR = ROOT / "compat"
+BETA_DIR = ROOT / "beta"
 OUTPUT = ROOT / "registry.json"
+BETA_OUTPUT = BETA_DIR / "registry.json"
 
 
 def sha256_file(path: Path) -> str:
@@ -43,7 +45,7 @@ def semver_key(ver: str) -> tuple[int, ...]:
 
 
 def extract_version_from_name(filename: str) -> str:
-    m = re.search(r"-(\d+(?:\.\d+){1,3})\.zip$", filename, re.IGNORECASE)
+    m = re.search(r"-(\d+(?:\.\d+){1,3}(?:-[A-Za-z0-9._-]+)?)\.zip$", filename, re.IGNORECASE)
     return m.group(1) if m else "1.0.0"
 
 
@@ -117,10 +119,10 @@ def verify_shared_lib_zip(zip_path: Path, declared_version: str) -> None:
         )
 
 
-def build_launcher_entry() -> dict | None:
-    if not LAUNCHER_DIR.exists():
+def build_launcher_entry(launcher_dir: Path = LAUNCHER_DIR, path_prefix: str = "launcher") -> dict | None:
+    if not launcher_dir.exists():
         return None
-    meta_path = LAUNCHER_DIR / "meta.json"
+    meta_path = launcher_dir / "meta.json"
     meta: dict = {}
     if meta_path.exists():
         meta = json.loads(meta_path.read_text(encoding="utf-8"))
@@ -128,12 +130,12 @@ def build_launcher_entry() -> dict | None:
     target_file = str(meta.get("file") or "").strip()
     apk_path: Path | None = None
     if target_file:
-        candidate = LAUNCHER_DIR / target_file
+        candidate = launcher_dir / target_file
         if not candidate.exists():
-            raise SystemExit(f"ERROR: launcher/meta.json references missing APK '{target_file}'")
+            raise SystemExit(f"ERROR: {path_prefix}/meta.json references missing APK '{target_file}'")
         apk_path = candidate
     else:
-        apks = sorted(LAUNCHER_DIR.glob("*.apk"))
+        apks = sorted(launcher_dir.glob("*.apk"))
         if not apks:
             return None
         apk_path = apks[-1]
@@ -148,7 +150,7 @@ def build_launcher_entry() -> dict | None:
         "versionCode": int(meta.get("versionCode") or 0),
         "publishedAt": str(meta.get("publishedAt") or ""),
         "changelog": str(meta.get("changelog") or ""),
-        "path": f"launcher/{apk_path.name}",
+        "path": f"{path_prefix}/{apk_path.name}",
         "sizeBytes": apk_path.stat().st_size,
         "sha256": sha256_file(apk_path),
     }
@@ -157,15 +159,15 @@ def build_launcher_entry() -> dict | None:
     return entry
 
 
-def build_smapi_entry() -> dict | None:
-    if not SMAPI_DIR.exists():
+def build_smapi_entry(smapi_dir: Path = SMAPI_DIR, path_prefix: str = "smapi") -> dict | None:
+    if not smapi_dir.exists():
         return None
-    zips = sorted(SMAPI_DIR.glob("*.zip"))
+    zips = sorted(smapi_dir.glob("*.zip"))
     if not zips:
         return None
 
     meta: dict = {}
-    meta_path = SMAPI_DIR / "meta.json"
+    meta_path = smapi_dir / "meta.json"
     if meta_path.exists():
         meta = json.loads(meta_path.read_text(encoding="utf-8"))
 
@@ -177,7 +179,7 @@ def build_smapi_entry() -> dict | None:
         "version": version,
         "minGameVersion": str(meta.get("minGameVersion") or "1.6.15.3"),
         "changelog": str(meta.get("changelog") or ""),
-        "path": f"smapi/{best.name}",
+        "path": f"{path_prefix}/{best.name}",
         "sizeBytes": best.stat().st_size,
         "sha256": sha256_file(best),
     }
@@ -217,19 +219,19 @@ def inspect_plugin_zip(zip_path: Path) -> tuple[str | None, dict]:
     return plugin_id, info
 
 
-def build_plugins() -> tuple[dict | None, list[dict]]:
+def build_plugins(plugins_dir: Path = PLUGINS_DIR, path_prefix: str = "plugins") -> tuple[dict | None, list[dict]]:
     shared_lib = None
     plugins_by_id: dict[str, dict] = {}
-    if not PLUGINS_DIR.exists():
+    if not plugins_dir.exists():
         return shared_lib, []
 
-    for zip_path in sorted(PLUGINS_DIR.glob("*.zip")):
+    for zip_path in sorted(plugins_dir.glob("*.zip")):
         if zip_path.name.lower().startswith("sdwmodfixes.shared"):
             ver = extract_version_from_name(zip_path.name)
             verify_shared_lib_zip(zip_path, ver)
             candidate = {
                 "version": ver,
-                "path": f"plugins/{zip_path.name}",
+                "path": f"{path_prefix}/{zip_path.name}",
                 "sizeBytes": zip_path.stat().st_size,
                 "sha256": sha256_file(zip_path),
             }
@@ -253,7 +255,7 @@ def build_plugins() -> tuple[dict | None, list[dict]]:
                 or ("schema" if isinstance(info.get("settings"), list) and len(info["settings"]) > 0 else "none")
             ),
             "hotReload": bool(info.get("hotReload", False)),
-            "path": f"plugins/{zip_path.name}",
+            "path": f"{path_prefix}/{zip_path.name}",
             "sizeBytes": zip_path.stat().st_size,
             "sha256": sha256_file(zip_path),
         }
@@ -370,6 +372,35 @@ def main() -> None:
         f"sharedLib={shared_lib['version'] if shared_lib else 'none'}, plugins={len(plugins)}, "
         f"compat={compat['version'] if compat else 'none'}"
     )
+
+    if BETA_DIR.exists():
+        beta_launcher = build_launcher_entry(BETA_DIR / "launcher", "beta/launcher") or launcher
+        beta_smapi = build_smapi_entry(BETA_DIR / "smapi", "beta/smapi") or smapi
+        beta_shared, beta_plugin_overrides = build_plugins(BETA_DIR / "plugins", "beta/plugins")
+        merged_plugins = {p["id"].lower(): p for p in plugins}
+        for bp in beta_plugin_overrides:
+            merged_plugins[bp["id"].lower()] = bp
+        ordered_beta_plugins = sorted(merged_plugins.values(), key=lambda x: x["name"].lower())
+        beta_registry = {
+            "schemaVersion": 1,
+            "channel": "beta",
+            "license": "GPL-3.0-only",
+            "updatedAt": registry["updatedAt"],
+            "mirrors": registry["mirrors"],
+            "launcher": beta_launcher,
+            "smapi": beta_smapi,
+            "sharedLib": beta_shared or shared_lib,
+            "plugins": ordered_beta_plugins,
+            "coopRelays": registry["coopRelays"],
+        }
+        if compat is not None:
+            beta_registry["compat"] = compat
+        BETA_OUTPUT.write_text(json.dumps(beta_registry, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(
+            f"Generated beta/{BETA_OUTPUT.name}: launcher={beta_launcher['version'] if beta_launcher else 'none'}, "
+            f"smapi={beta_smapi['version'] if beta_smapi else 'none'}, "
+            f"plugins={len(ordered_beta_plugins)} (beta overrides={len(beta_plugin_overrides)})"
+        )
 
 
 if __name__ == "__main__":
