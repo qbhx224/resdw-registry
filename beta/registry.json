@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "channel": "beta",
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-12-21T14:16:45Z",
+  "updatedAt": "2026-12-21T15:55:03Z",
   "mirrors": [
     {
       "id": "r2",
@@ -45,35 +45,35 @@
     }
   ],
   "launcher": {
-    "version": "1.0.0",
-    "versionCode": 109,
-    "publishedAt": "2026-12-19",
-    "changelog": "• v1.0.0 正式版发布与开源：启动器正式进入 1.0.0 稳定阶段，源代码以 GPLv3 开源发布至 GitHub（qbhx224/ReSDW-Launcher），同步上线 SMAPI 4.5.2.5 正式基线与全套 19 个三语兼容性补丁更新。\n• 引导页与隐私说明完善：引导页第 1 页语言切换移至右上角胶囊按钮，删除第 3 页重复语言设置；隐私与联网说明同步补全启动更新检查、AI 排错与异地联机的真实联网场景。\n• 关于软件页升级与自愿赞赏：GitHub 链接指向正式开源仓库，交流群与诊断包文案切换为正式版表述；新增「支持开发」弹窗（支持支付宝一键直达付款页与微信赞赏码自动存图并跳扫一扫）。\n• 完整涵盖历次内测特性：简/繁/英全栈三语支持、异地联机（Beta，默认关闭）与联机诊断、BYOK AI 日志排错、Mod 方案附带存档/按键/插件配置打包分享及全局 MD3 UI 统一。",
-    "path": "launcher/resdw-launcher-1.0.0.apk",
-    "sizeBytes": 51806157,
-    "sha256": "2dab488ed8c38980fb1f6ff4432cb6c32155437568270d3294800f4da293694f",
+    "version": "1.0.1-beta",
+    "versionCode": 110,
+    "publishedAt": "2026-12-21",
+    "changelog": "• Beta 测试通道与 SMAPI 4.5.2.5-beta1：关于软件页连续点击 5 次应用图标凭口令开启/退出 Beta 通道；支持升级核心时自动清理废弃 DLL，同步适配 SMAPI 4.5.2.5-beta1 与 Custom Museum Framework 兼容性补丁。\n• 界面字体缩放与全局自动滚动：外观设置新增 0.80x–2.00x 启动器字体大小滑块与实时预览；重构并全量接入 AutoMarqueeText，单行文字超出可用宽度时自动往返滚动。\n• 存档导入与细节修复：修复重命名/时间戳备份目录导入存档的主存档名识别，修复 Beta 核心最低版本比对与正式版更新日志标签。",
+    "path": "beta/launcher/resdw-launcher-1.0.1-beta.apk",
+    "sizeBytes": 51818445,
+    "sha256": "d1bb2847e6d7a1756388462a5ccd9b0c3a5c1ae780b49d566f276b7e1a965543",
     "i18n": {
       "zh_Hant": {
-        "changelog": "• v1.0.0 正式版發佈與開源：啟動器正式進入 1.0.0 穩定階段，原始碼以 GPLv3 開源發佈至 GitHub（qbhx224/ReSDW-Launcher），同步上線 SMAPI 4.5.2.5 正式基線與全套 19 個三語相容性補丁更新。\n• 引導頁與隱私說明完善：引導頁第 1 頁語言切換移至右上角按鈕，移除第 3 頁重複語言設定；隱私與連線說明同步補全啟動更新檢查、AI 排錯與遠端連線的實際連線情境。\n• 關於軟體頁升級與自願贊助：GitHub 連結指向正式開源儲存庫，交流群與診斷報告文案切換為正式版用語；新增「支持開發」彈窗（支援支付寶一鍵直達付款頁與微信讚賞碼自動存圖跳掃一掃）。\n• 完整涵蓋歷次內測功能：簡/繁/英全棧三語支援、遠端連線（Beta，預設關閉）與連線診斷、BYOK AI 日誌排錯、模組方案打包分享及全域 MD3 UI 統一。"
+        "changelog": "• Beta 測試通道與 SMAPI 4.5.2.5-beta1：關於軟體頁連續點擊 5 次應用圖示憑口令開啟/退出 Beta 通道；支援升級核心時自動清理廢棄 DLL，同步適配 SMAPI 4.5.2.5-beta1 與 Custom Museum Framework 相容性補丁。\n• 介面字體縮放與全域自動捲動：外觀設定新增 0.80x–2.00x 啟動器字體大小滑桿與即時預覽；重構並全量接入 AutoMarqueeText，單行文字超出可用寬度時自動往返捲動。\n• 存檔匯入與細節修復：修復重新命名/時間戳備份資料夾匯入存檔的主存檔名稱辨識，修正 Beta 核心最低版本比對與正式版更新日誌標籤。"
       },
       "en": {
-        "changelog": "• v1.0.0 Stable Release & Open Source: ReSDW Launcher reaches v1.0.0 stable under GPLv3 at github.com/qbhx224/ReSDW-Launcher, shipping alongside the SMAPI 4.5.2.5 Android baseline and updated trilingual Compatibility Plugins.\n• Onboarding & Privacy Refinement: Moved the onboarding page-1 language switcher to a top-right pill button, removed the duplicate language picker on page 3, and updated the privacy notice to accurately cover startup update checks, AI diagnosis, and Remote Co-op.\n• Official About Page & Voluntary Support: Pointed GitHub links to the official repository, updated community and diagnostics copy for stable release, and added an optional Support Development sheet with direct Alipay launch and WeChat Scanner helper.\n• All Previous Highlights Included: Full Simplified/Traditional Chinese & English localization, Remote Co-op (Beta, off by default) with diagnostics, BYOK AI log diagnosis, Mod Profile bundle extras, and unified MD3 UI."
+        "changelog": "• Beta Channel & SMAPI 4.5.2.5-beta1: Tap the app icon 5 times on the About page to join or leave the passcode-gated Beta channel; automatically cleans up deprecated core DLLs on upgrade; pairs with SMAPI 4.5.2.5-beta1 and Custom Museum Framework compatibility plugin.\n• Font Size Slider & Global Auto-Marquee: Added a 0.80x–2.00x launcher font scale slider with live preview in Appearance, and upgraded AutoMarqueeText across all single-line labels.\n• Save Import & Polish Fixes: Improved main save name detection for renamed/timestamped backup folders, fixed beta SMAPI minimum version checks, and fixed stable release-note badges."
       }
     }
   },
   "smapi": {
     "version": "4.5.2.5-beta1",
     "minGameVersion": "1.6.15.3",
-    "changelog": "SMAPI 4.5.2.5-beta1 测试版：补齐 PC 1.6 通用菜单垫片（ItemGrabMenu / InventoryPage / DiscreteColorPicker / MenuWithInventory.trashCan，兼容 Custom Museum Framework 等菜单类模组）；音乐类 OGG 强制流式解码并去重重复音频 Cue。",
+    "changelog": "SMAPI 4.5.2.5-beta1 测试版：补齐 PC 1.6 通用菜单垫片（ItemGrabMenu / InventoryPage / DiscreteColorPicker / MenuWithInventory.trashCan，兼容 Custom Museum Framework 等菜单类模组）；音乐类 OGG 强制流式解码并去重重复音频 Cue；新增 45 秒有界解码纹理缓存、应急存档加载保护与回前台主线程安全调度；精简核心包冗余程序集。",
     "path": "beta/smapi/smapi-core-4.5.2.5-beta1.zip",
-    "sizeBytes": 1907862,
-    "sha256": "98a0f14f97d772c53d73521e382d6f60e9297b2d3faa4f00febd6269a7702e51",
+    "sizeBytes": 1783998,
+    "sha256": "049d62f34d091e26b235b688f12b2e5762f8d07832407f01bf3bb69c1bbf4d5b",
     "i18n": {
       "zh_Hant": {
-        "changelog": "SMAPI 4.5.2.5-beta1 測試版：補齊 PC 1.6 通用選單墊片（ItemGrabMenu / InventoryPage / DiscreteColorPicker / MenuWithInventory.trashCan，相容 Custom Museum Framework 等選單類模組）；音樂類 OGG 強制串流解碼並去重重複音訊 Cue。"
+        "changelog": "SMAPI 4.5.2.5-beta1 測試版：補齊 PC 1.6 通用選單墊片（ItemGrabMenu / InventoryPage / DiscreteColorPicker / MenuWithInventory.trashCan，相容 Custom Museum Framework 等選單類模組）；音樂類 OGG 強制串流解碼並去重重複音訊 Cue；新增 45 秒有界解碼紋理快取、應急存檔載入保護與回前景主執行緒安全排程；精簡核心包冗餘組件。"
       },
       "en": {
-        "changelog": "SMAPI 4.5.2.5-beta1 (Beta): adds PC 1.6 menu shims (ItemGrabMenu, InventoryPage, DiscreteColorPicker, MenuWithInventory.trashCan) for mods such as Custom Museum Framework, plus forced streaming for Music OGG cues and duplicate cue deduplication."
+        "changelog": "SMAPI 4.5.2.5-beta1 (Beta): adds PC 1.6 menu shims (ItemGrabMenu, InventoryPage, DiscreteColorPicker, MenuWithInventory.trashCan) for mods such as Custom Museum Framework, forced streaming for Music OGG cues with cue deduplication, a 45s bounded decoded texture cache, emergency save guard, game-thread resume dispatch, and a slimmer core archive."
       }
     }
   },
@@ -579,11 +579,11 @@
     }
   ],
   "compat": {
-    "version": "2026.12.21.1",
-    "updatedAt": "2026-12-21T13:16:00Z",
-    "ruleCount": 66,
-    "path": "compat/mod-compat.json",
-    "sizeBytes": 30186,
-    "sha256": "52bb2a9eeb0bf88c34db289b7798c97607aa0a0f7921e8187e3dbc93285a5f59"
+    "version": "2026.12.21.2",
+    "updatedAt": "2026-12-21T15:35:00Z",
+    "ruleCount": 68,
+    "path": "beta/compat/mod-compat.json",
+    "sizeBytes": 32331,
+    "sha256": "877653a75272d780702b2f0978fda1e0a588d5cf0aba0d9e17e85a08f6b4c5a1"
   }
 }

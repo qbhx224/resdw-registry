@@ -270,8 +270,8 @@ def build_plugins(plugins_dir: Path = PLUGINS_DIR, path_prefix: str = "plugins")
     return shared_lib, ordered
 
 
-def build_compat_entry() -> dict | None:
-    path = COMPAT_DIR / "mod-compat.json"
+def build_compat_entry(compat_dir: Path = COMPAT_DIR, path_prefix: str = "compat") -> dict | None:
+    path = compat_dir / "mod-compat.json"
     if not path.exists():
         return None
 
@@ -279,7 +279,7 @@ def build_compat_entry() -> dict | None:
         contents = path.read_bytes()
         data = json.loads(contents)
     except (OSError, UnicodeError, json.JSONDecodeError) as error:
-        raise SystemExit(f"ERROR: Invalid compat/mod-compat.json: {error}") from error
+        raise SystemExit(f"ERROR: Invalid {path_prefix}/mod-compat.json: {error}") from error
 
     if (
         not isinstance(data, dict)
@@ -289,13 +289,13 @@ def build_compat_entry() -> dict | None:
         or not data["version"].strip()
         or not isinstance(data.get("rules"), list)
     ):
-        raise SystemExit("ERROR: compat/mod-compat.json requires schemaVersion 1, a version, and a rules array")
+        raise SystemExit(f"ERROR: {path_prefix}/mod-compat.json requires schemaVersion 1, a version, and a rules array")
 
     return {
         "version": data["version"],
         "updatedAt": data.get("updatedAt", ""),
         "ruleCount": len(data["rules"]),
-        "path": "compat/mod-compat.json",
+        "path": f"{path_prefix}/mod-compat.json",
         "sizeBytes": len(contents),
         "sha256": hashlib.sha256(contents).hexdigest(),
     }
@@ -393,8 +393,9 @@ def main() -> None:
             "plugins": ordered_beta_plugins,
             "coopRelays": registry["coopRelays"],
         }
-        if compat is not None:
-            beta_registry["compat"] = compat
+        beta_compat = build_compat_entry(BETA_DIR / "compat", "beta/compat") or compat
+        if beta_compat is not None:
+            beta_registry["compat"] = beta_compat
         BETA_OUTPUT.write_text(json.dumps(beta_registry, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(
             f"Generated beta/{BETA_OUTPUT.name}: launcher={beta_launcher['version'] if beta_launcher else 'none'}, "

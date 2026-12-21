@@ -1,0 +1,15 @@
+{
+  "version": "1.0.1-beta",
+  "versionCode": 110,
+  "publishedAt": "2026-12-21",
+  "file": "resdw-launcher-1.0.1-beta.apk",
+  "changelog": "• Beta 测试通道与 SMAPI 4.5.2.5-beta1：关于软件页连续点击 5 次应用图标凭口令开启/退出 Beta 通道；支持升级核心时自动清理废弃 DLL，同步适配 SMAPI 4.5.2.5-beta1 与 Custom Museum Framework 兼容性补丁。\n• 界面字体缩放与全局自动滚动：外观设置新增 0.80x–2.00x 启动器字体大小滑块与实时预览；重构并全量接入 AutoMarqueeText，单行文字超出可用宽度时自动往返滚动。\n• 存档导入与细节修复：修复重命名/时间戳备份目录导入存档的主存档名识别，修复 Beta 核心最低版本比对与正式版更新日志标签。",
+  "i18n": {
+    "zh_Hant": {
+      "changelog": "• Beta 測試通道與 SMAPI 4.5.2.5-beta1：關於軟體頁連續點擊 5 次應用圖示憑口令開啟/退出 Beta 通道；支援升級核心時自動清理廢棄 DLL，同步適配 SMAPI 4.5.2.5-beta1 與 Custom Museum Framework 相容性補丁。\n• 介面字體縮放與全域自動捲動：外觀設定新增 0.80x–2.00x 啟動器字體大小滑桿與即時預覽；重構並全量接入 AutoMarqueeText，單行文字超出可用寬度時自動往返捲動。\n• 存檔匯入與細節修復：修復重新命名/時間戳備份資料夾匯入存檔的主存檔名稱辨識，修正 Beta 核心最低版本比對與正式版更新日誌標籤。"
+    },
+    "en": {
+      "changelog": "• Beta Channel & SMAPI 4.5.2.5-beta1: Tap the app icon 5 times on the About page to join or leave the passcode-gated Beta channel; automatically cleans up deprecated core DLLs on upgrade; pairs with SMAPI 4.5.2.5-beta1 and Custom Museum Framework compatibility plugin.\n• Font Size Slider & Global Auto-Marquee: Added a 0.80x–2.00x launcher font scale slider with live preview in Appearance, and upgraded AutoMarqueeText across all single-line labels.\n• Save Import & Polish Fixes: Improved main save name detection for renamed/timestamped backup folders, fixed beta SMAPI minimum version checks, and fixed stable release-note badges."
+    }
+  }
+}
