@@ -65,6 +65,8 @@ jobs:
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
         run: |
+          aws configure set default.s3.max_concurrent_requests 2
+          aws configure set default.s3.multipart_chunksize 16MB
           ENDPOINT="https://${R2_ACCOUNT_ID}.r2.cloudflarestorage.com"
           if [ -d "launcher" ]; then
             aws s3 sync launcher/ "s3://${R2_BUCKET}/launcher/" \
