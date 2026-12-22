@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "channel": "beta",
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-12-22T14:50:35Z",
+  "updatedAt": "2026-12-22T14:51:19Z",
   "mirrors": [
     {
       "id": "r2",
@@ -583,7 +583,7 @@
     "updatedAt": "2026-12-22T14:50:00Z",
     "ruleCount": 71,
     "path": "beta/compat/mod-compat.json",
-    "sizeBytes": 34111,
-    "sha256": "62290a06fbe8fc0dba5f12f27f2a66d95a6756b1f0a3a2227b4d557e08da8bdb"
+    "sizeBytes": 33125,
+    "sha256": "60b3dc8e2508a0325dca70830bab71aae715e76e7103c1c3c56ab130c834ff14"
   }
 }
