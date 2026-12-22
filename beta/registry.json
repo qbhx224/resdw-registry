@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "channel": "beta",
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-12-21T16:00:53Z",
+  "updatedAt": "2026-12-22T14:50:35Z",
   "mirrors": [
     {
       "id": "r2",
@@ -109,22 +109,22 @@
     {
       "id": "CustomMuseumFrameworkFix",
       "name": "Custom Museum Framework 修复",
-      "version": "1.0.0",
-      "description": "装了「Custom Museum Framework」建议开启：修复其 PC 端 ItemGrabMenu / MuseumMenu Transpiler 在安卓版星露谷因 IL 差异生成非法 ldloc.s 指令导致模组启动崩溃的问题，并在安卓端保留自定义失落之书拾取逻辑。",
+      "version": "1.0.1",
+      "description": "装了「Custom Museum Framework」建议开启：修复其 PC 端 ItemGrabMenu / MuseumMenu Transpiler 启动崩溃、保留自定义失落之书拾取逻辑，并修复安卓端 Item.getDescriptionWidth() 可见性差异导致的商店物品描述空引用刷屏。",
       "targetModId": "Spiderbuttons.CMF",
       "configEditor": "none",
       "hotReload": false,
-      "path": "beta/plugins/CustomMuseumFrameworkFix-1.0.0.zip",
-      "sizeBytes": 5190,
-      "sha256": "db88f43500204661eff399e32cbb1df3c6fe5eab196b2a1dc1ea7f3d4f65be6b",
+      "path": "beta/plugins/CustomMuseumFrameworkFix-1.0.1.zip",
+      "sizeBytes": 5746,
+      "sha256": "6ca10ff206016d2acce1ae843c6dcaa478d0fd5a58f53f8198fdc01c93f60fe4",
       "i18n": {
         "zh_Hant": {
           "name": "Custom Museum Framework 修正",
-          "description": "裝了「Custom Museum Framework」建議開啟：修復其 PC 端 ItemGrabMenu / MuseumMenu Transpiler 在 Android 版星露谷因 IL 差異產生非法 ldloc.s 指令導致模組啟動當機的問題，並在 Android 端保留自訂失落之書拾取邏輯。"
+          "description": "裝了「Custom Museum Framework」建議開啟：修復其 PC 端 ItemGrabMenu / MuseumMenu Transpiler 啟動當機、保留自訂失落之書拾取邏輯，並修復 Android 端 Item.getDescriptionWidth() 可見性差異導致的商店物品描述空引用洗頻。"
         },
         "en": {
           "name": "Custom Museum Framework fix",
-          "description": "Recommended for Custom Museum Framework. Prevents startup crashes from PC-specific ItemGrabMenu / MuseumMenu Harmony transpilers on Android while preserving custom lost book pickup behavior."
+          "description": "Recommended for Custom Museum Framework. Prevents startup crashes from PC-specific ItemGrabMenu / MuseumMenu transpilers on Android, preserves custom lost book pickup behavior, and fixes Item.getDescriptionWidth() reflection NullReferenceException in shops."
         }
       }
     },
@@ -579,11 +579,11 @@
     }
   ],
   "compat": {
-    "version": "2026.12.21.2",
-    "updatedAt": "2026-12-21T15:35:00Z",
-    "ruleCount": 68,
+    "version": "2026.12.22.1",
+    "updatedAt": "2026-12-22T14:50:00Z",
+    "ruleCount": 71,
     "path": "beta/compat/mod-compat.json",
-    "sizeBytes": 31384,
-    "sha256": "1752410f036e58937d99699f8f3b14dcb5856fc9b1887df953168fdf4c66b73e"
+    "sizeBytes": 34111,
+    "sha256": "62290a06fbe8fc0dba5f12f27f2a66d95a6756b1f0a3a2227b4d557e08da8bdb"
   }
 }

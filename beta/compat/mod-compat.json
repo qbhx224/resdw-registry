@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026.12.21.2",
-  "updatedAt": "2026-12-21T15:35:00Z",
+  "version": "2026.12.22.1",
+  "updatedAt": "2026-12-22T14:50:00Z",
   "rules": [
     {
       "modId": "spacechase0.BiggerBackpack",
@@ -942,6 +942,45 @@
       "title": "与「重型模组优化」功能重复",
       "reason": "当前已开启兼容性补丁「重型模组优化（HeavyModPerfFix）」，启动器与补丁已内置安卓内存回收与原生堆归还；同时开启可能重复触发 GC 引起掉帧。",
       "suggestion": "建议关闭此模组；如关闭「重型模组优化」则可正常使用。"
+    },
+    {
+      "modId": "Aren.MurderMod",
+      "aliases": [],
+      "status": "incompatible",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "recommendedPlugins": [],
+      "title": "模组版本过旧且不兼容",
+      "reason": "该模组长期未更新，引用了已失效的旧版星露谷接口（SchedulePathDescription 构造函数），无法在星露谷 1.6 与安卓端加载。",
+      "suggestion": "请禁用或卸载此模组。"
+    },
+    {
+      "modId": "DadSaysImCool.BetterZoom",
+      "aliases": [],
+      "status": "caution",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "recommendedPlugins": [],
+      "title": "与「缩放级别」互斥，建议改用缩放级别",
+      "reason": "该模组与「缩放级别（ZoomLevel）」互斥（均注册了 reset_zoom 命令，同时启用会导致启动报错），且主要面向 PC 鼠标滚轮缩放。",
+      "suggestion": "建议禁用或卸载此模组，改用「缩放级别（ZoomLevel）」。"
+    },
+    {
+      "modId": "DeLiXx.Custom_Farm_Loader",
+      "aliases": [],
+      "status": "incompatible",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "recommendedPlugins": [],
+      "title": "无需安装且与草原农场冲突",
+      "reason": "SMAPI-Android 已原生支持自定义农场选择；该模组会卸载 SMAPI 内置的农场选择器，且选择 1.6 草原农场（MeadowlandsFarm）时会因空引用持续报错。",
+      "suggestion": "请禁用或卸载此模组，直接使用 SMAPI 原生自定义农场选择功能。"
     }
   ]
 }
