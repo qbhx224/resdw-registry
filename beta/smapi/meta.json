@@ -1,13 +1,13 @@
 {
-  "version": "4.5.2.5-beta1",
+  "version": "4.5.2.5-beta2",
   "minGameVersion": "1.6.15.3",
-  "changelog": "SMAPI 4.5.2.5-beta1 测试版：补齐 PC 1.6 通用菜单垫片（ItemGrabMenu / InventoryPage / DiscreteColorPicker / MenuWithInventory.trashCan，兼容 Custom Museum Framework 等菜单类模组）；音乐类 OGG 强制流式解码并去重重复音频 Cue；新增 45 秒有界解码纹理缓存、应急存档加载保护与回前台主线程安全调度；精简核心包冗余程序集。",
+  "changelog": "SMAPI 4.5.2.5-beta2 测试版：新增向启动器上报结构化启动阶段与模组加载进度（配合 1.0.1-beta.2 深色加载仪表盘实时展示分段进度条）；保留 beta1 全部改进（PC 1.6 通用菜单垫片、音乐 OGG 强制流式解码与 Cue 去重、45 秒有界纹理缓存、应急存档保护、回前台主线程安全调度与精简核心包）。",
   "i18n": {
     "zh_Hant": {
-      "changelog": "SMAPI 4.5.2.5-beta1 測試版：補齊 PC 1.6 通用選單墊片（ItemGrabMenu / InventoryPage / DiscreteColorPicker / MenuWithInventory.trashCan，相容 Custom Museum Framework 等選單類模組）；音樂類 OGG 強制串流解碼並去重重複音訊 Cue；新增 45 秒有界解碼紋理快取、應急存檔載入保護與回前景主執行緒安全排程；精簡核心包冗餘組件。"
+      "changelog": "SMAPI 4.5.2.5-beta2 測試版：新增向啟動器回報結構化啟動階段與模組載入進度（搭配 1.0.1-beta.2 深色載入儀表板即時顯示分段進度條）；保留 beta1 全部改進（PC 1.6 通用選單墊片、音樂 OGG 強制串流解碼與 Cue 去重、45 秒有界紋理快取、應急存檔保護、回前景主執行緒安全排程與精簡核心包）。"
     },
     "en": {
-      "changelog": "SMAPI 4.5.2.5-beta1 (Beta): adds PC 1.6 menu shims (ItemGrabMenu, InventoryPage, DiscreteColorPicker, MenuWithInventory.trashCan) for mods such as Custom Museum Framework, forced streaming for Music OGG cues with cue deduplication, a 45s bounded decoded texture cache, emergency save guard, game-thread resume dispatch, and a slimmer core archive."
+      "changelog": "SMAPI 4.5.2.5-beta2 (Beta): adds structured startup phase and mod-loading metrics reporting to the launcher (powering the 1.0.1-beta.2 loading dashboard's determinate progress bar), plus all beta1 improvements (PC 1.6 menu shims, Music OGG streaming & cue deduplication, 45s bounded texture cache, emergency save guard, game-thread resume dispatch, and slimmer core archive)."
     }
   }
 }

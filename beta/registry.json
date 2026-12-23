@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "channel": "beta",
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-12-22T14:56:22Z",
+  "updatedAt": "2026-12-23T13:05:24Z",
   "mirrors": [
     {
       "id": "r2",
@@ -45,35 +45,35 @@
     }
   ],
   "launcher": {
-    "version": "1.0.1-beta",
-    "versionCode": 110,
-    "publishedAt": "2026-12-21",
-    "changelog": "• Beta 测试通道与 SMAPI 4.5.2.5-beta1：关于软件页连续点击 5 次应用图标凭口令开启/退出 Beta 通道；支持升级核心时自动清理废弃 DLL，同步适配 SMAPI 4.5.2.5-beta1 与 Custom Museum Framework 兼容性补丁。\n• 界面字体缩放与全局自动滚动：外观设置新增 0.80x–2.00x 启动器字体大小滑块与实时预览；重构并全量接入 AutoMarqueeText，单行文字超出可用宽度时自动往返滚动。\n• 存档导入与细节修复：修复重命名/时间戳备份目录导入存档的主存档名识别，修复 Beta 核心最低版本比对与正式版更新日志标签。",
-    "path": "beta/launcher/resdw-launcher-1.0.1-beta.apk",
-    "sizeBytes": 51818445,
-    "sha256": "d1bb2847e6d7a1756388462a5ccd9b0c3a5c1ae780b49d566f276b7e1a965543",
+    "version": "1.0.1-beta.2",
+    "versionCode": 111,
+    "publishedAt": "2026-12-23",
+    "changelog": "• 全新深色加载仪表盘与实时进度：重制游戏启动加载界面为深色双栏布局，展示启动阶段、分段进度条、已用时长、警告/错误计数与 100 行彩色实时 SMAPI 日志；搭配 SMAPI 4.5.2.5-beta2 结构化进度上报，退场自动释放全部视图缓存。\n• 内置 Mod 浏览器与 GitHub 一键更新：Mod 管理页新增内置轻量浏览器（实时同步启动器 MD3 主题色、支持点顶栏胶囊输入 Nexus 尾号直达下载页与长按复制链接、拦截 .zip/.7z/.rar 下载并自动接管安装、内置断网/超时兜底页）；GitHub Release 模组支持一键下载并原地更新。\n• 兼容基线更新与细节优化：更新内置模组兼容基线至 2026.12.22.2，补齐外部压缩包分享 MIME 识别（application/x-zip-compressed），并清理启动器编译告警。",
+    "path": "beta/launcher/resdw-launcher-1.0.1-beta.2.apk",
+    "sizeBytes": 51851213,
+    "sha256": "a500cefb40081feabfa630ed73dbca6e5b722bf8c866a93fd34f63e54e7f20e6",
     "i18n": {
       "zh_Hant": {
-        "changelog": "• Beta 測試通道與 SMAPI 4.5.2.5-beta1：關於軟體頁連續點擊 5 次應用圖示憑口令開啟/退出 Beta 通道；支援升級核心時自動清理廢棄 DLL，同步適配 SMAPI 4.5.2.5-beta1 與 Custom Museum Framework 相容性補丁。\n• 介面字體縮放與全域自動捲動：外觀設定新增 0.80x–2.00x 啟動器字體大小滑桿與即時預覽；重構並全量接入 AutoMarqueeText，單行文字超出可用寬度時自動往返捲動。\n• 存檔匯入與細節修復：修復重新命名/時間戳備份資料夾匯入存檔的主存檔名稱辨識，修正 Beta 核心最低版本比對與正式版更新日誌標籤。"
+        "changelog": "• 全新深色載入儀表板與即時進度：重製遊戲啟動載入介面為深色雙欄排版，顯示啟動階段、分段進度條、已用時長、警告/錯誤計數與 100 行彩色即時 SMAPI 日誌；搭配 SMAPI 4.5.2.5-beta2 結構化進度回報，退場自動釋放全部檢視快取。\n• 內建模組瀏覽器與 GitHub 一鍵更新：模組管理頁新增內建輕量瀏覽器（即時同步啟動器 MD3 主題色、點頂欄膠囊可輸入 Nexus 尾號直達下載頁與長按複製連結、攔截 .zip/.7z/.rar 下載並自動接管安裝、內建斷網/逾時提示頁）；GitHub Release 模組支援一鍵下載並原地更新。\n• 相容基線更新與細節最佳化：更新內建模組相容基線至 2026.12.22.2，補齊外部壓縮檔分享 MIME 辨識（application/x-zip-compressed），並清理啟動器編譯告警。"
       },
       "en": {
-        "changelog": "• Beta Channel & SMAPI 4.5.2.5-beta1: Tap the app icon 5 times on the About page to join or leave the passcode-gated Beta channel; automatically cleans up deprecated core DLLs on upgrade; pairs with SMAPI 4.5.2.5-beta1 and Custom Museum Framework compatibility plugin.\n• Font Size Slider & Global Auto-Marquee: Added a 0.80x–2.00x launcher font scale slider with live preview in Appearance, and upgraded AutoMarqueeText across all single-line labels.\n• Save Import & Polish Fixes: Improved main save name detection for renamed/timestamped backup folders, fixed beta SMAPI minimum version checks, and fixed stable release-note badges."
+        "changelog": "• Redesigned Dark Loading Dashboard: Rebuilt the game startup overlay into a dark two-column dashboard with phase badge, determinate progress bar, elapsed timer, warning/error pills, and a 100-line color-coded SMAPI log. Pairs with SMAPI 4.5.2.5-beta2 structured startup metrics and releases all buffers on dismiss.\n• Built-in Mod Browser & GitHub Direct Updates: Added a lightweight MD3-themed Mod Browser with live ColorScheme sync, tap-to-jump by Nexus mod ID or URL, long-press URL copy, automatic .zip/.7z/.rar download interception & installation, and an offline/timeout fallback card. GitHub Release mods now support one-tap direct updates.\n• Compatibility Baseline & Polish: Updated the bundled mod compatibility baseline to 2026.12.22.2, added application/x-zip-compressed share intent support, and resolved compiler warnings."
       }
     }
   },
   "smapi": {
-    "version": "4.5.2.5-beta1",
+    "version": "4.5.2.5-beta2",
     "minGameVersion": "1.6.15.3",
-    "changelog": "SMAPI 4.5.2.5-beta1 测试版：补齐 PC 1.6 通用菜单垫片（ItemGrabMenu / InventoryPage / DiscreteColorPicker / MenuWithInventory.trashCan，兼容 Custom Museum Framework 等菜单类模组）；音乐类 OGG 强制流式解码并去重重复音频 Cue；新增 45 秒有界解码纹理缓存、应急存档加载保护与回前台主线程安全调度；精简核心包冗余程序集。",
-    "path": "beta/smapi/smapi-core-4.5.2.5-beta1.zip",
-    "sizeBytes": 1783998,
-    "sha256": "049d62f34d091e26b235b688f12b2e5762f8d07832407f01bf3bb69c1bbf4d5b",
+    "changelog": "SMAPI 4.5.2.5-beta2 测试版：新增向启动器上报结构化启动阶段与模组加载进度（配合 1.0.1-beta.2 深色加载仪表盘实时展示分段进度条）；保留 beta1 全部改进（PC 1.6 通用菜单垫片、音乐 OGG 强制流式解码与 Cue 去重、45 秒有界纹理缓存、应急存档保护、回前台主线程安全调度与精简核心包）。",
+    "path": "beta/smapi/smapi-core-4.5.2.5-beta2.zip",
+    "sizeBytes": 1788914,
+    "sha256": "1e145ac11bf25b4e965880b12c0fbe459d72c4a4f9b0c4a7e2feb785ab1c3686",
     "i18n": {
       "zh_Hant": {
-        "changelog": "SMAPI 4.5.2.5-beta1 測試版：補齊 PC 1.6 通用選單墊片（ItemGrabMenu / InventoryPage / DiscreteColorPicker / MenuWithInventory.trashCan，相容 Custom Museum Framework 等選單類模組）；音樂類 OGG 強制串流解碼並去重重複音訊 Cue；新增 45 秒有界解碼紋理快取、應急存檔載入保護與回前景主執行緒安全排程；精簡核心包冗餘組件。"
+        "changelog": "SMAPI 4.5.2.5-beta2 測試版：新增向啟動器回報結構化啟動階段與模組載入進度（搭配 1.0.1-beta.2 深色載入儀表板即時顯示分段進度條）；保留 beta1 全部改進（PC 1.6 通用選單墊片、音樂 OGG 強制串流解碼與 Cue 去重、45 秒有界紋理快取、應急存檔保護、回前景主執行緒安全排程與精簡核心包）。"
       },
       "en": {
-        "changelog": "SMAPI 4.5.2.5-beta1 (Beta): adds PC 1.6 menu shims (ItemGrabMenu, InventoryPage, DiscreteColorPicker, MenuWithInventory.trashCan) for mods such as Custom Museum Framework, forced streaming for Music OGG cues with cue deduplication, a 45s bounded decoded texture cache, emergency save guard, game-thread resume dispatch, and a slimmer core archive."
+        "changelog": "SMAPI 4.5.2.5-beta2 (Beta): adds structured startup phase and mod-loading metrics reporting to the launcher (powering the 1.0.1-beta.2 loading dashboard's determinate progress bar), plus all beta1 improvements (PC 1.6 menu shims, Music OGG streaming & cue deduplication, 45s bounded texture cache, emergency save guard, game-thread resume dispatch, and slimmer core archive)."
       }
     }
   },
@@ -579,11 +579,11 @@
     }
   ],
   "compat": {
-    "version": "2026.12.22.1",
-    "updatedAt": "2026-12-22T14:50:00Z",
-    "ruleCount": 71,
+    "version": "2026.12.22.2",
+    "updatedAt": "2026-12-22T14:46:00Z",
+    "ruleCount": 72,
     "path": "beta/compat/mod-compat.json",
-    "sizeBytes": 33125,
-    "sha256": "60b3dc8e2508a0325dca70830bab71aae715e76e7103c1c3c56ab130c834ff14"
+    "sizeBytes": 34751,
+    "sha256": "3368afeedef84a5dd6b3a7c7cbde15bc3bd9e8d79b6dcb52c670cd504448bfdf"
   }
 }
