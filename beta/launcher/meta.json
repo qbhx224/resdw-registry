@@ -1,15 +1,15 @@
 {
-  "version": "1.0.1-beta.2",
-  "versionCode": 111,
-  "publishedAt": "2026-12-23",
-  "file": "resdw-launcher-1.0.1-beta.2.apk",
-  "changelog": "• 全新深色加载仪表盘与实时进度：重制游戏启动加载界面为深色双栏布局，展示启动阶段、分段进度条、已用时长、警告/错误计数与 100 行彩色实时 SMAPI 日志；搭配 SMAPI 4.5.2.5-beta2 结构化进度上报，退场自动释放全部视图缓存。\n• 内置 Mod 浏览器与 GitHub 一键更新：Mod 管理页新增内置轻量浏览器（实时同步启动器 MD3 主题色、支持点顶栏胶囊输入 Nexus 尾号直达下载页与长按复制链接、拦截 .zip/.7z/.rar 下载并自动接管安装、内置断网/超时兜底页）；GitHub Release 模组支持一键下载并原地更新。\n• 兼容基线更新与细节优化：更新内置模组兼容基线至 2026.12.22.2，补齐外部压缩包分享 MIME 识别（application/x-zip-compressed），并清理启动器编译告警。",
+  "version": "1.0.1-beta.3",
+  "versionCode": 112,
+  "publishedAt": "2026-12-25",
+  "file": "resdw-launcher-1.0.1-beta.3.apk",
+  "changelog": "• Mod 分类导入与高清肖像管理：Mod 页「+」升级为 4 项分类导入菜单（安装 Mod / 导入高清肖像 / 导入汉化包 / 覆盖资源到指定 Mod）；新增 Portraiture 高清肖像专属面板，支持前置检测、自动归档套系、管理删除与升级防丢失，并独立区分肖像、覆盖资源与汉化导入提示。\n• 屏幕快捷键推荐与配置联动：推荐按键与白名单新增 VolumeUp、VolumeDown 等常用按键；横屏编辑关联 Mod 的快捷键时默认支持同步写回对应 Mod 的 config.json（自动保留手柄副绑定）。\n• 方案打包与 SMAPI 4.5.2.5-beta3 修复：修复 Mod 方案打包脱敏误过滤正常模组资源文件的问题；同步 SMAPI 4.5.2.5-beta3 修复部分汉化/自定义农场界面按钮文本缺少下划线导致的点击闪退。",
   "i18n": {
     "zh_Hant": {
-      "changelog": "• 全新深色載入儀表板與即時進度：重製遊戲啟動載入介面為深色雙欄排版，顯示啟動階段、分段進度條、已用時長、警告/錯誤計數與 100 行彩色即時 SMAPI 日誌；搭配 SMAPI 4.5.2.5-beta2 結構化進度回報，退場自動釋放全部檢視快取。\n• 內建模組瀏覽器與 GitHub 一鍵更新：模組管理頁新增內建輕量瀏覽器（即時同步啟動器 MD3 主題色、點頂欄膠囊可輸入 Nexus 尾號直達下載頁與長按複製連結、攔截 .zip/.7z/.rar 下載並自動接管安裝、內建斷網/逾時提示頁）；GitHub Release 模組支援一鍵下載並原地更新。\n• 相容基線更新與細節最佳化：更新內建模組相容基線至 2026.12.22.2，補齊外部壓縮檔分享 MIME 辨識（application/x-zip-compressed），並清理啟動器編譯告警。"
+      "changelog": "• 模組分類匯入與高清肖像管理：模組頁「+」升級為 4 項分類匯入選單（安裝模組 / 匯入高清肖像 / 匯入漢化包 / 覆蓋資源到指定模組）；新增 Portraiture 高清肖像專屬面板，支援前置偵測、自動歸檔套系、管理刪除與升級防遺失，並獨立區分肖像、覆蓋資源與漢化匯入提示。\n• 螢幕按鍵推薦與設定連動：推薦按鍵與白名單新增 VolumeUp、VolumeDown 等常用按鍵；橫屏編輯關聯模組的快速鍵時預設支援同步寫回對應模組的 config.json（自動保留手把副綁定）。\n• 方案打包與 SMAPI 4.5.2.5-beta3 修復：修復模組方案打包去敏誤過濾正常模組資源檔案的問題；同步 SMAPI 4.5.2.5-beta3 修復部分漢化/自訂農場介面按鈕文字缺少底線導致的點擊閃退。"
     },
     "en": {
-      "changelog": "• Redesigned Dark Loading Dashboard: Rebuilt the game startup overlay into a dark two-column dashboard with phase badge, determinate progress bar, elapsed timer, warning/error pills, and a 100-line color-coded SMAPI log. Pairs with SMAPI 4.5.2.5-beta2 structured startup metrics and releases all buffers on dismiss.\n• Built-in Mod Browser & GitHub Direct Updates: Added a lightweight MD3-themed Mod Browser with live ColorScheme sync, tap-to-jump by Nexus mod ID or URL, long-press URL copy, automatic .zip/.7z/.rar download interception & installation, and an offline/timeout fallback card. GitHub Release mods now support one-tap direct updates.\n• Compatibility Baseline & Polish: Updated the bundled mod compatibility baseline to 2026.12.22.2, added application/x-zip-compressed share intent support, and resolved compiler warnings."
+      "changelog": "• Categorized Mod Import & HD Portrait Manager: Upgraded the Mods '+' button into a 4-option import menu (Install Mod, Import HD Portraits, Import Translation, Overlay Assets). Added a dedicated Portraiture manager with prerequisite checks, clean pack folder organization, pack deletion, upgrade preservation, and distinct import toasts.\n• On-Screen Key Presets & Mod Config Sync: Added VolumeUp, VolumeDown, and additional common keys to on-screen key presets and validation. Editing a mod-linked key in the landscape editor now optionally syncs changes back to the mod's config.json while preserving controller bindings.\n• Profile Bundle & SMAPI 4.5.2.5-beta3 Fixes: Fixed profile bundle privacy filtering from accidentally skipping legitimate mod assets, and paired with SMAPI 4.5.2.5-beta3 fixing a farm-chooser crash when localized farm descriptions omit an ASCII underscore."
     }
   }
 }

@@ -1,13 +1,13 @@
 {
-  "version": "4.5.2.5-beta2",
+  "version": "4.5.2.5-beta3",
   "minGameVersion": "1.6.15.3",
-  "changelog": "SMAPI 4.5.2.5-beta2 测试版：新增向启动器上报结构化启动阶段与模组加载进度（配合 1.0.1-beta.2 深色加载仪表盘实时展示分段进度条）；保留 beta1 全部改进（PC 1.6 通用菜单垫片、音乐 OGG 强制流式解码与 Cue 去重、45 秒有界纹理缓存、应急存档保护、回前台主线程安全调度与精简核心包）。",
+  "changelog": "SMAPI 4.5.2.5-beta3 测试版：新增农场选择界面按钮悬停文本下划线规范化保护，修复部分汉化或自定义农场缺少英文下划线导致的点击闪退；保留 beta2 全部改进（结构化启动进度上报、PC 1.6 通用菜单垫片、音乐 OGG 强制流式解码与 Cue 去重、45 秒有界纹理缓存、应急存档保护与精简核心包）。",
   "i18n": {
     "zh_Hant": {
-      "changelog": "SMAPI 4.5.2.5-beta2 測試版：新增向啟動器回報結構化啟動階段與模組載入進度（搭配 1.0.1-beta.2 深色載入儀表板即時顯示分段進度條）；保留 beta1 全部改進（PC 1.6 通用選單墊片、音樂 OGG 強制串流解碼與 Cue 去重、45 秒有界紋理快取、應急存檔保護、回前景主執行緒安全排程與精簡核心包）。"
+      "changelog": "SMAPI 4.5.2.5-beta3 測試版：新增農場選擇介面按鈕懸停文字底線規範化保護，修復部分漢化或自訂農場缺少英文底線導致的點擊閃退；保留 beta2 全部改進（結構化啟動進度回報、PC 1.6 通用選單墊片、音樂 OGG 強制串流解碼與 Cue 去重、45 秒有界紋理快取、應急存檔保護與精簡核心包）。"
     },
     "en": {
-      "changelog": "SMAPI 4.5.2.5-beta2 (Beta): adds structured startup phase and mod-loading metrics reporting to the launcher (powering the 1.0.1-beta.2 loading dashboard's determinate progress bar), plus all beta1 improvements (PC 1.6 menu shims, Music OGG streaming & cue deduplication, 45s bounded texture cache, emergency save guard, game-thread resume dispatch, and slimmer core archive)."
+      "changelog": "SMAPI 4.5.2.5-beta3 (Beta): normalizes farm chooser button hoverText to prevent IndexOutOfRangeException when localized or custom farm descriptions omit an ASCII underscore, plus all beta2 improvements (structured startup progress reporting, PC 1.6 menu shims, Music OGG streaming, 45s decoded texture cache, emergency save guard, and slimmer core archive)."
     }
   }
 }
