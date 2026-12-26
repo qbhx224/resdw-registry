@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "channel": "beta",
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-12-26T07:45:41Z",
+  "updatedAt": "2026-12-26T08:20:58Z",
   "mirrors": [
     {
       "id": "r2",
@@ -45,19 +45,19 @@
     }
   ],
   "launcher": {
-    "version": "1.0.1-beta.3",
-    "versionCode": 112,
-    "publishedAt": "2026-12-25",
-    "changelog": "• Mod 分类导入与高清肖像管理：Mod 页「+」升级为 4 项分类导入菜单（安装 Mod / 导入高清肖像 / 导入汉化包 / 覆盖资源到指定 Mod）；新增 Portraiture 高清肖像专属面板，支持前置检测、自动归档套系、管理删除与升级防丢失，并独立区分肖像、覆盖资源与汉化导入提示。\n• 屏幕快捷键推荐与配置联动：推荐按键与白名单新增 VolumeUp、VolumeDown 等常用按键；横屏编辑关联 Mod 的快捷键时默认支持同步写回对应 Mod 的 config.json（自动保留手柄副绑定）。\n• 方案打包与 SMAPI 4.5.2.5-beta3 修复：修复 Mod 方案打包脱敏误过滤正常模组资源文件的问题；同步 SMAPI 4.5.2.5-beta3 修复部分汉化/自定义农场界面按钮文本缺少下划线导致的点击闪退。",
-    "path": "beta/launcher/resdw-launcher-1.0.1-beta.3.apk",
-    "sizeBytes": 51896368,
-    "sha256": "82a06916e88beb03b7b97339e007f99bc3cbc3ad3e76025ede6746adc314a716",
+    "version": "1.0.1-beta.4",
+    "versionCode": 113,
+    "publishedAt": "2026-12-26",
+    "changelog": "• 多组件合集汉化与主页提示修复：支持自动识别并拆分 SVE 等多组件合集汉化包，逐一匹配写入对应 Mod 的 i18n 目录；修复主页异常提醒将不兼容或缺失补丁的 Mod 误报为重复安装的问题；Mod 页展开新详情面板时自动收回前一个面板。\n• 更多戒指与自定义背包框架适配：兼容列表新增 WearMoreRingsFix（直接兼容原版 PC 更多戒指）与 Beta 测试补丁 CustomBackpackFix（支持自定义背包框架与 Pack Collection 等扩展背包包）。",
+    "path": "beta/launcher/resdw-launcher-1.0.1-beta.4.apk",
+    "sizeBytes": 51900464,
+    "sha256": "72dc93f433658cc519547d53619305791246f41904d2bc266e1c56ce1741aa31",
     "i18n": {
       "zh_Hant": {
-        "changelog": "• 模組分類匯入與高清肖像管理：模組頁「+」升級為 4 項分類匯入選單（安裝模組 / 匯入高清肖像 / 匯入漢化包 / 覆蓋資源到指定模組）；新增 Portraiture 高清肖像專屬面板，支援前置偵測、自動歸檔套系、管理刪除與升級防遺失，並獨立區分肖像、覆蓋資源與漢化匯入提示。\n• 螢幕按鍵推薦與設定連動：推薦按鍵與白名單新增 VolumeUp、VolumeDown 等常用按鍵；橫屏編輯關聯模組的快速鍵時預設支援同步寫回對應模組的 config.json（自動保留手把副綁定）。\n• 方案打包與 SMAPI 4.5.2.5-beta3 修復：修復模組方案打包去敏誤過濾正常模組資源檔案的問題；同步 SMAPI 4.5.2.5-beta3 修復部分漢化/自訂農場介面按鈕文字缺少底線導致的點擊閃退。"
+        "changelog": "• 多元件合集漢化與主頁提示修復：支援自動辨識並拆分 SVE 等多元件合集漢化包，逐一比對寫入對應模組的 i18n 目錄；修復主頁異常提醒將不相容或缺少補丁的模組誤報為重複安裝的問題；模組頁展開新詳情面板時自動收回前一個面板。\n• 更多戒指與自訂背包框架適配：相容列表新增 WearMoreRingsFix（直接相容原版 PC 更多戒指）與 Beta 測試補丁 CustomBackpackFix（支援自訂背包框架與 Pack Collection 等擴充背包套件）。"
       },
       "en": {
-        "changelog": "• Categorized Mod Import & HD Portrait Manager: Upgraded the Mods '+' button into a 4-option import menu (Install Mod, Import HD Portraits, Import Translation, Overlay Assets). Added a dedicated Portraiture manager with prerequisite checks, clean pack folder organization, pack deletion, upgrade preservation, and distinct import toasts.\n• On-Screen Key Presets & Mod Config Sync: Added VolumeUp, VolumeDown, and additional common keys to on-screen key presets and validation. Editing a mod-linked key in the landscape editor now optionally syncs changes back to the mod's config.json while preserving controller bindings.\n• Profile Bundle & SMAPI 4.5.2.5-beta3 Fixes: Fixed profile bundle privacy filtering from accidentally skipping legitimate mod assets, and paired with SMAPI 4.5.2.5-beta3 fixing a farm-chooser crash when localized farm descriptions omit an ASCII underscore."
+        "changelog": "• Multi-Mod Translation Bundles & UI Fixes: Automatically splits multi-component translation archives (such as SVE) and applies each sub-pack to its matching mod's i18n folder; fixed the Home issue banner mislabeling incompatible or patch-needed mods as duplicates; expanding a mod card now collapses the previously expanded card.\n• Wear More Rings & Custom Backpack Support: Updated compatibility rules for WearMoreRingsFix (supporting original PC Wear More Rings) and the new Beta plugin CustomBackpackFix (supporting Custom Backpack Framework and packs such as Pack Collection)."
       }
     }
   },
@@ -481,6 +481,28 @@
       }
     },
     {
+      "id": "CustomBackpackFix",
+      "name": "自定义背包框架手机适配（Custom Backpack Framework）",
+      "version": "1.0.0",
+      "description": "装了「自定义背包框架（Custom Backpack Framework）」及其扩展背包内容包（如 Pack Collection）建议开启：修复安卓端 InventoryMenu 构造函数与皮埃尔商店绘制崩溃，提供原生像素风触控上下翻页与页码显示，在背包、箱子、商店等界面无缝访问超过 36 格的背包物品。",
+      "targetModId": "platinummyr.CustomBackpackFramework",
+      "configEditor": "none",
+      "hotReload": false,
+      "path": "beta/plugins/CustomBackpackFix-1.0.0.zip",
+      "sizeBytes": 11960,
+      "sha256": "291a56412c8c87effe10d6aba8d3447164e6ef25268f01ed8ee972d9fec454d4",
+      "i18n": {
+        "zh_Hant": {
+          "name": "自訂背包框架行動版適配（Custom Backpack Framework）",
+          "description": "裝了「自訂背包框架（Custom Backpack Framework）」及其擴充背包內容包（如 Pack Collection）建議開啟：修復 Android 版 InventoryMenu 建構函式與皮耶爾商店繪製閃退，提供原生像素風觸控上下翻頁與頁碼顯示，在背包、箱子、商店等介面無縫存取超過 36 格的背包物品。"
+        },
+        "en": {
+          "name": "Custom Backpack Framework mobile support",
+          "description": "Recommended for Custom Backpack Framework and its backpack packs (e.g. Pack Collection). Fixes Android InventoryMenu constructor and Pierre's shop draw crashes, and adds touch-friendly page up/down controls so >36 inventory slots work across inventory, chests, and shops."
+        }
+      }
+    },
+    {
       "id": "HeavyModPerfFix",
       "name": "重型模组优化",
       "version": "2.2.3",
@@ -601,11 +623,11 @@
     }
   ],
   "compat": {
-    "version": "2026.12.26.2",
-    "updatedAt": "2026-12-26T07:45:00Z",
+    "version": "2026.12.26.3",
+    "updatedAt": "2026-12-26T08:15:00Z",
     "ruleCount": 72,
     "path": "beta/compat/mod-compat.json",
-    "sizeBytes": 33886,
-    "sha256": "4c209203b5db51f97c45da95f592ea769201d2edff4ec8fb0afb034b5802fbe1"
+    "sizeBytes": 35066,
+    "sha256": "b13534c4a5f931bcb2d31b497f9852f8811c3cecea2e2a8a58dcf4b711fc0e08"
   }
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026.12.26.2",
-  "updatedAt": "2026-12-26T07:45:00Z",
+  "version": "2026.12.26.3",
+  "updatedAt": "2026-12-26T08:15:00Z",
   "rules": [
     {
       "modId": "spacechase0.BiggerBackpack",
@@ -30,6 +30,22 @@
       ],
       "title": "需要更多戒指兼容性补丁",
       "reason": "配合兼容性补丁可直接兼容原版 PC「更多戒指（Wear More Rings）」，提供手机端触控戒指抽屉、饰品栏避让与锻造台保护。",
+      "suggestion": "请安装或启用下列兼容性补丁。"
+    },
+    {
+      "modId": "platinummyr.CustomBackpackFramework",
+      "aliases": [],
+      "status": "needs_patch",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "testedMaxVersion": "1.2.0",
+      "recommendedPlugins": [
+        "CustomBackpackFix"
+      ],
+      "title": "需要自定义背包框架兼容性补丁",
+      "reason": "配合兼容性补丁可兼容原版「自定义背包框架（Custom Backpack Framework）」及 Pack Collection 等扩展背包包，修复安卓构造与商店崩溃并提供触控翻页。",
       "suggestion": "请安装或启用下列兼容性补丁。"
     },
     {
@@ -887,19 +903,6 @@
       "title": "与安卓端音频架构不兼容",
       "reason": "依赖不兼容的 SAAT.API，安卓端无法加载。",
       "suggestion": "请移除 SAAT.Mod 及 SAAT.API。"
-    },
-    {
-      "modId": "platinummyr.CustomBackpackFramework",
-      "aliases": [],
-      "status": "incompatible",
-      "severity": "warn",
-      "minSmapiVersion": "",
-      "minModVersion": "",
-      "maxModVersion": "",
-      "recommendedPlugins": [],
-      "title": "与安卓端背包界面架构不兼容",
-      "reason": "深度改写 PC 版 InventoryMenu 像素网格与滚轮翻页，与安卓触屏背包 UI 结构冲突。",
-      "suggestion": "请禁用或移除该模组。"
     },
     {
       "modId": "aedenthorn.CustomBackpack",
