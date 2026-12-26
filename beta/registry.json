@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "channel": "beta",
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-12-26T09:01:44Z",
+  "updatedAt": "2026-12-26T15:46:27Z",
   "mirrors": [
     {
       "id": "r2",
@@ -241,14 +241,14 @@
     {
       "id": "MobileCoopEnhancer",
       "name": "多人联机增强",
-      "version": "2.1.1",
+      "version": "2.1.2",
       "description": "解锁主界面「合作」按钮，支持自动找附近房间、粘贴地址直连好友、收藏常用房间，房主和客机都能随时看实时延迟，还会提醒双方模组是否一致。",
       "targetModId": "",
       "configEditor": "schema",
       "hotReload": true,
-      "path": "plugins/MobileCoopEnhancer-2.1.1.zip",
-      "sizeBytes": 52026,
-      "sha256": "ab5621507f0e2164c61e70dcd2edec3102aeb17d3b16b3ccc3efb981b8a97bb4",
+      "path": "beta/plugins/MobileCoopEnhancer-2.1.2.zip",
+      "sizeBytes": 51706,
+      "sha256": "e6027d46f1145721b8940c65cae89f476c53709f7dcc10377343d8e7f094ecd4",
       "i18n": {
         "zh_Hant": {
           "name": "多人連線增強",
