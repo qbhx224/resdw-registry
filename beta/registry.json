@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "channel": "beta",
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-12-26T15:46:27Z",
+  "updatedAt": "2026-12-26T16:49:20Z",
   "mirrors": [
     {
       "id": "r2",
@@ -45,35 +45,36 @@
     }
   ],
   "launcher": {
-    "version": "1.0.1-beta.4",
-    "versionCode": 113,
-    "publishedAt": "2026-12-26",
-    "changelog": "• 多组件合集汉化与主页提示修复：支持自动识别并拆分 SVE 等多组件合集汉化包，逐一匹配写入对应 Mod 的 i18n 目录；修复主页异常提醒将不兼容或缺失补丁的 Mod 误报为重复安装的问题；Mod 页展开新详情面板时自动收回前一个面板。\n• 更多戒指与自定义背包框架适配：兼容列表新增 WearMoreRingsFix（直接兼容原版 PC 更多戒指）与 Beta 测试补丁 CustomBackpackFix（支持自定义背包框架与 Pack Collection 等扩展背包包）。",
-    "path": "beta/launcher/resdw-launcher-1.0.1-beta.4.apk",
-    "sizeBytes": 51900464,
-    "sha256": "72dc93f433658cc519547d53619305791246f41904d2bc266e1c56ce1741aa31",
+    "version": "1.0.1",
+    "versionCode": 114,
+    "publishedAt": "2026-12-27",
+    "changelog": "• 内置在线 Mod 浏览器与一键安装：新增内置 Nexus Mods 浏览器，支持输入 Nexus 尾号直达页面、自动拦截下载压缩包并保留配置一键安装。\n• 分类导入、高清肖像专管与合集汉化拆分：安装入口重构为 Mod / 汉化 / 高清肖像 / 资源覆盖四分类；内置 Portraiture 高清肖像专管；支持自动拆分 SVE 等多组件合集汉化包并精准写入各 Mod 的 i18n 目录。\n• SMAPI 4.5.2.6 与 22 项兼容性补丁：SMAPI 升级至 4.5.2.6（菜单垫片、音乐流式解码、45 秒有界贴图缓存、结构化进度上报与精简核心包）；正式上线 WearMoreRingsFix（原版更多戒指）、CustomBackpackFix（扩展背包分页）与 CustomMuseumFrameworkFix，并修复 CJB 垃圾桶冲突与多人联机本地 Mod 识别异常。\n• 大字体调节、新版启动看板与全面打磨：新增 0.8x–2.0x 全局字体缩放、全局自动跑马灯与大字体布局适配；重制跟随主题色的原生启动加载看板；横屏按键改键支持保注释同步 Mod config.json；Mod 页支持下拉联动刷新兼容库与单卡片展开收起。",
+    "path": "launcher/resdw-launcher-1.0.1.apk",
+    "sizeBytes": 51908656,
+    "sha256": "d41120e190b45987cc314d54979e2c83e9f27d22c0b5685b58deb3acc93eb6da",
     "i18n": {
       "zh_Hant": {
-        "changelog": "• 多元件合集漢化與主頁提示修復：支援自動辨識並拆分 SVE 等多元件合集漢化包，逐一比對寫入對應模組的 i18n 目錄；修復主頁異常提醒將不相容或缺少補丁的模組誤報為重複安裝的問題；模組頁展開新詳情面板時自動收回前一個面板。\n• 更多戒指與自訂背包框架適配：相容列表新增 WearMoreRingsFix（直接相容原版 PC 更多戒指）與 Beta 測試補丁 CustomBackpackFix（支援自訂背包框架與 Pack Collection 等擴充背包套件）。"
+        "changelog": "• 內建線上模組瀏覽器與一鍵安裝：新增內建 Nexus Mods 瀏覽器，支援輸入 Nexus 編號直達頁面、自動攔截下載壓縮包並保留設定一鍵安裝。\n• 分類匯入、高畫質肖像專管與合集中文化拆分：安裝入口重構為模組／中文化／高畫質肖像／資源覆蓋四分類；內建 Portraiture 高畫質肖像專管；支援自動拆分 SVE 等多元件合集中文化套件並精準寫入各模組的 i18n 目錄。\n• SMAPI 4.5.2.6 與 22 項相容性補丁：SMAPI 升級至 4.5.2.6（選單墊片、音樂串流解碼、45 秒有界貼圖快取、結構化進度回報與精簡核心包）；正式上線 WearMoreRingsFix（原版更多戒指）、CustomBackpackFix（擴充背包分頁）與 CustomMuseumFrameworkFix，並修復 CJB 垃圾桶衝突與多人連線本機模組辨識異常。\n• 大字體調整、新版啟動看板與全面打磨：新增 0.8x–2.0x 全域字體縮放、全域自動跑馬燈與大字體版面適配；重製跟隨主題色的原生啟動載入看板；橫螢幕按鍵改鍵支援保留註解同步模組 config.json；模組頁支援下拉聯動重新整理相容庫與單卡片展開收合。"
       },
       "en": {
-        "changelog": "• Multi-Mod Translation Bundles & UI Fixes: Automatically splits multi-component translation archives (such as SVE) and applies each sub-pack to its matching mod's i18n folder; fixed the Home issue banner mislabeling incompatible or patch-needed mods as duplicates; expanding a mod card now collapses the previously expanded card.\n• Wear More Rings & Custom Backpack Support: Updated compatibility rules for WearMoreRingsFix (supporting original PC Wear More Rings) and the new Beta plugin CustomBackpackFix (supporting Custom Backpack Framework and packs such as Pack Collection)."
+        "changelog": "• Built-in Mod Browser & One-Tap Install: Added a built-in Nexus Mods browser with quick mod-ID jump, automatic archive download interception, and one-tap install preserving existing configs.\n• Categorized Import, Portrait Manager & Bundle Splitting: Redesigned import into Mod / Translation / HD Portraits / Resource Overlay flows; added a dedicated Portraiture pack manager; automatically splits multi-component translation bundles (such as SVE) into matching i18n folders.\n• SMAPI 4.5.2.6 & 22 Compatibility Plugins: Upgraded SMAPI to 4.5.2.6 (PC 1.6 menu shims, OGG music streaming, bounded 45s texture cache, structured startup metrics, and trimmed core archive); promoted WearMoreRingsFix, CustomBackpackFix, and CustomMuseumFrameworkFix to stable, and fixed CJB trash-can and multiplayer local-mod detection bugs.\n• Font Scaling, New Loading Dashboard & Polish: Added a 0.8x–2.0x global font scale slider, global AutoMarqueeText, and large-font layout fixes; revamped the theme-aware native loading dashboard; added comment-preserving config.json hotkey sync and Mod-page pull-to-refresh compat sync."
       }
     }
   },
   "smapi": {
-    "version": "4.5.2.5-beta3",
+    "version": "4.5.2.6",
     "minGameVersion": "1.6.15.3",
-    "changelog": "SMAPI 4.5.2.5-beta3 测试版：新增农场选择界面按钮悬停文本下划线规范化保护，修复部分汉化或自定义农场缺少英文下划线导致的点击闪退；保留 beta2 全部改进（结构化启动进度上报、PC 1.6 通用菜单垫片、音乐 OGG 强制流式解码与 Cue 去重、45 秒有界纹理缓存、应急存档保护与精简核心包）。",
-    "path": "beta/smapi/smapi-core-4.5.2.5-beta3.zip",
-    "sizeBytes": 1789272,
-    "sha256": "9e707bcbae0b790f9fcaf768f8aa3d194ccee9bd5d8f815a9c45a144fc934d34",
+    "changelog": "SMAPI 4.5.2.6 正式版（基于上游 4.5.2，buildCode 6）：新增 PC 1.6 通用菜单垫片与空值保护、农场选择悬停文本规范化、音乐 OGG 流式解码与 Cue 去重、45 秒有界纹理缓存、应急存档保护、结构化启动进度上报，并精简核心包体积。",
+    "path": "smapi/smapi-core-4.5.2.6.zip",
+    "sizeBytes": 1408138,
+    "sha256": "fb1eb3d78935b65da7a6dad433a940993d53085d56694334b81fcf826cebe9e0",
+    "buildCode": 6,
     "i18n": {
       "zh_Hant": {
-        "changelog": "SMAPI 4.5.2.5-beta3 測試版：新增農場選擇介面按鈕懸停文字底線規範化保護，修復部分漢化或自訂農場缺少英文底線導致的點擊閃退；保留 beta2 全部改進（結構化啟動進度回報、PC 1.6 通用選單墊片、音樂 OGG 強制串流解碼與 Cue 去重、45 秒有界紋理快取、應急存檔保護與精簡核心包）。"
+        "changelog": "SMAPI 4.5.2.6 正式版（基於上游 4.5.2，buildCode 6）：新增 PC 1.6 通用選單墊片與空值保護、農場選擇懸停文字規範化、音樂 OGG 串流解碼與 Cue 去重、45 秒有界貼圖快取、應急存檔保護、結構化啟動進度回報，並精簡核心包體積。"
       },
       "en": {
-        "changelog": "SMAPI 4.5.2.5-beta3 (Beta): normalizes farm chooser button hoverText to prevent IndexOutOfRangeException when localized or custom farm descriptions omit an ASCII underscore, plus all beta2 improvements (structured startup progress reporting, PC 1.6 menu shims, Music OGG streaming, 45s decoded texture cache, emergency save guard, and slimmer core archive)."
+        "changelog": "SMAPI 4.5.2.6 stable (upstream 4.5.2, buildCode 6): adds PC 1.6 menu compatibility shims with null-safe guards, farm chooser hoverText normalization, forced OGG music streaming with cue deduplication, bounded 45s decoded texture cache, emergency save guard, structured startup metrics, and a trimmed core archive."
       }
     }
   },
@@ -87,14 +88,14 @@
     {
       "id": "CjbItemSpawnerFix",
       "name": "CJB 物品生成手机适配",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "description": "手机上打开 CJB 物品生成器时显示完整的 36 格物品栏，修正翻页箭头和搜索键盘，并支持在物品栏上下滑动翻页。",
       "targetModId": "CJBok.ItemSpawner",
       "configEditor": "none",
       "hotReload": false,
-      "path": "plugins/CjbItemSpawnerFix-2.0.3.zip",
-      "sizeBytes": 9778,
-      "sha256": "b025ab5f124220ce915a87cf3b038de7c981552da828a0b87f667181c4717d15",
+      "path": "plugins/CjbItemSpawnerFix-2.0.4.zip",
+      "sizeBytes": 9747,
+      "sha256": "670f988c66cc937af366663d69a9f36e83c7bf2517b7d3b2617f236bb92daef7",
       "i18n": {
         "zh_Hant": {
           "name": "CJB 物品生成器行動版支援",
@@ -114,7 +115,7 @@
       "targetModId": "Spiderbuttons.CMF",
       "configEditor": "none",
       "hotReload": false,
-      "path": "beta/plugins/CustomMuseumFrameworkFix-1.0.1.zip",
+      "path": "plugins/CustomMuseumFrameworkFix-1.0.1.zip",
       "sizeBytes": 5746,
       "sha256": "6ca10ff206016d2acce1ae843c6dcaa478d0fd5a58f53f8198fdc01c93f60fe4",
       "i18n": {
@@ -246,9 +247,9 @@
       "targetModId": "",
       "configEditor": "schema",
       "hotReload": true,
-      "path": "beta/plugins/MobileCoopEnhancer-2.1.2.zip",
-      "sizeBytes": 51706,
-      "sha256": "e6027d46f1145721b8940c65cae89f476c53709f7dcc10377343d8e7f094ecd4",
+      "path": "plugins/MobileCoopEnhancer-2.1.2.zip",
+      "sizeBytes": 51703,
+      "sha256": "11d10915e7884d447c4c7a84096da88e5383106c3d9020d630f1c51182ffc0b1",
       "i18n": {
         "zh_Hant": {
           "name": "多人連線增強",
@@ -483,14 +484,14 @@
     {
       "id": "CustomBackpackFix",
       "name": "自定义背包框架手机适配（Custom Backpack Framework）",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "装了「自定义背包框架（Custom Backpack Framework）」及其扩展背包内容包（如 Pack Collection）建议开启：修复安卓端 InventoryMenu 构造函数与皮埃尔商店绘制崩溃，提供原生像素风触控上下翻页与页码显示，在背包、箱子、商店等界面无缝访问超过 36 格的背包物品。",
       "targetModId": "platinummyr.CustomBackpackFramework",
       "configEditor": "none",
       "hotReload": false,
-      "path": "beta/plugins/CustomBackpackFix-1.0.0.zip",
-      "sizeBytes": 11960,
-      "sha256": "291a56412c8c87effe10d6aba8d3447164e6ef25268f01ed8ee972d9fec454d4",
+      "path": "plugins/CustomBackpackFix-1.0.1.zip",
+      "sizeBytes": 12016,
+      "sha256": "88cd0068c9368b496093a7b2687fa03ad0de79b91ec7b5a975e5996578f6be8d",
       "i18n": {
         "zh_Hant": {
           "name": "自訂背包框架行動版適配（Custom Backpack Framework）",
@@ -623,11 +624,11 @@
     }
   ],
   "compat": {
-    "version": "2026.12.26.3",
+    "version": "2026.12.26.4",
     "updatedAt": "2026-12-26T08:15:00Z",
     "ruleCount": 72,
     "path": "beta/compat/mod-compat.json",
-    "sizeBytes": 34058,
-    "sha256": "43d02e158aa94f65bf779554e60ede75e35db456c5124e1b65c631c9ab45116b"
+    "sizeBytes": 34052,
+    "sha256": "10286db9f6825c4a2950528bcc14f8182747d110d48ca3a52be45d507864907b"
   }
 }

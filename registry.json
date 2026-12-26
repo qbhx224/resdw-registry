@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-12-26T15:46:27Z",
+  "updatedAt": "2026-12-26T16:49:20Z",
   "mirrors": [
     {
       "id": "r2",
@@ -44,35 +44,36 @@
     }
   ],
   "launcher": {
-    "version": "1.0.0",
-    "versionCode": 109,
-    "publishedAt": "2026-12-19",
-    "changelog": "• v1.0.0 正式版发布与开源：启动器正式进入 1.0.0 稳定阶段，源代码以 GPLv3 开源发布至 GitHub（qbhx224/ReSDW-Launcher），同步上线 SMAPI 4.5.2.5 正式基线与全套 19 个三语兼容性补丁更新。\n• 引导页与隐私说明完善：引导页第 1 页语言切换移至右上角胶囊按钮，删除第 3 页重复语言设置；隐私与联网说明同步补全启动更新检查、AI 排错与异地联机的真实联网场景。\n• 关于软件页升级与自愿赞赏：GitHub 链接指向正式开源仓库，交流群与诊断包文案切换为正式版表述；新增「支持开发」弹窗（支持支付宝一键直达付款页与微信赞赏码自动存图并跳扫一扫）。\n• 完整涵盖历次内测特性：简/繁/英全栈三语支持、异地联机（Beta，默认关闭）与联机诊断、BYOK AI 日志排错、Mod 方案附带存档/按键/插件配置打包分享及全局 MD3 UI 统一。",
-    "path": "launcher/resdw-launcher-1.0.0.apk",
-    "sizeBytes": 51806157,
-    "sha256": "2dab488ed8c38980fb1f6ff4432cb6c32155437568270d3294800f4da293694f",
+    "version": "1.0.1",
+    "versionCode": 114,
+    "publishedAt": "2026-12-27",
+    "changelog": "• 内置在线 Mod 浏览器与一键安装：新增内置 Nexus Mods 浏览器，支持输入 Nexus 尾号直达页面、自动拦截下载压缩包并保留配置一键安装。\n• 分类导入、高清肖像专管与合集汉化拆分：安装入口重构为 Mod / 汉化 / 高清肖像 / 资源覆盖四分类；内置 Portraiture 高清肖像专管；支持自动拆分 SVE 等多组件合集汉化包并精准写入各 Mod 的 i18n 目录。\n• SMAPI 4.5.2.6 与 22 项兼容性补丁：SMAPI 升级至 4.5.2.6（菜单垫片、音乐流式解码、45 秒有界贴图缓存、结构化进度上报与精简核心包）；正式上线 WearMoreRingsFix（原版更多戒指）、CustomBackpackFix（扩展背包分页）与 CustomMuseumFrameworkFix，并修复 CJB 垃圾桶冲突与多人联机本地 Mod 识别异常。\n• 大字体调节、新版启动看板与全面打磨：新增 0.8x–2.0x 全局字体缩放、全局自动跑马灯与大字体布局适配；重制跟随主题色的原生启动加载看板；横屏按键改键支持保注释同步 Mod config.json；Mod 页支持下拉联动刷新兼容库与单卡片展开收起。",
+    "path": "launcher/resdw-launcher-1.0.1.apk",
+    "sizeBytes": 51908656,
+    "sha256": "d41120e190b45987cc314d54979e2c83e9f27d22c0b5685b58deb3acc93eb6da",
     "i18n": {
       "zh_Hant": {
-        "changelog": "• v1.0.0 正式版發佈與開源：啟動器正式進入 1.0.0 穩定階段，原始碼以 GPLv3 開源發佈至 GitHub（qbhx224/ReSDW-Launcher），同步上線 SMAPI 4.5.2.5 正式基線與全套 19 個三語相容性補丁更新。\n• 引導頁與隱私說明完善：引導頁第 1 頁語言切換移至右上角按鈕，移除第 3 頁重複語言設定；隱私與連線說明同步補全啟動更新檢查、AI 排錯與遠端連線的實際連線情境。\n• 關於軟體頁升級與自願贊助：GitHub 連結指向正式開源儲存庫，交流群與診斷報告文案切換為正式版用語；新增「支持開發」彈窗（支援支付寶一鍵直達付款頁與微信讚賞碼自動存圖跳掃一掃）。\n• 完整涵蓋歷次內測功能：簡/繁/英全棧三語支援、遠端連線（Beta，預設關閉）與連線診斷、BYOK AI 日誌排錯、模組方案打包分享及全域 MD3 UI 統一。"
+        "changelog": "• 內建線上模組瀏覽器與一鍵安裝：新增內建 Nexus Mods 瀏覽器，支援輸入 Nexus 編號直達頁面、自動攔截下載壓縮包並保留設定一鍵安裝。\n• 分類匯入、高畫質肖像專管與合集中文化拆分：安裝入口重構為模組／中文化／高畫質肖像／資源覆蓋四分類；內建 Portraiture 高畫質肖像專管；支援自動拆分 SVE 等多元件合集中文化套件並精準寫入各模組的 i18n 目錄。\n• SMAPI 4.5.2.6 與 22 項相容性補丁：SMAPI 升級至 4.5.2.6（選單墊片、音樂串流解碼、45 秒有界貼圖快取、結構化進度回報與精簡核心包）；正式上線 WearMoreRingsFix（原版更多戒指）、CustomBackpackFix（擴充背包分頁）與 CustomMuseumFrameworkFix，並修復 CJB 垃圾桶衝突與多人連線本機模組辨識異常。\n• 大字體調整、新版啟動看板與全面打磨：新增 0.8x–2.0x 全域字體縮放、全域自動跑馬燈與大字體版面適配；重製跟隨主題色的原生啟動載入看板；橫螢幕按鍵改鍵支援保留註解同步模組 config.json；模組頁支援下拉聯動重新整理相容庫與單卡片展開收合。"
       },
       "en": {
-        "changelog": "• v1.0.0 Stable Release & Open Source: ReSDW Launcher reaches v1.0.0 stable under GPLv3 at github.com/qbhx224/ReSDW-Launcher, shipping alongside the SMAPI 4.5.2.5 Android baseline and updated trilingual Compatibility Plugins.\n• Onboarding & Privacy Refinement: Moved the onboarding page-1 language switcher to a top-right pill button, removed the duplicate language picker on page 3, and updated the privacy notice to accurately cover startup update checks, AI diagnosis, and Remote Co-op.\n• Official About Page & Voluntary Support: Pointed GitHub links to the official repository, updated community and diagnostics copy for stable release, and added an optional Support Development sheet with direct Alipay launch and WeChat Scanner helper.\n• All Previous Highlights Included: Full Simplified/Traditional Chinese & English localization, Remote Co-op (Beta, off by default) with diagnostics, BYOK AI log diagnosis, Mod Profile bundle extras, and unified MD3 UI."
+        "changelog": "• Built-in Mod Browser & One-Tap Install: Added a built-in Nexus Mods browser with quick mod-ID jump, automatic archive download interception, and one-tap install preserving existing configs.\n• Categorized Import, Portrait Manager & Bundle Splitting: Redesigned import into Mod / Translation / HD Portraits / Resource Overlay flows; added a dedicated Portraiture pack manager; automatically splits multi-component translation bundles (such as SVE) into matching i18n folders.\n• SMAPI 4.5.2.6 & 22 Compatibility Plugins: Upgraded SMAPI to 4.5.2.6 (PC 1.6 menu shims, OGG music streaming, bounded 45s texture cache, structured startup metrics, and trimmed core archive); promoted WearMoreRingsFix, CustomBackpackFix, and CustomMuseumFrameworkFix to stable, and fixed CJB trash-can and multiplayer local-mod detection bugs.\n• Font Scaling, New Loading Dashboard & Polish: Added a 0.8x–2.0x global font scale slider, global AutoMarqueeText, and large-font layout fixes; revamped the theme-aware native loading dashboard; added comment-preserving config.json hotkey sync and Mod-page pull-to-refresh compat sync."
       }
     }
   },
   "smapi": {
-    "version": "4.5.2.5",
+    "version": "4.5.2.6",
     "minGameVersion": "1.6.15.3",
-    "changelog": "SMAPI 4.5.2 Android 正式版基线：内置多语言启动遮罩透传、每日清晨原子备份、插件扫描剪枝、独立帧更新隔离与多声道 OGG 混音修复，完整适配 ReSDW v1.0.0。",
-    "path": "smapi/smapi-core-4.5.2.5.zip",
-    "sizeBytes": 1903899,
-    "sha256": "5164fecdc2a7dda15922e5f3551ac5386da910fe97ba6474868e6cd21aecc102",
+    "changelog": "SMAPI 4.5.2.6 正式版（基于上游 4.5.2，buildCode 6）：新增 PC 1.6 通用菜单垫片与空值保护、农场选择悬停文本规范化、音乐 OGG 流式解码与 Cue 去重、45 秒有界纹理缓存、应急存档保护、结构化启动进度上报，并精简核心包体积。",
+    "path": "smapi/smapi-core-4.5.2.6.zip",
+    "sizeBytes": 1408138,
+    "sha256": "fb1eb3d78935b65da7a6dad433a940993d53085d56694334b81fcf826cebe9e0",
+    "buildCode": 6,
     "i18n": {
       "zh_Hant": {
-        "changelog": "SMAPI 4.5.2 Android 正式版基線：內建多語啟動遮罩透傳、每日清晨原子備份、外掛掃描剪枝、獨立影格更新隔離與多聲道 OGG 混音修復，完整適配 ReSDW v1.0.0。"
+        "changelog": "SMAPI 4.5.2.6 正式版（基於上游 4.5.2，buildCode 6）：新增 PC 1.6 通用選單墊片與空值保護、農場選擇懸停文字規範化、音樂 OGG 串流解碼與 Cue 去重、45 秒有界貼圖快取、應急存檔保護、結構化啟動進度回報，並精簡核心包體積。"
       },
       "en": {
-        "changelog": "SMAPI 4.5.2 Android stable baseline for ReSDW v1.0.0: localized startup overlay messages, atomic daily save backups, plugin scan pruning, isolated tick dispatch, and multichannel OGG downmix fixes."
+        "changelog": "SMAPI 4.5.2.6 stable (upstream 4.5.2, buildCode 6): adds PC 1.6 menu compatibility shims with null-safe guards, farm chooser hoverText normalization, forced OGG music streaming with cue deduplication, bounded 45s decoded texture cache, emergency save guard, structured startup metrics, and a trimmed core archive."
       }
     }
   },
@@ -86,14 +87,14 @@
     {
       "id": "CjbItemSpawnerFix",
       "name": "CJB 物品生成手机适配",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "description": "手机上打开 CJB 物品生成器时显示完整的 36 格物品栏，修正翻页箭头和搜索键盘，并支持在物品栏上下滑动翻页。",
       "targetModId": "CJBok.ItemSpawner",
       "configEditor": "none",
       "hotReload": false,
-      "path": "plugins/CjbItemSpawnerFix-2.0.3.zip",
-      "sizeBytes": 9778,
-      "sha256": "b025ab5f124220ce915a87cf3b038de7c981552da828a0b87f667181c4717d15",
+      "path": "plugins/CjbItemSpawnerFix-2.0.4.zip",
+      "sizeBytes": 9747,
+      "sha256": "670f988c66cc937af366663d69a9f36e83c7bf2517b7d3b2617f236bb92daef7",
       "i18n": {
         "zh_Hant": {
           "name": "CJB 物品生成器行動版支援",
@@ -102,6 +103,28 @@
         "en": {
           "name": "CJB Item Spawner mobile support",
           "description": "Shows all 36 inventory slots in CJB Item Spawner, fixes the paging arrows and search keyboard, and lets you swipe vertically to change pages."
+        }
+      }
+    },
+    {
+      "id": "CustomMuseumFrameworkFix",
+      "name": "Custom Museum Framework 修复",
+      "version": "1.0.1",
+      "description": "装了「Custom Museum Framework」建议开启：修复其 PC 端 ItemGrabMenu / MuseumMenu Transpiler 启动崩溃、保留自定义失落之书拾取逻辑，并修复安卓端 Item.getDescriptionWidth() 可见性差异导致的商店物品描述空引用刷屏。",
+      "targetModId": "Spiderbuttons.CMF",
+      "configEditor": "none",
+      "hotReload": false,
+      "path": "plugins/CustomMuseumFrameworkFix-1.0.1.zip",
+      "sizeBytes": 5746,
+      "sha256": "6ca10ff206016d2acce1ae843c6dcaa478d0fd5a58f53f8198fdc01c93f60fe4",
+      "i18n": {
+        "zh_Hant": {
+          "name": "Custom Museum Framework 修正",
+          "description": "裝了「Custom Museum Framework」建議開啟：修復其 PC 端 ItemGrabMenu / MuseumMenu Transpiler 啟動當機、保留自訂失落之書拾取邏輯，並修復 Android 端 Item.getDescriptionWidth() 可見性差異導致的商店物品描述空引用洗頻。"
+        },
+        "en": {
+          "name": "Custom Museum Framework fix",
+          "description": "Recommended for Custom Museum Framework. Prevents startup crashes from PC-specific ItemGrabMenu / MuseumMenu transpilers on Android, preserves custom lost book pickup behavior, and fixes Item.getDescriptionWidth() reflection NullReferenceException in shops."
         }
       }
     },
@@ -218,14 +241,14 @@
     {
       "id": "MobileCoopEnhancer",
       "name": "多人联机增强",
-      "version": "2.1.1",
+      "version": "2.1.2",
       "description": "解锁主界面「合作」按钮，支持自动找附近房间、粘贴地址直连好友、收藏常用房间，房主和客机都能随时看实时延迟，还会提醒双方模组是否一致。",
       "targetModId": "",
       "configEditor": "schema",
       "hotReload": true,
-      "path": "plugins/MobileCoopEnhancer-2.1.1.zip",
-      "sizeBytes": 52026,
-      "sha256": "ab5621507f0e2164c61e70dcd2edec3102aeb17d3b16b3ccc3efb981b8a97bb4",
+      "path": "plugins/MobileCoopEnhancer-2.1.2.zip",
+      "sizeBytes": 51703,
+      "sha256": "11d10915e7884d447c4c7a84096da88e5383106c3d9020d630f1c51182ffc0b1",
       "i18n": {
         "zh_Hant": {
           "name": "多人連線增強",
@@ -458,6 +481,28 @@
       }
     },
     {
+      "id": "CustomBackpackFix",
+      "name": "自定义背包框架手机适配（Custom Backpack Framework）",
+      "version": "1.0.1",
+      "description": "装了「自定义背包框架（Custom Backpack Framework）」及其扩展背包内容包（如 Pack Collection）建议开启：修复安卓端 InventoryMenu 构造函数与皮埃尔商店绘制崩溃，提供原生像素风触控上下翻页与页码显示，在背包、箱子、商店等界面无缝访问超过 36 格的背包物品。",
+      "targetModId": "platinummyr.CustomBackpackFramework",
+      "configEditor": "none",
+      "hotReload": false,
+      "path": "plugins/CustomBackpackFix-1.0.1.zip",
+      "sizeBytes": 12016,
+      "sha256": "88cd0068c9368b496093a7b2687fa03ad0de79b91ec7b5a975e5996578f6be8d",
+      "i18n": {
+        "zh_Hant": {
+          "name": "自訂背包框架行動版適配（Custom Backpack Framework）",
+          "description": "裝了「自訂背包框架（Custom Backpack Framework）」及其擴充背包內容包（如 Pack Collection）建議開啟：修復 Android 版 InventoryMenu 建構函式與皮耶爾商店繪製閃退，提供原生像素風觸控上下翻頁與頁碼顯示，在背包、箱子、商店等介面無縫存取超過 36 格的背包物品。"
+        },
+        "en": {
+          "name": "Custom Backpack Framework mobile support",
+          "description": "Recommended for Custom Backpack Framework and its backpack packs (e.g. Pack Collection). Fixes Android InventoryMenu constructor and Pierre's shop draw crashes, and adds touch-friendly page up/down controls so >36 inventory slots work across inventory, chests, and shops."
+        }
+      }
+    },
+    {
       "id": "HeavyModPerfFix",
       "name": "重型模组优化",
       "version": "2.2.3",
@@ -578,11 +623,11 @@
     }
   ],
   "compat": {
-    "version": "2026.12.26.1",
-    "updatedAt": "2026-12-26T07:45:00Z",
-    "ruleCount": 69,
+    "version": "2026.12.26.4",
+    "updatedAt": "2026-12-26T08:15:00Z",
+    "ruleCount": 72,
     "path": "compat/mod-compat.json",
-    "sizeBytes": 32064,
-    "sha256": "eeaa001e625c838ac067160ebafbe8a5d10a2d2e56d449c984bd1dd20e1b291c"
+    "sizeBytes": 34052,
+    "sha256": "10286db9f6825c4a2950528bcc14f8182747d110d48ca3a52be45d507864907b"
   }
 }
