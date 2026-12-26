@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "channel": "beta",
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-12-25T15:21:12Z",
+  "updatedAt": "2026-12-26T07:45:16Z",
   "mirrors": [
     {
       "id": "r2",
@@ -393,6 +393,28 @@
       }
     },
     {
+      "id": "WearMoreRingsFix",
+      "name": "更多戒指手机适配（Wear More Rings）",
+      "version": "1.0.0",
+      "description": "装了原版「更多戒指（Wear More Rings）」建议开启：跳过安卓不兼容的背包/锻造台字节码注入，在背包页提供触控戒指抽屉与快捷按钮，支持直接在手机上穿脱全部扩展戒指槽，并保护火山锻造台不误拆容器戒指。",
+      "targetModId": "bcmpinc.WearMoreRings",
+      "configEditor": "none",
+      "hotReload": false,
+      "path": "plugins/WearMoreRingsFix-1.0.0.zip",
+      "sizeBytes": 11253,
+      "sha256": "348286eb2d28036291210cf3a9e0b58e113ec438b71b5c8afb25af2fc7366a60",
+      "i18n": {
+        "zh_Hant": {
+          "name": "更多戒指行動版適配（Wear More Rings）",
+          "description": "裝了原版「更多戒指（Wear More Rings）」建議開啟：略過 Android 不相容的背包／鍛造台位元組碼注入，在背包頁提供觸控戒指抽屜與快捷按鈕，支援直接在手機上穿脫全部擴充戒指槽，並保護火山鍛造台不誤拆容器戒指。"
+        },
+        "en": {
+          "name": "Wear More Rings mobile support",
+          "description": "Recommended for Wear More Rings. Bypasses PC-specific inventory/forge transpilers on Android, adds a touch-friendly ring drawer and toggle button on the inventory page for equipping/unequipping all ring slots, and protects the container ring at the Volcano Forge."
+        }
+      }
+    },
+    {
       "id": "MenuAutoFit",
       "name": "模组界面自动缩放",
       "version": "2.0.6",
@@ -579,11 +601,11 @@
     }
   ],
   "compat": {
-    "version": "2026.12.22.2",
-    "updatedAt": "2026-12-22T14:46:00Z",
+    "version": "2026.12.26.2",
+    "updatedAt": "2026-12-26T07:45:00Z",
     "ruleCount": 72,
     "path": "beta/compat/mod-compat.json",
-    "sizeBytes": 33749,
-    "sha256": "27c76fbc7802616765e3e3a565c6120d1aa12c4796c10522d9b870cdcea433ef"
+    "sizeBytes": 34891,
+    "sha256": "6f8bad704301d88061edcafa4a32ed539cfbc2fdd6fdf80fc00e8205db43d215"
   }
 }

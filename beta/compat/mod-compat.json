@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026.12.22.2",
-  "updatedAt": "2026-12-22T14:46:00Z",
+  "version": "2026.12.26.2",
+  "updatedAt": "2026-12-26T07:45:00Z",
   "rules": [
     {
       "modId": "spacechase0.BiggerBackpack",
@@ -19,15 +19,18 @@
     {
       "modId": "bcmpinc.WearMoreRings",
       "aliases": [],
-      "status": "incompatible",
+      "status": "needs_patch",
       "severity": "warn",
       "minSmapiVersion": "",
       "minModVersion": "",
       "maxModVersion": "",
-      "recommendedPlugins": [],
-      "title": "额外戒指栏与手机版不兼容",
-      "reason": "此模组依赖 PC 版装备栏的修改方式，手机版的装备界面和交互实现不同。",
-      "suggestion": "请禁用或卸载此模组。"
+      "testedMaxVersion": "7.9",
+      "recommendedPlugins": [
+        "WearMoreRingsFix"
+      ],
+      "title": "需要更多戒指兼容性补丁",
+      "reason": "配合兼容性补丁可直接兼容原版 PC「更多戒指（Wear More Rings）」，提供手机端触控戒指抽屉、饰品栏避让与锻造台保护。",
+      "suggestion": "请安装或启用下列兼容性补丁。"
     },
     {
       "modId": "Pathoschild.SkipIntro",
