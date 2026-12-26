@@ -183,6 +183,8 @@ def build_smapi_entry(smapi_dir: Path = SMAPI_DIR, path_prefix: str = "smapi") -
         "sizeBytes": best.stat().st_size,
         "sha256": sha256_file(best),
     }
+    if meta.get("buildCode") is not None:
+        entry["buildCode"] = int(meta["buildCode"])
     if isinstance(meta.get("i18n"), dict) and meta["i18n"]:
         entry["i18n"] = meta["i18n"]
     return entry

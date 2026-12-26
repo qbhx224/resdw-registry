@@ -1,15 +1,15 @@
 {
-  "version": "1.0.0",
-  "versionCode": 109,
-  "publishedAt": "2026-12-19",
-  "file": "resdw-launcher-1.0.0.apk",
-  "changelog": "• v1.0.0 正式版发布与开源：启动器正式进入 1.0.0 稳定阶段，源代码以 GPLv3 开源发布至 GitHub（qbhx224/ReSDW-Launcher），同步上线 SMAPI 4.5.2.5 正式基线与全套 19 个三语兼容性补丁更新。\n• 引导页与隐私说明完善：引导页第 1 页语言切换移至右上角胶囊按钮，删除第 3 页重复语言设置；隐私与联网说明同步补全启动更新检查、AI 排错与异地联机的真实联网场景。\n• 关于软件页升级与自愿赞赏：GitHub 链接指向正式开源仓库，交流群与诊断包文案切换为正式版表述；新增「支持开发」弹窗（支持支付宝一键直达付款页与微信赞赏码自动存图并跳扫一扫）。\n• 完整涵盖历次内测特性：简/繁/英全栈三语支持、异地联机（Beta，默认关闭）与联机诊断、BYOK AI 日志排错、Mod 方案附带存档/按键/插件配置打包分享及全局 MD3 UI 统一。",
+  "version": "1.0.1",
+  "versionCode": 114,
+  "publishedAt": "2026-12-27",
+  "file": "resdw-launcher-1.0.1.apk",
+  "changelog": "• 内置在线 Mod 浏览器与一键安装：新增内置 Nexus Mods 浏览器，支持输入 Nexus 尾号直达页面、自动拦截下载压缩包并保留配置一键安装。\n• 分类导入、高清肖像专管与合集汉化拆分：安装入口重构为 Mod / 汉化 / 高清肖像 / 资源覆盖四分类；内置 Portraiture 高清肖像专管；支持自动拆分 SVE 等多组件合集汉化包并精准写入各 Mod 的 i18n 目录。\n• SMAPI 4.5.2.6 与 22 项兼容性补丁：SMAPI 升级至 4.5.2.6（菜单垫片、音乐流式解码、45 秒有界贴图缓存、结构化进度上报与精简核心包）；正式上线 WearMoreRingsFix（原版更多戒指）、CustomBackpackFix（扩展背包分页）与 CustomMuseumFrameworkFix，并修复 CJB 垃圾桶冲突与多人联机本地 Mod 识别异常。\n• 大字体调节、新版启动看板与全面打磨：新增 0.8x–2.0x 全局字体缩放、全局自动跑马灯与大字体布局适配；重制跟随主题色的原生启动加载看板；横屏按键改键支持保注释同步 Mod config.json；Mod 页支持下拉联动刷新兼容库与单卡片展开收起。",
   "i18n": {
     "zh_Hant": {
-      "changelog": "• v1.0.0 正式版發佈與開源：啟動器正式進入 1.0.0 穩定階段，原始碼以 GPLv3 開源發佈至 GitHub（qbhx224/ReSDW-Launcher），同步上線 SMAPI 4.5.2.5 正式基線與全套 19 個三語相容性補丁更新。\n• 引導頁與隱私說明完善：引導頁第 1 頁語言切換移至右上角按鈕，移除第 3 頁重複語言設定；隱私與連線說明同步補全啟動更新檢查、AI 排錯與遠端連線的實際連線情境。\n• 關於軟體頁升級與自願贊助：GitHub 連結指向正式開源儲存庫，交流群與診斷報告文案切換為正式版用語；新增「支持開發」彈窗（支援支付寶一鍵直達付款頁與微信讚賞碼自動存圖跳掃一掃）。\n• 完整涵蓋歷次內測功能：簡/繁/英全棧三語支援、遠端連線（Beta，預設關閉）與連線診斷、BYOK AI 日誌排錯、模組方案打包分享及全域 MD3 UI 統一。"
+      "changelog": "• 內建線上模組瀏覽器與一鍵安裝：新增內建 Nexus Mods 瀏覽器，支援輸入 Nexus 編號直達頁面、自動攔截下載壓縮包並保留設定一鍵安裝。\n• 分類匯入、高畫質肖像專管與合集中文化拆分：安裝入口重構為模組／中文化／高畫質肖像／資源覆蓋四分類；內建 Portraiture 高畫質肖像專管；支援自動拆分 SVE 等多元件合集中文化套件並精準寫入各模組的 i18n 目錄。\n• SMAPI 4.5.2.6 與 22 項相容性補丁：SMAPI 升級至 4.5.2.6（選單墊片、音樂串流解碼、45 秒有界貼圖快取、結構化進度回報與精簡核心包）；正式上線 WearMoreRingsFix（原版更多戒指）、CustomBackpackFix（擴充背包分頁）與 CustomMuseumFrameworkFix，並修復 CJB 垃圾桶衝突與多人連線本機模組辨識異常。\n• 大字體調整、新版啟動看板與全面打磨：新增 0.8x–2.0x 全域字體縮放、全域自動跑馬燈與大字體版面適配；重製跟隨主題色的原生啟動載入看板；橫螢幕按鍵改鍵支援保留註解同步模組 config.json；模組頁支援下拉聯動重新整理相容庫與單卡片展開收合。"
     },
     "en": {
-      "changelog": "• v1.0.0 Stable Release & Open Source: ReSDW Launcher reaches v1.0.0 stable under GPLv3 at github.com/qbhx224/ReSDW-Launcher, shipping alongside the SMAPI 4.5.2.5 Android baseline and updated trilingual Compatibility Plugins.\n• Onboarding & Privacy Refinement: Moved the onboarding page-1 language switcher to a top-right pill button, removed the duplicate language picker on page 3, and updated the privacy notice to accurately cover startup update checks, AI diagnosis, and Remote Co-op.\n• Official About Page & Voluntary Support: Pointed GitHub links to the official repository, updated community and diagnostics copy for stable release, and added an optional Support Development sheet with direct Alipay launch and WeChat Scanner helper.\n• All Previous Highlights Included: Full Simplified/Traditional Chinese & English localization, Remote Co-op (Beta, off by default) with diagnostics, BYOK AI log diagnosis, Mod Profile bundle extras, and unified MD3 UI."
+      "changelog": "• Built-in Mod Browser & One-Tap Install: Added a built-in Nexus Mods browser with quick mod-ID jump, automatic archive download interception, and one-tap install preserving existing configs.\n• Categorized Import, Portrait Manager & Bundle Splitting: Redesigned import into Mod / Translation / HD Portraits / Resource Overlay flows; added a dedicated Portraiture pack manager; automatically splits multi-component translation bundles (such as SVE) into matching i18n folders.\n• SMAPI 4.5.2.6 & 22 Compatibility Plugins: Upgraded SMAPI to 4.5.2.6 (PC 1.6 menu shims, OGG music streaming, bounded 45s texture cache, structured startup metrics, and trimmed core archive); promoted WearMoreRingsFix, CustomBackpackFix, and CustomMuseumFrameworkFix to stable, and fixed CJB trash-can and multiplayer local-mod detection bugs.\n• Font Scaling, New Loading Dashboard & Polish: Added a 0.8x–2.0x global font scale slider, global AutoMarqueeText, and large-font layout fixes; revamped the theme-aware native loading dashboard; added comment-preserving config.json hotkey sync and Mod-page pull-to-refresh compat sync."
     }
   }
 }

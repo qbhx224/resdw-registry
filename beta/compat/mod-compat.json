@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026.12.26.3",
+  "version": "2026.12.26.4",
   "updatedAt": "2026-12-26T08:15:00Z",
   "rules": [
     {
@@ -359,7 +359,7 @@
       "aliases": [],
       "status": "needs_patch",
       "severity": "warn",
-      "minSmapiVersion": "4.5.2.5-beta1",
+      "minSmapiVersion": "4.5.2.6",
       "minModVersion": "",
       "maxModVersion": "",
       "testedMaxVersion": "1.6.2",

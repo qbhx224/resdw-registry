@@ -1,13 +1,14 @@
 {
-  "version": "4.5.2.5",
+  "version": "4.5.2.6",
+  "buildCode": 6,
   "minGameVersion": "1.6.15.3",
-  "changelog": "SMAPI 4.5.2 Android 正式版基线：内置多语言启动遮罩透传、每日清晨原子备份、插件扫描剪枝、独立帧更新隔离与多声道 OGG 混音修复，完整适配 ReSDW v1.0.0。",
+  "changelog": "SMAPI 4.5.2.6 正式版（基于上游 4.5.2，buildCode 6）：新增 PC 1.6 通用菜单垫片与空值保护、农场选择悬停文本规范化、音乐 OGG 流式解码与 Cue 去重、45 秒有界纹理缓存、应急存档保护、结构化启动进度上报，并精简核心包体积。",
   "i18n": {
     "zh_Hant": {
-      "changelog": "SMAPI 4.5.2 Android 正式版基線：內建多語啟動遮罩透傳、每日清晨原子備份、外掛掃描剪枝、獨立影格更新隔離與多聲道 OGG 混音修復，完整適配 ReSDW v1.0.0。"
+      "changelog": "SMAPI 4.5.2.6 正式版（基於上游 4.5.2，buildCode 6）：新增 PC 1.6 通用選單墊片與空值保護、農場選擇懸停文字規範化、音樂 OGG 串流解碼與 Cue 去重、45 秒有界貼圖快取、應急存檔保護、結構化啟動進度回報，並精簡核心包體積。"
     },
     "en": {
-      "changelog": "SMAPI 4.5.2 Android stable baseline for ReSDW v1.0.0: localized startup overlay messages, atomic daily save backups, plugin scan pruning, isolated tick dispatch, and multichannel OGG downmix fixes."
+      "changelog": "SMAPI 4.5.2.6 stable (upstream 4.5.2, buildCode 6): adds PC 1.6 menu compatibility shims with null-safe guards, farm chooser hoverText normalization, forced OGG music streaming with cue deduplication, bounded 45s decoded texture cache, emergency save guard, structured startup metrics, and a trimmed core archive."
     }
   }
 }

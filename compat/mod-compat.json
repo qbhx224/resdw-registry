@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026.12.26.1",
-  "updatedAt": "2026-12-26T07:45:00Z",
+  "version": "2026.12.26.4",
+  "updatedAt": "2026-12-26T08:15:00Z",
   "rules": [
     {
       "modId": "spacechase0.BiggerBackpack",
@@ -30,6 +30,22 @@
       ],
       "title": "需要更多戒指兼容性补丁",
       "reason": "配合兼容性补丁可直接兼容原版 PC「更多戒指（Wear More Rings）」，提供手机端触控戒指抽屉、饰品栏避让与锻造台保护。",
+      "suggestion": "请安装或启用下列兼容性补丁。"
+    },
+    {
+      "modId": "platinummyr.CustomBackpackFramework",
+      "aliases": [],
+      "status": "needs_patch",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "testedMaxVersion": "1.2.0",
+      "recommendedPlugins": [
+        "CustomBackpackFix"
+      ],
+      "title": "需要自定义背包框架兼容性补丁",
+      "reason": "配合兼容性补丁可兼容原版「自定义背包框架（Custom Backpack Framework）」及 Pack Collection 等扩展背包包，修复安卓构造与商店崩溃并提供触控翻页。",
       "suggestion": "请安装或启用下列兼容性补丁。"
     },
     {
@@ -320,6 +336,38 @@
       ],
       "title": "需要额外动物配置兼容性补丁",
       "reason": "手机版的畜棚交互字节码与 PC 版存在差异，原版相关字节码补丁无法直接匹配。",
+      "suggestion": "请安装或启用下列兼容性补丁。"
+    },
+    {
+      "modId": "SunberryTeam.SBVSMAPI",
+      "aliases": [],
+      "status": "needs_patch",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "testedMaxVersion": "1.1.2",
+      "recommendedPlugins": [
+        "SunberryVillageFix"
+      ],
+      "title": "需要 Sunberry Village 兼容性补丁",
+      "reason": "安卓 Mono 运行时会提前触发 TarotManager 静态构造，导致 BuffIcons 资产尚未注册即加载而引发启动崩溃。",
+      "suggestion": "请安装或启用下列兼容性补丁。"
+    },
+    {
+      "modId": "Spiderbuttons.CMF",
+      "aliases": [],
+      "status": "needs_patch",
+      "severity": "warn",
+      "minSmapiVersion": "4.5.2.6",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "testedMaxVersion": "1.6.2",
+      "recommendedPlugins": [
+        "CustomMuseumFrameworkFix"
+      ],
+      "title": "需要自定义博物馆框架兼容性补丁",
+      "reason": "手机版的博物馆与失落之书界面字节码与 PC 版存在差异，原版相关字节码补丁无法直接匹配。",
       "suggestion": "请安装或启用下列兼容性补丁。"
     },
     {
@@ -857,19 +905,6 @@
       "suggestion": "请移除 SAAT.Mod 及 SAAT.API。"
     },
     {
-      "modId": "platinummyr.CustomBackpackFramework",
-      "aliases": [],
-      "status": "incompatible",
-      "severity": "warn",
-      "minSmapiVersion": "",
-      "minModVersion": "",
-      "maxModVersion": "",
-      "recommendedPlugins": [],
-      "title": "与安卓端背包界面架构不兼容",
-      "reason": "深度改写 PC 版 InventoryMenu 像素网格与滚轮翻页，与安卓触屏背包 UI 结构冲突。",
-      "suggestion": "请禁用或移除该模组。"
-    },
-    {
       "modId": "aedenthorn.CustomBackpack",
       "aliases": [],
       "status": "incompatible",
@@ -939,6 +974,22 @@
       "title": "与「缩放级别」互斥，建议改用缩放级别",
       "reason": "该模组与「缩放级别（ZoomLevel）」互斥（均注册了 reset_zoom 命令，同时启用会导致启动报错），且主要面向 PC 鼠标滚轮缩放。",
       "suggestion": "建议禁用或卸载此模组，改用「缩放级别（ZoomLevel）」。"
+    },
+    {
+      "modId": "thespbgamer.ZoomLevel",
+      "aliases": [],
+      "status": "caution",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "recommendedPlugins": [],
+      "conflictsWithMods": [
+        "DadSaysImCool.BetterZoom"
+      ],
+      "title": "与「更好的缩放」互斥",
+      "reason": "当前同时启用了「更好的缩放（BetterZoom）」，两者均会注册 reset_zoom 命令导致冲突报错。",
+      "suggestion": "两者不可同时启用，建议保留「缩放级别」并禁用或卸载「更好的缩放」。"
     },
     {
       "modId": "DeLiXx.Custom_Farm_Loader",
