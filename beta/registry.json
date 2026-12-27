@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "channel": "beta",
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-12-27T09:00:13Z",
+  "updatedAt": "2026-12-27T15:18:20Z",
   "mirrors": [
     {
       "id": "r2",
@@ -504,6 +504,28 @@
       }
     },
     {
+      "id": "VirtualJoypadEnhancer",
+      "name": "虚拟轮盘增强",
+      "version": "1.0.0",
+      "description": "重制原版虚拟摇杆与 A/B 键：支持浮动/固定双模式、圆盘/8向十字外观、多指防断触、右 A 键 4 向指定方向与 360° 弹弓瞄准，并可智能识别附近目标自动切换工具。",
+      "targetModId": "",
+      "configEditor": "schema",
+      "hotReload": true,
+      "path": "beta/plugins/VirtualJoypadEnhancer-1.0.0.zip",
+      "sizeBytes": 20186,
+      "sha256": "074cedf1e27b8c763a638c6a0fbc99b1fe026e4a41ccb653f146238767ab5254",
+      "i18n": {
+        "zh_Hant": {
+          "name": "虛擬輪盤增強",
+          "description": "重製原版虛擬搖桿與 A/B 鍵：支援浮動／固定雙模式、圓盤／8向十字外觀、多指防斷觸、右 A 鍵 4 向指定方向與 360° 彈弓瞄準，並可智慧識別附近目標自動切換工具。"
+        },
+        "en": {
+          "name": "Virtual Joypad Enhancer",
+          "description": "Overhauls the virtual joystick and A/B buttons with Floating/Fixed modes, Disc/D-Pad styles, per-finger touch locking, 4-way directional A + 360° slingshot aiming, and smart context tool switching."
+        }
+      }
+    },
+    {
       "id": "HeavyModPerfFix",
       "name": "重型模组优化",
       "version": "2.2.3",
@@ -628,7 +650,7 @@
     "updatedAt": "2026-12-26T08:15:00Z",
     "ruleCount": 72,
     "path": "beta/compat/mod-compat.json",
-    "sizeBytes": 34052,
-    "sha256": "10286db9f6825c4a2950528bcc14f8182747d110d48ca3a52be45d507864907b"
+    "sizeBytes": 35060,
+    "sha256": "e5dc372514b1d69b91aadf218ddbb89521373ead6d7e4bc15f1764803cc4d292"
   }
 }
