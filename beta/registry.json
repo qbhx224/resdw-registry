@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "channel": "beta",
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-12-26T16:49:20Z",
+  "updatedAt": "2026-12-27T09:00:13Z",
   "mirrors": [
     {
       "id": "r2",
@@ -132,14 +132,14 @@
     {
       "id": "LookupAnythingFix",
       "name": "LookupAnything 手机适配",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "description": "修正 LookupAnything 模组的手机搜索键盘和页面裁剪，支持上下滑动、按查询键后点选目标，以及在地图上原地长按查询。",
       "targetModId": "Pathoschild.LookupAnything",
       "configEditor": "schema",
       "hotReload": false,
-      "path": "plugins/LookupAnythingFix-1.0.2.zip",
-      "sizeBytes": 15173,
-      "sha256": "3c44e34e7a5172e94c036e86197b1157426e822e7a25ea83facf2153f04c35f8",
+      "path": "plugins/LookupAnythingFix-1.0.3.zip",
+      "sizeBytes": 15297,
+      "sha256": "cba4fb58d0da1e1562156fd83e8c3a4e2fa33ceaae7e9316ded5da175bdef619",
       "i18n": {
         "zh_Hant": {
           "name": "LookupAnything",
