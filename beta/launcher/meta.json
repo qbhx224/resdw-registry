@@ -1,0 +1,15 @@
+{
+  "version": "1.0.2-beta.1",
+  "versionCode": 115,
+  "publishedAt": "2026-12-27",
+  "file": "resdw-launcher-1.0.2-beta.1.apk",
+  "changelog": "• 兼容性补丁页 4 分类筛选：已安装与在线下载中心均新增「全部 / 操作与界面 / 实用与联机 / 框架与扩展 / 玩法 Mod 适配」分类筛选，找补丁更直观。\n• 精简插件页顶栏：移除低频且易误触的手动导入补丁「+」入口，所有补丁统一由在线下载中心校验安装。\n• Beta 频道同步上线「虚拟轮盘增强（VirtualJoypadEnhancer v1.0.0）」：重制原版虚拟摇杆手感与外观，支持浮动/固定双模式、现代圆盘/8向十字方向盘、多指防断触、右 A 键 4 向推拉与 360° 弹弓瞄准、智能上下文切工具及斜向人体工学默认布局。",
+  "i18n": {
+    "zh_Hant": {
+      "changelog": "• 相容性補丁頁 4 分類篩選：已安裝與線上資源下載中心皆新增「全部／操作與介面／實用與連線／框架與擴充／玩法模組適配」分類篩選，找補丁更直覺。\n• 精簡補丁頁頂欄：移除低頻且易誤觸的手動匯入補丁「+」入口，所有補丁統一由線上資源下載中心校驗安裝。\n• Beta 頻道同步上線「虛擬輪盤增強（VirtualJoypadEnhancer v1.0.0）」：重製原版虛擬搖桿手感與外觀，支援浮動／固定雙模式、現代圓盤／8 向十字方向盤、多指防斷觸、右 A 鍵 4 向推拉與 360° 彈弓瞄準、智慧情境切工具及斜向人體工學預設配置。"
+    },
+    "en": {
+      "changelog": "• 4-Category Plugin Filters: Added All / Controls & UI / Utility & Co-op / Frameworks / Mod Fixes filter chips to both Installed and Online Catalog tabs.\n• Cleaner Plugins Header: Removed the rarely used manual plugin ZIP import button; plugins are now installed and verified through the online catalog.\n• Beta Plugin Release — Virtual Joypad Enhancer (v1.0.0): Overhauls the virtual joystick with Floating/Fixed modes, Disc/8-way D-Pad styles, per-finger touch locking, 4-way directional A + 360° slingshot aim, smart context tool switching with live icons, and an ergonomic diagonal default layout."
+    }
+  }
+}
