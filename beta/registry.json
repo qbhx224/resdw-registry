@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "channel": "beta",
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-12-27T15:46:38Z",
+  "updatedAt": "2026-12-28T13:35:00Z",
   "mirrors": [
     {
       "id": "r2",
@@ -45,36 +45,36 @@
     }
   ],
   "launcher": {
-    "version": "1.0.2-beta.1",
-    "versionCode": 115,
-    "publishedAt": "2026-12-27",
-    "changelog": "• 兼容性补丁页 4 分类筛选：已安装与在线下载中心均新增「全部 / 操作与界面 / 实用与联机 / 框架与扩展 / 玩法 Mod 适配」分类筛选，找补丁更直观。\n• 精简插件页顶栏：移除低频且易误触的手动导入补丁「+」入口，所有补丁统一由在线下载中心校验安装。\n• Beta 频道同步上线「虚拟轮盘增强（VirtualJoypadEnhancer v1.0.0）」：重制原版虚拟摇杆手感与外观，支持浮动/固定双模式、现代圆盘/8向十字方向盘、多指防断触、右 A 键 4 向推拉与 360° 弹弓瞄准、智能上下文切工具及斜向人体工学默认布局。",
-    "path": "beta/launcher/resdw-launcher-1.0.2-beta.1.apk",
-    "sizeBytes": 51908656,
-    "sha256": "f885078ef4052e3e315078415971b87a6f8fbe785482155d2256bbc16c2ae73e",
+    "version": "1.0.2-beta.2",
+    "versionCode": 116,
+    "publishedAt": "2026-12-28",
+    "changelog": "• 后台 Mod 下载管理：内置浏览器拦截下载转为后台队列（支持去重、取消、重试与自定义保存目录，精简 Nexus 文件名）；下载管理页支持自动比对已装 Mod 显示「已安装」，Android 16+ 支持原生实时进度胶囊通知与点击直达。\n• 内置浏览器底栏与沉浸式双语翻译：精简顶栏、功能移至底栏；简体中文界面新增网页沉浸式双语翻译（优先国内直连引擎，自动跟随滚动与翻页）。\n• Mod 配置编辑器升级：支持将 Content Patcher 等 Mod 的字符串 \"true\"/\"false\" 渲染为开关；支持优先读取 Mod 本地 i18n 中文选项名，并提供一键双语翻译英文键名（不改动原英文键）。\n• 帧率/内存浮窗优化：新增 RSS 内存预警变色（金色/橙色/红色），精简点击清理 GC 提示并修正设置页位置说明为顶部。",
+    "path": "beta/launcher/resdw-launcher-1.0.2-beta.2.apk",
+    "sizeBytes": 51974192,
+    "sha256": "ccf78938ffe4c1819495d6171f2c258eed6867ab3eb11801770ce25103f91503",
     "i18n": {
       "zh_Hant": {
-        "changelog": "• 相容性補丁頁 4 分類篩選：已安裝與線上資源下載中心皆新增「全部／操作與介面／實用與連線／框架與擴充／玩法模組適配」分類篩選，找補丁更直覺。\n• 精簡補丁頁頂欄：移除低頻且易誤觸的手動匯入補丁「+」入口，所有補丁統一由線上資源下載中心校驗安裝。\n• Beta 頻道同步上線「虛擬輪盤增強（VirtualJoypadEnhancer v1.0.0）」：重製原版虛擬搖桿手感與外觀，支援浮動／固定雙模式、現代圓盤／8 向十字方向盤、多指防斷觸、右 A 鍵 4 向推拉與 360° 彈弓瞄準、智慧情境切工具及斜向人體工學預設配置。"
+        "changelog": "• 背景模組下載管理：內建瀏覽器攔截下載改為背景佇列（支援去重、取消、重試與自訂儲存目錄，精簡 Nexus 檔名）；下載管理頁自動比對已安裝模組顯示「已安裝」，Android 16+ 支援原生即時進度膠囊通知與點選直達。\n• 內建瀏覽器底欄與沉浸式雙語翻譯：精簡頂欄並將常用功能移至底欄；簡體中文介面新增網頁沉浸式雙語翻譯。\n• 模組設定編輯器升級：支援將 Content Patcher 等模組的字串 \"true\"/\"false\" 呈現為開關；優先讀取模組內建 i18n 選項名稱並支援一鍵雙語翻譯英文鍵名（不改動原鍵名）。\n• 影格率／記憶體浮窗最佳化：新增 RSS 記憶體預警變色（金色／橙色／紅色），精簡點選清理 GC 提示並修正設定頁位置說明為頂部。"
       },
       "en": {
-        "changelog": "• 4-Category Plugin Filters: Added All / Controls & UI / Utility & Co-op / Frameworks / Mod Fixes filter chips to both Installed and Online Catalog tabs.\n• Cleaner Plugins Header: Removed the rarely used manual plugin ZIP import button; plugins are now installed and verified through the online catalog.\n• Beta Plugin Release — Virtual Joypad Enhancer (v1.0.0): Overhauls the virtual joystick with Floating/Fixed modes, Disc/8-way D-Pad styles, per-finger touch locking, 4-way directional A + 360° slingshot aim, smart context tool switching with live icons, and an ergonomic diagonal default layout."
+        "changelog": "• Background Mod Download Manager: Built-in browser downloads now run in a background queue with dedup, cancel/retry, custom save folder, concise Nexus filenames, automatic Installed matching via manifest UniqueID, and Android 16+ Live Updates progress capsules with tap-to-open.\n• Built-in Browser Bottom Bar & Immersive Translation: Streamlined top bar with thumb-friendly bottom controls; Simplified Chinese UI adds immersive dual-language page translation.\n• Mod Config Editor Upgrades: String \"true\"/\"false\" fields (such as Content Patcher packs) now render as switches while preserving string format; auto-loads mod i18n option labels with one-tap bilingual translation for untranslated keys.\n• FPS/Memory Overlay Polish: Added RSS color warning thresholds (gold/orange/red), cleaner GC toast wording, and fixed the Settings hint to say top."
       }
     }
   },
   "smapi": {
-    "version": "4.5.2.6",
+    "version": "4.5.2.7-beta1",
     "minGameVersion": "1.6.15.3",
-    "changelog": "SMAPI 4.5.2.6 正式版（基于上游 4.5.2，buildCode 6）：新增 PC 1.6 通用菜单垫片与空值保护、农场选择悬停文本规范化、音乐 OGG 流式解码与 Cue 去重、45 秒有界纹理缓存、应急存档保护、结构化启动进度上报，并精简核心包体积。",
-    "path": "smapi/smapi-core-4.5.2.6.zip",
-    "sizeBytes": 1408138,
-    "sha256": "fb1eb3d78935b65da7a6dad433a940993d53085d56694334b81fcf826cebe9e0",
-    "buildCode": 6,
+    "changelog": "SMAPI 4.5.2.7-beta1（基于上游 4.5.2，buildCode 7）：新增通用 PC→Android IL 重写管线（自动补全尾部可选默认参数、字段类型与字段→属性桥接、反射/Harmony 构造兜底）并补齐 ShopMenu/CraftingPage/OptionsElement/CollectionsPage/SkillsPage/Trinket/NetVersion 等桌面垫片；统一公开重写目标垫片类可见性，修复 Happy Home Designer 等 Mod 绘制提示框报 MethodAccessException 的问题。",
+    "path": "beta/smapi/smapi-core-4.5.2.7-beta1.zip",
+    "sizeBytes": 1423698,
+    "sha256": "835a909c219ac570e1f096d3abe53ff3730c40251a7991cc61d3525234b26f7b",
+    "buildCode": 7,
     "i18n": {
       "zh_Hant": {
-        "changelog": "SMAPI 4.5.2.6 正式版（基於上游 4.5.2，buildCode 6）：新增 PC 1.6 通用選單墊片與空值保護、農場選擇懸停文字規範化、音樂 OGG 串流解碼與 Cue 去重、45 秒有界貼圖快取、應急存檔保護、結構化啟動進度回報，並精簡核心包體積。"
+        "changelog": "SMAPI 4.5.2.7-beta1（基於上游 4.5.2，buildCode 7）：新增通用 PC→Android IL 重寫管線（自動補全尾部可選預設參數、欄位型別與欄位→屬性橋接、反射／Harmony 建構子兜底）並補齊 ShopMenu／CraftingPage／OptionsElement／CollectionsPage／SkillsPage／Trinket／NetVersion 等桌面端墊片；統一公開重寫目標墊片類別可見性，修復 Happy Home Designer 等模組繪製提示框報 MethodAccessException 的問題。"
       },
       "en": {
-        "changelog": "SMAPI 4.5.2.6 stable (upstream 4.5.2, buildCode 6): adds PC 1.6 menu compatibility shims with null-safe guards, farm chooser hoverText normalization, forced OGG music streaming with cue deduplication, bounded 45s decoded texture cache, emergency save guard, structured startup metrics, and a trimmed core archive."
+        "changelog": "SMAPI 4.5.2.7-beta1 (upstream 4.5.2, buildCode 7): adds universal PC-to-Android IL rewrite rules (trailing default-parameter injection, field type & field-to-property bridging, reflection/Harmony constructor fallbacks) and desktop shims for ShopMenu, CraftingPage, OptionsElement, CollectionsPage, SkillsPage, Trinket, NetVersion, GameWindow, and KeyboardInput; makes all rewrite-target shim classes public to fix MethodAccessException crashes in mods like Happy Home Designer."
       }
     }
   },
