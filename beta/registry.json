@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "channel": "beta",
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-12-28T13:35:00Z",
+  "updatedAt": "2026-12-28T13:50:59Z",
   "mirrors": [
     {
       "id": "r2",
@@ -66,8 +66,8 @@
     "minGameVersion": "1.6.15.3",
     "changelog": "SMAPI 4.5.2.7-beta1（基于上游 4.5.2，buildCode 7）：新增通用 PC→Android IL 重写管线（自动补全尾部可选默认参数、字段类型与字段→属性桥接、反射/Harmony 构造兜底）并补齐 ShopMenu/CraftingPage/OptionsElement/CollectionsPage/SkillsPage/Trinket/NetVersion 等桌面垫片；统一公开重写目标垫片类可见性，修复 Happy Home Designer 等 Mod 绘制提示框报 MethodAccessException 的问题。",
     "path": "beta/smapi/smapi-core-4.5.2.7-beta1.zip",
-    "sizeBytes": 1423698,
-    "sha256": "835a909c219ac570e1f096d3abe53ff3730c40251a7991cc61d3525234b26f7b",
+    "sizeBytes": 1423587,
+    "sha256": "160f28c4b51a5a98caecbc7172af5c06819ab9ad38e91a25218238a708436e9e",
     "buildCode": 7,
     "i18n": {
       "zh_Hant": {
@@ -650,7 +650,7 @@
     "updatedAt": "2026-12-26T08:15:00Z",
     "ruleCount": 72,
     "path": "beta/compat/mod-compat.json",
-    "sizeBytes": 34052,
-    "sha256": "10286db9f6825c4a2950528bcc14f8182747d110d48ca3a52be45d507864907b"
+    "sizeBytes": 35060,
+    "sha256": "e5dc372514b1d69b91aadf218ddbb89521373ead6d7e4bc15f1764803cc4d292"
   }
 }

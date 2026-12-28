@@ -1,0 +1,14 @@
+{
+  "version": "4.5.2.7-beta1",
+  "buildCode": 7,
+  "minGameVersion": "1.6.15.3",
+  "changelog": "SMAPI 4.5.2.7-beta1（基于上游 4.5.2，buildCode 7）：新增通用 PC→Android IL 重写管线（自动补全尾部可选默认参数、字段类型与字段→属性桥接、反射/Harmony 构造兜底）并补齐 ShopMenu/CraftingPage/OptionsElement/CollectionsPage/SkillsPage/Trinket/NetVersion 等桌面垫片；统一公开重写目标垫片类可见性，修复 Happy Home Designer 等 Mod 绘制提示框报 MethodAccessException 的问题。",
+  "i18n": {
+    "zh_Hant": {
+      "changelog": "SMAPI 4.5.2.7-beta1（基於上游 4.5.2，buildCode 7）：新增通用 PC→Android IL 重寫管線（自動補全尾部可選預設參數、欄位型別與欄位→屬性橋接、反射／Harmony 建構子兜底）並補齊 ShopMenu／CraftingPage／OptionsElement／CollectionsPage／SkillsPage／Trinket／NetVersion 等桌面端墊片；統一公開重寫目標墊片類別可見性，修復 Happy Home Designer 等模組繪製提示框報 MethodAccessException 的問題。"
+    },
+    "en": {
+      "changelog": "SMAPI 4.5.2.7-beta1 (upstream 4.5.2, buildCode 7): adds universal PC-to-Android IL rewrite rules (trailing default-parameter injection, field type & field-to-property bridging, reflection/Harmony constructor fallbacks) and desktop shims for ShopMenu, CraftingPage, OptionsElement, CollectionsPage, SkillsPage, Trinket, NetVersion, GameWindow, and KeyboardInput; makes all rewrite-target shim classes public to fix MethodAccessException crashes in mods like Happy Home Designer."
+    }
+  }
+}
