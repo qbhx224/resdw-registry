@@ -292,8 +292,8 @@
       "configEditor": "screen_key_overlay",
       "hotReload": true,
       "path": "plugins/ScreenKeyOverlay-2.2.4.zip",
-      "sizeBytes": 26987,
-      "sha256": "5927decd3467d2a227f786ec03835de2f7a9a8004365166fe1f9fcc8feefa69a",
+      "sizeBytes": 27055,
+      "sha256": "6fc831a8e3397ece185e83e3257da5ce3d3dd1755781380ff3429b0af61c7b48",
       "i18n": {
         "zh_Hant": {
           "name": "螢幕按鍵",
