@@ -285,14 +285,14 @@
     {
       "id": "ScreenKeyOverlay",
       "name": "屏幕快捷键",
-      "version": "2.2.3",
+      "version": "2.2.4",
       "description": "在游戏画面上加一排可自定义的虚拟按键，方便手机按键盘快捷键打开模组菜单；默认自带「表情」与「SMAPI 调试命令」按钮，支持中文自适应宽度、避让工具栏、打开菜单自动收起、防连点误触与 GMCM 实时同步。",
       "targetModId": "",
       "configEditor": "screen_key_overlay",
       "hotReload": true,
-      "path": "plugins/ScreenKeyOverlay-2.2.3.zip",
-      "sizeBytes": 26651,
-      "sha256": "bb783325921e3e7fb04353cf9311f105a62b9ae894ee85163c3ee0a4a25577ea",
+      "path": "plugins/ScreenKeyOverlay-2.2.4.zip",
+      "sizeBytes": 26987,
+      "sha256": "5927decd3467d2a227f786ec03835de2f7a9a8004365166fe1f9fcc8feefa69a",
       "i18n": {
         "zh_Hant": {
           "name": "螢幕按鍵",
