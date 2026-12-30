@@ -1,15 +1,15 @@
 {
-  "version": "1.0.2-beta.2",
-  "versionCode": 116,
-  "publishedAt": "2026-12-28",
-  "file": "resdw-launcher-1.0.2-beta.2.apk",
-  "changelog": "• 后台 Mod 下载管理：内置浏览器拦截下载转为后台队列（支持去重、取消、重试与自定义保存目录，精简 Nexus 文件名）；下载管理页支持自动比对已装 Mod 显示「已安装」，Android 16+ 支持原生实时进度胶囊通知与点击直达。\n• 内置浏览器底栏与沉浸式双语翻译：精简顶栏、功能移至底栏；简体中文界面新增网页沉浸式双语翻译（优先国内直连引擎，自动跟随滚动与翻页）。\n• Mod 配置编辑器升级：支持将 Content Patcher 等 Mod 的字符串 \"true\"/\"false\" 渲染为开关；支持优先读取 Mod 本地 i18n 中文选项名，并提供一键双语翻译英文键名（不改动原英文键）。\n• 帧率/内存浮窗优化：新增 RSS 内存预警变色（金色/橙色/红色），精简点击清理 GC 提示并修正设置页位置说明为顶部。",
+  "version": "1.0.2-beta.3",
+  "versionCode": 117,
+  "publishedAt": "2026-12-30",
+  "file": "resdw-launcher-1.0.2-beta.3.apk",
+  "changelog": "• 新手引导体系升级：首次向导新增第 4 步「推荐兼容性补丁」勾选页（默认勾选 6 个通用基础补丁、提供联机与虚拟轮盘 2 个按需选装，进主界面后台自动安装）；新增 6 步跨标签聚光灯高亮引导，老用户不打扰，随时可在「设置 → 关于软件 → 新手引导」重看。\n• 大包操作全局实时进度条：批量备份 Mod、单 Mod 备份、导出整合包、恢复大型 Mod 备份均改为后台异步执行，全局顶层浮窗实时显示百分比、当前 Mod 名与压缩/解压进度，确认导出整合包时自动收起方案弹窗。\n• 下载管理页原生 3 层栈重构：基于 FlutterEngineGroup 新增独立 ModDownloadsActivity，实现 Mod 页 → 内置浏览器 → 下载管理真原生返回栈与预测性返回手势，通知栏点击直达下载管理。\n• 兼容规则同步：新增光影模组移动优化（SDV-Radiance）补丁推荐规则。",
   "i18n": {
     "zh_Hant": {
-      "changelog": "• 背景模組下載管理：內建瀏覽器攔截下載改為背景佇列（支援去重、取消、重試與自訂儲存目錄，精簡 Nexus 檔名）；下載管理頁自動比對已安裝模組顯示「已安裝」，Android 16+ 支援原生即時進度膠囊通知與點選直達。\n• 內建瀏覽器底欄與沉浸式雙語翻譯：精簡頂欄並將常用功能移至底欄；簡體中文介面新增網頁沉浸式雙語翻譯。\n• 模組設定編輯器升級：支援將 Content Patcher 等模組的字串 \"true\"/\"false\" 呈現為開關；優先讀取模組內建 i18n 選項名稱並支援一鍵雙語翻譯英文鍵名（不改動原鍵名）。\n• 影格率／記憶體浮窗最佳化：新增 RSS 記憶體預警變色（金色／橙色／紅色），精簡點選清理 GC 提示並修正設定頁位置說明為頂部。"
+      "changelog": "• 新手引導體系升級：首次嚮導新增第 4 步「推薦相容性補丁」勾選頁（預設勾選 6 個通用基礎補丁、提供連線與虛擬輪盤 2 個按需選裝，進入主介面背景自動安裝）；新增 6 步跨分頁聚光燈高光引導，老使用者不打擾，隨時可在「設定 → 關於軟體 → 新手引導」重看。\n• 大型檔案操作全域即時進度條：批次備份模組、單模組備份、匯出整合包、還原大型模組備份均改為背景非同步執行，全域頂層浮窗即時顯示百分比、目前模組名稱與壓縮／解壓縮進度，確認匯出整合包時自動收起方案視窗。\n• 下載管理頁原生 3 層堆疊重構：基於 FlutterEngineGroup 新增獨立 ModDownloadsActivity，實現模組頁 → 內建瀏覽器 → 下載管理真原生返回堆疊與預測性返回手勢，通知欄點選直達下載管理。\n• 相容規則同步：新增光影模組行動最佳化（SDV-Radiance）補丁推薦規則。"
     },
     "en": {
-      "changelog": "• Background Mod Download Manager: Built-in browser downloads now run in a background queue with dedup, cancel/retry, custom save folder, concise Nexus filenames, automatic Installed matching via manifest UniqueID, and Android 16+ Live Updates progress capsules with tap-to-open.\n• Built-in Browser Bottom Bar & Immersive Translation: Streamlined top bar with thumb-friendly bottom controls; Simplified Chinese UI adds immersive dual-language page translation.\n• Mod Config Editor Upgrades: String \"true\"/\"false\" fields (such as Content Patcher packs) now render as switches while preserving string format; auto-loads mod i18n option labels with one-tap bilingual translation for untranslated keys.\n• FPS/Memory Overlay Polish: Added RSS color warning thresholds (gold/orange/red), cleaner GC toast wording, and fixed the Settings hint to say top."
+      "changelog": "• Revamped Starter Guide: Added step 4 Recommended Compatibility Plugins picker to first-run onboarding (6 core plugins preselected + 2 optional add-ons, installed in the background); added a 6-step cross-tab spotlight coach-mark tour (auto-runs for new users only; replayable anytime under Settings → About → Starter Guide).\n• Global Real-Time Progress for Large Operations: Batch/single mod backups, mod pack exports, and large mod backup restores now run asynchronously with a top-level progress overlay showing live percentages, current mod, and compression/extraction counts; exporting a bundle auto-dismisses the profiles sheet.\n• Native 3-Layer Mod Downloads Stack: Added ModDownloadsActivity via FlutterEngineGroup for clean native back-stack and predictive-back navigation across Mods → Mod Browser → Downloads.\n• Compat Rules Sync: Added recommendation rule for SDV-Radiance mobile optimizer."
     }
   }
 }

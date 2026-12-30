@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "channel": "beta",
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-12-30T14:03:44Z",
+  "updatedAt": "2026-12-30T14:52:50Z",
   "mirrors": [
     {
       "id": "r2",
@@ -45,44 +45,44 @@
     }
   ],
   "launcher": {
-    "version": "1.0.2-beta.2",
-    "versionCode": 116,
-    "publishedAt": "2026-12-28",
-    "changelog": "• 后台 Mod 下载管理：内置浏览器拦截下载转为后台队列（支持去重、取消、重试与自定义保存目录，精简 Nexus 文件名）；下载管理页支持自动比对已装 Mod 显示「已安装」，Android 16+ 支持原生实时进度胶囊通知与点击直达。\n• 内置浏览器底栏与沉浸式双语翻译：精简顶栏、功能移至底栏；简体中文界面新增网页沉浸式双语翻译（优先国内直连引擎，自动跟随滚动与翻页）。\n• Mod 配置编辑器升级：支持将 Content Patcher 等 Mod 的字符串 \"true\"/\"false\" 渲染为开关；支持优先读取 Mod 本地 i18n 中文选项名，并提供一键双语翻译英文键名（不改动原英文键）。\n• 帧率/内存浮窗优化：新增 RSS 内存预警变色（金色/橙色/红色），精简点击清理 GC 提示并修正设置页位置说明为顶部。",
-    "path": "beta/launcher/resdw-launcher-1.0.2-beta.2.apk",
-    "sizeBytes": 51974192,
-    "sha256": "ccf78938ffe4c1819495d6171f2c258eed6867ab3eb11801770ce25103f91503",
+    "version": "1.0.2-beta.3",
+    "versionCode": 117,
+    "publishedAt": "2026-12-30",
+    "changelog": "• 新手引导体系升级：首次向导新增第 4 步「推荐兼容性补丁」勾选页（默认勾选 6 个通用基础补丁、提供联机与虚拟轮盘 2 个按需选装，进主界面后台自动安装）；新增 6 步跨标签聚光灯高亮引导，老用户不打扰，随时可在「设置 → 关于软件 → 新手引导」重看。\n• 大包操作全局实时进度条：批量备份 Mod、单 Mod 备份、导出整合包、恢复大型 Mod 备份均改为后台异步执行，全局顶层浮窗实时显示百分比、当前 Mod 名与压缩/解压进度，确认导出整合包时自动收起方案弹窗。\n• 下载管理页原生 3 层栈重构：基于 FlutterEngineGroup 新增独立 ModDownloadsActivity，实现 Mod 页 → 内置浏览器 → 下载管理真原生返回栈与预测性返回手势，通知栏点击直达下载管理。\n• 兼容规则同步：新增光影模组移动优化（SDV-Radiance）补丁推荐规则。",
+    "path": "beta/launcher/resdw-launcher-1.0.2-beta.3.apk",
+    "sizeBytes": 52011056,
+    "sha256": "79a0a1153d5ebd5a9726b32ebb9f770395df0a83859d801ed1e85a2ba09d6faa",
     "i18n": {
       "zh_Hant": {
-        "changelog": "• 背景模組下載管理：內建瀏覽器攔截下載改為背景佇列（支援去重、取消、重試與自訂儲存目錄，精簡 Nexus 檔名）；下載管理頁自動比對已安裝模組顯示「已安裝」，Android 16+ 支援原生即時進度膠囊通知與點選直達。\n• 內建瀏覽器底欄與沉浸式雙語翻譯：精簡頂欄並將常用功能移至底欄；簡體中文介面新增網頁沉浸式雙語翻譯。\n• 模組設定編輯器升級：支援將 Content Patcher 等模組的字串 \"true\"/\"false\" 呈現為開關；優先讀取模組內建 i18n 選項名稱並支援一鍵雙語翻譯英文鍵名（不改動原鍵名）。\n• 影格率／記憶體浮窗最佳化：新增 RSS 記憶體預警變色（金色／橙色／紅色），精簡點選清理 GC 提示並修正設定頁位置說明為頂部。"
+        "changelog": "• 新手引導體系升級：首次嚮導新增第 4 步「推薦相容性補丁」勾選頁（預設勾選 6 個通用基礎補丁、提供連線與虛擬輪盤 2 個按需選裝，進入主介面背景自動安裝）；新增 6 步跨分頁聚光燈高光引導，老使用者不打擾，隨時可在「設定 → 關於軟體 → 新手引導」重看。\n• 大型檔案操作全域即時進度條：批次備份模組、單模組備份、匯出整合包、還原大型模組備份均改為背景非同步執行，全域頂層浮窗即時顯示百分比、目前模組名稱與壓縮／解壓縮進度，確認匯出整合包時自動收起方案視窗。\n• 下載管理頁原生 3 層堆疊重構：基於 FlutterEngineGroup 新增獨立 ModDownloadsActivity，實現模組頁 → 內建瀏覽器 → 下載管理真原生返回堆疊與預測性返回手勢，通知欄點選直達下載管理。\n• 相容規則同步：新增光影模組行動最佳化（SDV-Radiance）補丁推薦規則。"
       },
       "en": {
-        "changelog": "• Background Mod Download Manager: Built-in browser downloads now run in a background queue with dedup, cancel/retry, custom save folder, concise Nexus filenames, automatic Installed matching via manifest UniqueID, and Android 16+ Live Updates progress capsules with tap-to-open.\n• Built-in Browser Bottom Bar & Immersive Translation: Streamlined top bar with thumb-friendly bottom controls; Simplified Chinese UI adds immersive dual-language page translation.\n• Mod Config Editor Upgrades: String \"true\"/\"false\" fields (such as Content Patcher packs) now render as switches while preserving string format; auto-loads mod i18n option labels with one-tap bilingual translation for untranslated keys.\n• FPS/Memory Overlay Polish: Added RSS color warning thresholds (gold/orange/red), cleaner GC toast wording, and fixed the Settings hint to say top."
+        "changelog": "• Revamped Starter Guide: Added step 4 Recommended Compatibility Plugins picker to first-run onboarding (6 core plugins preselected + 2 optional add-ons, installed in the background); added a 6-step cross-tab spotlight coach-mark tour (auto-runs for new users only; replayable anytime under Settings → About → Starter Guide).\n• Global Real-Time Progress for Large Operations: Batch/single mod backups, mod pack exports, and large mod backup restores now run asynchronously with a top-level progress overlay showing live percentages, current mod, and compression/extraction counts; exporting a bundle auto-dismisses the profiles sheet.\n• Native 3-Layer Mod Downloads Stack: Added ModDownloadsActivity via FlutterEngineGroup for clean native back-stack and predictive-back navigation across Mods → Mod Browser → Downloads.\n• Compat Rules Sync: Added recommendation rule for SDV-Radiance mobile optimizer."
       }
     }
   },
   "smapi": {
-    "version": "4.5.2.7-beta1",
+    "version": "4.5.2.7-beta2",
     "minGameVersion": "1.6.15.3",
-    "changelog": "SMAPI 4.5.2.7-beta1（基于上游 4.5.2，buildCode 7）：新增通用 PC→Android IL 重写管线（自动补全尾部可选默认参数、字段类型与字段→属性桥接、反射/Harmony 构造兜底）并补齐 ShopMenu/CraftingPage/OptionsElement/CollectionsPage/SkillsPage/Trinket/NetVersion 等桌面垫片；统一公开重写目标垫片类可见性，修复 Happy Home Designer 等 Mod 绘制提示框报 MethodAccessException 的问题。",
-    "path": "beta/smapi/smapi-core-4.5.2.7-beta1.zip",
+    "changelog": "SMAPI 4.5.2.7-beta2（基于上游 4.5.2，buildCode 8）：将补丁 IL 重写器与 ExternalRules 执行时机统一移至缺失成员检查之前（PostPlatformSwapRewrite）；修正 ModWarning.BrokenCodeLoaded 标志位判断；启动存档归档延后至补丁加载完成后执行以消除与 SmartSaveBackup 的竞态；按重写/严格模式细分缓存指纹并补齐反射桥接与后台任务追踪。",
+    "path": "beta/smapi/smapi-core-4.5.2.7-beta2.zip",
     "sizeBytes": 1423587,
     "sha256": "160f28c4b51a5a98caecbc7172af5c06819ab9ad38e91a25218238a708436e9e",
-    "buildCode": 7,
+    "buildCode": 8,
     "i18n": {
       "zh_Hant": {
-        "changelog": "SMAPI 4.5.2.7-beta1（基於上游 4.5.2，buildCode 7）：新增通用 PC→Android IL 重寫管線（自動補全尾部可選預設參數、欄位型別與欄位→屬性橋接、反射／Harmony 建構子兜底）並補齊 ShopMenu／CraftingPage／OptionsElement／CollectionsPage／SkillsPage／Trinket／NetVersion 等桌面端墊片；統一公開重寫目標墊片類別可見性，修復 Happy Home Designer 等模組繪製提示框報 MethodAccessException 的問題。"
+        "changelog": "SMAPI 4.5.2.7-beta2（基於上游 4.5.2，buildCode 8）：將補丁 IL 重寫器與 ExternalRules 執行時機統一移至缺失成員檢查之前（PostPlatformSwapRewrite）；修正 ModWarning.BrokenCodeLoaded 旗標判斷；啟動存檔歸檔延後至補丁載入完成後執行以消除與 SmartSaveBackup 的競態；按重寫／嚴格模式細分快取指紋並補齊反射橋接與背景任務追蹤。"
       },
       "en": {
-        "changelog": "SMAPI 4.5.2.7-beta1 (upstream 4.5.2, buildCode 7): adds universal PC-to-Android IL rewrite rules (trailing default-parameter injection, field type & field-to-property bridging, reflection/Harmony constructor fallbacks) and desktop shims for ShopMenu, CraftingPage, OptionsElement, CollectionsPage, SkillsPage, Trinket, NetVersion, GameWindow, and KeyboardInput; makes all rewrite-target shim classes public to fix MethodAccessException crashes in mods like Happy Home Designer."
+        "changelog": "SMAPI 4.5.2.7-beta2 (upstream 4.5.2, buildCode 8): moves plugin IL rewriters and ExternalRules into PostPlatformSwapRewrite before missing-member validation; fixes ModWarning.BrokenCodeLoaded flags check; defers background save archiving until after plugin loading to avoid racing with SmartSaveBackup; keys rewrite cache fingerprints by (rewriteMods, paranoidMode) and completes AndroidReflectionBridge/AndroidModHooks helpers."
       }
     }
   },
   "sharedLib": {
-    "version": "2.0.3",
-    "path": "plugins/SDWModFixes.Shared-2.0.3.zip",
-    "sizeBytes": 2249,
-    "sha256": "8a5a72650eee47219ad7f3303bdee31ffbafc4441d377fb993c0c0761e5c1fb0"
+    "version": "2.0.4",
+    "path": "beta/plugins/SDWModFixes.Shared-2.0.4.zip",
+    "sizeBytes": 2283,
+    "sha256": "e3af6bd3be25ae46d88e26a18f3e875b6a11d6882b9f70ca35ff34c43775ea3e"
   },
   "plugins": [
     {
@@ -132,14 +132,14 @@
     {
       "id": "LookupAnythingFix",
       "name": "LookupAnything 手机适配",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "description": "修正 LookupAnything 模组的手机搜索键盘和页面裁剪，支持上下滑动、按查询键后点选目标，以及在地图上原地长按查询。",
       "targetModId": "Pathoschild.LookupAnything",
       "configEditor": "schema",
       "hotReload": false,
-      "path": "plugins/LookupAnythingFix-1.0.3.zip",
-      "sizeBytes": 15297,
-      "sha256": "cba4fb58d0da1e1562156fd83e8c3a4e2fa33ceaae7e9316ded5da175bdef619",
+      "path": "beta/plugins/LookupAnythingFix-1.0.4.zip",
+      "sizeBytes": 15791,
+      "sha256": "4d18962f8017962082ccfb9549e39ebfef26934c25aa56cf87f1859674437010",
       "i18n": {
         "zh_Hant": {
           "name": "LookupAnything",
@@ -154,14 +154,14 @@
     {
       "id": "MobileModUiFix",
       "name": "Mod 界面触控与键盘适配",
-      "version": "1.3.6",
+      "version": "1.3.7",
       "description": "为第三方模组的搜索框和命名框补全软键盘，为缺少返回按钮的界面补上原生按钮，放大剧情跳过按钮，并修复部分模组在安卓端的绘图兼容问题。",
       "targetModId": "",
       "configEditor": "schema",
       "hotReload": false,
-      "path": "plugins/MobileModUiFix-1.3.6.zip",
-      "sizeBytes": 27287,
-      "sha256": "1ab6f938e7a8df3826636b8670a10b75081994dc2fa1216dc90ffa0427cb9606",
+      "path": "beta/plugins/MobileModUiFix-1.3.7.zip",
+      "sizeBytes": 28126,
+      "sha256": "01f8980b28e05aa1f55b4c14a408b969227a59de77a641c28eb0ad9b1a1a0f84",
       "i18n": {
         "zh_Hant": {
           "name": "模組介面觸控與鍵盤支援",
@@ -226,8 +226,8 @@
       "configEditor": "none",
       "hotReload": false,
       "path": "beta/plugins/SdvRadianceFix-2.0.0.zip",
-      "sizeBytes": 118319,
-      "sha256": "a6e02c636cff17652aa24be889d4b1e51d85fea06e3940649cb9e82fbbb75ea8",
+      "sizeBytes": 222863,
+      "sha256": "7034e46e427b97ec0494afdff401caf4a4511778c45cc59f8692262404c08204",
       "i18n": {
         "zh_Hant": {
           "name": "光影模組行動最佳化（SDV-Radiance）",
@@ -242,14 +242,14 @@
     {
       "id": "FarmTypeManagerFix",
       "name": "刷怪与采集修复（FTM）",
-      "version": "2.1.2",
+      "version": "2.1.3",
       "description": "装了 FTM（常见于 SVE 等大扩展）建议开启：修复扩展地图里刷怪、矿石和采集点报错的问题，单人游玩减轻怪物寻路卡顿，并跳过未变更配置的重复写盘。",
       "targetModId": "Esca.FarmTypeManager",
       "configEditor": "none",
       "hotReload": false,
-      "path": "plugins/FarmTypeManagerFix-2.1.2.zip",
-      "sizeBytes": 6419,
-      "sha256": "e1ad1032956b36a8507e58131e624d4eec272e51475b410a77ab52bb779ab09e",
+      "path": "beta/plugins/FarmTypeManagerFix-2.1.3.zip",
+      "sizeBytes": 6489,
+      "sha256": "be1cf13ef5c97e20ad8be0da18867a90b64f8430a2058190b97a940315fc0b38",
       "i18n": {
         "zh_Hant": {
           "name": "生怪與採集修正（FTM）",
@@ -308,14 +308,14 @@
     {
       "id": "ScreenKeyOverlay",
       "name": "屏幕快捷键",
-      "version": "2.2.5",
+      "version": "2.2.6",
       "description": "在游戏画面上加一排可自定义的虚拟按键，方便手机按键盘快捷键打开模组菜单；默认自带「表情」与「SMAPI 调试命令」按钮，支持中文自适应宽度、避让工具栏、打开菜单自动收起、防连点误触与 GMCM 实时同步。",
       "targetModId": "",
       "configEditor": "screen_key_overlay",
       "hotReload": true,
-      "path": "plugins/ScreenKeyOverlay-2.2.5.zip",
-      "sizeBytes": 26752,
-      "sha256": "ab1c035c9cabf9f9b423a0a8e9081d8d87360340f6a0747b0d968abff66c42f7",
+      "path": "beta/plugins/ScreenKeyOverlay-2.2.6.zip",
+      "sizeBytes": 26793,
+      "sha256": "f3c01e77ac5f4f420ac3314ab75cffeaf9b940fd664bcbe31636f3352ce426e4",
       "i18n": {
         "zh_Hant": {
           "name": "螢幕按鍵",
@@ -396,14 +396,14 @@
     {
       "id": "SmartSaveBackup",
       "name": "智能存档",
-      "version": "2.0.4",
+      "version": "2.0.5",
       "description": "白天探索、下矿都能随时存档，不会覆盖当天早上 6 点的主存档；就算闪退重进，也能稳稳回到早上或手动读回快存。",
       "targetModId": "",
       "configEditor": "schema",
       "hotReload": true,
-      "path": "plugins/SmartSaveBackup-2.0.4.zip",
-      "sizeBytes": 22601,
-      "sha256": "4a43cf7f9a9185641123993b3c70efe7390096a55507590593a0e3e0bd6e8808",
+      "path": "beta/plugins/SmartSaveBackup-2.0.5.zip",
+      "sizeBytes": 22545,
+      "sha256": "43422d4989f551a55869ba197ad8abd5d3384e654097dd3773cd1c6027dffd8a",
       "i18n": {
         "zh_Hant": {
           "name": "智慧存檔",
@@ -440,14 +440,14 @@
     {
       "id": "MenuAutoFit",
       "name": "模组界面自动缩放",
-      "version": "2.0.7",
+      "version": "2.0.8",
       "description": "很多电脑模组的窗口在手机上太大、按钮点不到，这个插件会自动把超出的弹窗缩进屏幕中间，方便触屏点击。",
       "targetModId": "",
       "configEditor": "schema",
       "hotReload": false,
-      "path": "plugins/MenuAutoFit-2.0.7.zip",
-      "sizeBytes": 16526,
-      "sha256": "ba54288ba71f86ceee313f65194482628bc85aaa9f178185e6b5ab9d55ea7abd",
+      "path": "beta/plugins/MenuAutoFit-2.0.8.zip",
+      "sizeBytes": 16622,
+      "sha256": "89eaf4ea9c5dc309d0e46eb9213f2cb5d851cd24b38f29c085886cefcfd96f2f",
       "i18n": {
         "zh_Hant": {
           "name": "模組介面自動縮放",
@@ -484,14 +484,14 @@
     {
       "id": "UnlockableBundlesModFix",
       "name": "自定义献祭包修复（Unlockable Bundles）",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "description": "装了自定义献祭包模组必开：修复手机端打开献祭包后，背包格子和整理按钮显示错乱的问题。",
       "targetModId": "DeLiXx.UnlockableBundles",
       "configEditor": "none",
       "hotReload": false,
-      "path": "plugins/UnlockableBundlesModFix-2.0.2.zip",
-      "sizeBytes": 4203,
-      "sha256": "29cf7d0ecbdf763cefe8e69406f6918200ae3c7fe8eb262a51c3fa1c04632065",
+      "path": "beta/plugins/UnlockableBundlesModFix-2.0.3.zip",
+      "sizeBytes": 4344,
+      "sha256": "78fb26194fca0f0d3430b313a51fd38dda7a44a39b5481e17ec7f416726143d5",
       "i18n": {
         "zh_Hant": {
           "name": "自訂收集包修正（Unlockable Bundles）",
@@ -506,14 +506,14 @@
     {
       "id": "CustomBackpackFix",
       "name": "自定义背包框架手机适配（Custom Backpack Framework）",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "装了「自定义背包框架（Custom Backpack Framework）」及其扩展背包内容包（如 Pack Collection）建议开启：修复安卓端 InventoryMenu 构造函数与皮埃尔商店绘制崩溃，提供原生像素风触控上下翻页与页码显示，在背包、箱子、商店等界面无缝访问超过 36 格的背包物品。",
       "targetModId": "platinummyr.CustomBackpackFramework",
       "configEditor": "none",
       "hotReload": false,
-      "path": "plugins/CustomBackpackFix-1.0.1.zip",
-      "sizeBytes": 12016,
-      "sha256": "88cd0068c9368b496093a7b2687fa03ad0de79b91ec7b5a975e5996578f6be8d",
+      "path": "beta/plugins/CustomBackpackFix-1.0.2.zip",
+      "sizeBytes": 11919,
+      "sha256": "ba9ea242ebe591ba7140abbf58440d7918b1621e59849b5b6d6c68d2dcfbfb90",
       "i18n": {
         "zh_Hant": {
           "name": "自訂背包框架行動版適配（Custom Backpack Framework）",
@@ -528,14 +528,14 @@
     {
       "id": "VirtualJoypadEnhancer",
       "name": "虚拟轮盘增强",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "重制原版虚拟摇杆与 A/B 键：支持浮动/固定双模式、圆盘/8向十字外观、多指防断触、右 A 键 4 向指定方向与 360° 弹弓瞄准，并可智能识别附近目标自动切换工具。",
       "targetModId": "",
       "configEditor": "schema",
       "hotReload": true,
-      "path": "beta/plugins/VirtualJoypadEnhancer-1.0.0.zip",
-      "sizeBytes": 20186,
-      "sha256": "074cedf1e27b8c763a638c6a0fbc99b1fe026e4a41ccb653f146238767ab5254",
+      "path": "beta/plugins/VirtualJoypadEnhancer-1.0.1.zip",
+      "sizeBytes": 20687,
+      "sha256": "dac426781e0d1c57fe025cc15fa7b0890ee524d39fb2b41a7311e62e72809562",
       "i18n": {
         "zh_Hant": {
           "name": "虛擬輪盤增強",
@@ -672,7 +672,7 @@
     "updatedAt": "2026-12-30T13:15:00Z",
     "ruleCount": 73,
     "path": "beta/compat/mod-compat.json",
-    "sizeBytes": 34750,
-    "sha256": "219e394931e2a95c5c59632321712633c7558eaf7f54757cb762fea77600bf9e"
+    "sizeBytes": 35774,
+    "sha256": "bfef94f8ad53028a0dfa9fcd9a0cd61ea55b307157c6181abfae9d5075bd5c88"
   }
 }
