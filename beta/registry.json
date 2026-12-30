@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "channel": "beta",
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-12-30T15:01:51Z",
+  "updatedAt": "2026-12-30T15:15:00Z",
   "mirrors": [
     {
       "id": "r2",
@@ -66,8 +66,8 @@
     "minGameVersion": "1.6.15.3",
     "changelog": "SMAPI 4.5.2.7-beta2（基于上游 4.5.2，buildCode 8）：将补丁 IL 重写器与 ExternalRules 执行时机统一移至缺失成员检查之前（PostPlatformSwapRewrite）；修正 ModWarning.BrokenCodeLoaded 标志位判断；启动存档归档延后至补丁加载完成后执行以消除与 SmartSaveBackup 的竞态；按重写/严格模式细分缓存指纹并补齐反射桥接与后台任务追踪。",
     "path": "beta/smapi/smapi-core-4.5.2.7-beta2.zip",
-    "sizeBytes": 1423587,
-    "sha256": "160f28c4b51a5a98caecbc7172af5c06819ab9ad38e91a25218238a708436e9e",
+    "sizeBytes": 1425725,
+    "sha256": "cb6eff45ce9e8772764602954dba317ce024f41a9af24143b88970c7612cd20c",
     "buildCode": 8,
     "i18n": {
       "zh_Hant": {
@@ -672,7 +672,7 @@
     "updatedAt": "2026-12-30T13:15:00Z",
     "ruleCount": 73,
     "path": "beta/compat/mod-compat.json",
-    "sizeBytes": 34750,
-    "sha256": "219e394931e2a95c5c59632321712633c7558eaf7f54757cb762fea77600bf9e"
+    "sizeBytes": 35774,
+    "sha256": "bfef94f8ad53028a0dfa9fcd9a0cd61ea55b307157c6181abfae9d5075bd5c88"
   }
 }
