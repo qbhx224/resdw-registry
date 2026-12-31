@@ -1,0 +1,140 @@
+name: Scheduled Release v1.0.2 (07:30 CST)
+
+on:
+  schedule:
+    # 2026-12-31 23:30 UTC == 2027-01-01 07:30 Asia/Shanghai (CST)
+    - cron: '30 23 31 12 *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-mirrors-main
+  cancel-in-progress: false
+
+jobs:
+  publish-v102:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Check if staged branch scheduled/v1.0.2 exists
+        id: check
+        run: |
+          if git ls-remote --exit-code --heads origin scheduled/v1.0.2 >/dev/null 2>&1; then
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "exists=false" >> "$GITHUB_OUTPUT"
+            echo "Branch scheduled/v1.0.2 is already published or removed. Nothing to do."
+          fi
+
+      - name: Setup Python
+        if: steps.check.outputs.exists == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Merge scheduled/v1.0.2 into main and rebuild registry
+        if: steps.check.outputs.exists == 'true'
+        env:
+          R2_PUBLIC_BASE_URL: ${{ vars.R2_PUBLIC_BASE_URL }}
+          CNB_REPO_PATH: ${{ vars.CNB_REPO_PATH }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin scheduled/v1.0.2
+          git merge --no-edit origin/scheduled/v1.0.2
+          python3 scripts/build_registry.py
+          if ! git diff --quiet registry.json beta/registry.json; then
+            git add registry.json beta/registry.json
+            git commit -m "chore(registry): rebuild v1.0.2 registry.json checksums [skip ci]"
+          fi
+          git push origin HEAD:main
+
+      - name: Sync registry.json and packages to Cloudflare R2
+        if: steps.check.outputs.exists == 'true'
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: |
+          aws configure set default.s3.max_concurrent_requests 2
+          aws configure set default.s3.multipart_chunksize 16MB
+          ENDPOINT="https://${R2_ACCOUNT_ID}.r2.cloudflarestorage.com"
+          if [ -d "launcher" ]; then
+            aws s3 sync launcher/ "s3://${R2_BUCKET}/launcher/" \
+              --endpoint-url "${ENDPOINT}" \
+              --delete \
+              --cache-control "public, max-age=31536000, immutable"
+          fi
+          aws s3 sync smapi/ "s3://${R2_BUCKET}/smapi/" \
+            --endpoint-url "${ENDPOINT}" \
+            --delete \
+            --cache-control "public, max-age=31536000, immutable"
+          aws s3 sync plugins/ "s3://${R2_BUCKET}/plugins/" \
+            --endpoint-url "${ENDPOINT}" \
+            --delete \
+            --cache-control "public, max-age=31536000, immutable"
+          if [ -d "compat" ]; then
+            aws s3 sync compat/ "s3://${R2_BUCKET}/compat/" \
+              --endpoint-url "${ENDPOINT}" \
+              --delete \
+              --content-type "application/json; charset=utf-8" \
+              --cache-control "public, max-age=60, must-revalidate"
+          fi
+          aws s3 cp registry.json "s3://${R2_BUCKET}/registry.json" \
+            --endpoint-url "${ENDPOINT}" \
+            --content-type "application/json; charset=utf-8" \
+            --cache-control "public, max-age=60, must-revalidate"
+          aws s3 cp LICENSE "s3://${R2_BUCKET}/LICENSE" \
+            --endpoint-url "${ENDPOINT}" \
+            --content-type "text/plain; charset=utf-8" \
+            --cache-control "public, max-age=86400"
+          if [ -d "beta" ]; then
+            aws s3 sync beta/ "s3://${R2_BUCKET}/beta/" \
+              --endpoint-url "${ENDPOINT}" \
+              --delete \
+              --exclude "registry.json" \
+              --exclude "access.json" \
+              --exclude "compat/*" \
+              --cache-control "public, max-age=31536000, immutable"
+            if [ -d "beta/compat" ]; then
+              aws s3 sync beta/compat/ "s3://${R2_BUCKET}/beta/compat/" \
+                --endpoint-url "${ENDPOINT}" \
+                --delete \
+                --content-type "application/json; charset=utf-8" \
+                --cache-control "public, max-age=60, must-revalidate"
+            fi
+            if [ -f "beta/registry.json" ]; then
+              aws s3 cp beta/registry.json "s3://${R2_BUCKET}/beta/registry.json" \
+                --endpoint-url "${ENDPOINT}" \
+                --content-type "application/json; charset=utf-8" \
+                --cache-control "public, max-age=60, must-revalidate"
+            fi
+            if [ -f "beta/access.json" ]; then
+              aws s3 cp beta/access.json "s3://${R2_BUCKET}/beta/access.json" \
+                --endpoint-url "${ENDPOINT}" \
+                --content-type "application/json; charset=utf-8" \
+                --cache-control "public, max-age=60, must-revalidate"
+            fi
+          fi
+
+      - name: Mirror main branch to Tencent CNB
+        if: steps.check.outputs.exists == 'true'
+        env:
+          CNB_TOKEN: ${{ secrets.CNB_TOKEN }}
+          CNB_REPO_PATH: ${{ vars.CNB_REPO_PATH }}
+        run: |
+          git push --force "https://cnb:${CNB_TOKEN}@cnb.cool/${CNB_REPO_PATH}.git" HEAD:refs/heads/main
+
+      - name: Clean up staged branch scheduled/v1.0.2
+        if: steps.check.outputs.exists == 'true'
+        run: |
+          git push origin --delete scheduled/v1.0.2
