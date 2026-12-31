@@ -153,14 +153,14 @@
     {
       "id": "MobileModUiFix",
       "name": "Mod 界面触控与键盘适配",
-      "version": "1.3.6",
+      "version": "1.3.8",
       "description": "为第三方模组的搜索框和命名框补全软键盘，为缺少返回按钮的界面补上原生按钮，放大剧情跳过按钮，并修复部分模组在安卓端的绘图兼容问题。",
       "targetModId": "",
       "configEditor": "schema",
       "hotReload": false,
-      "path": "plugins/MobileModUiFix-1.3.6.zip",
-      "sizeBytes": 27287,
-      "sha256": "1ab6f938e7a8df3826636b8670a10b75081994dc2fa1216dc90ffa0427cb9606",
+      "path": "plugins/MobileModUiFix-1.3.8.zip",
+      "sizeBytes": 30128,
+      "sha256": "b4ac7eaf9ef06eea39bda059477f20044bc5c7fbc8245e8bd724fd039ef758b4",
       "i18n": {
         "zh_Hant": {
           "name": "模組介面觸控與鍵盤支援",
