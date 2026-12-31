@@ -1,8 +1,24 @@
 {
   "schemaVersion": 1,
-  "version": "2026.12.26.4",
-  "updatedAt": "2026-12-26T08:15:00Z",
+  "version": "2026.12.30.1",
+  "updatedAt": "2026-12-30T13:15:00Z",
   "rules": [
+    {
+      "modId": "phuicmt.SDVRadiance",
+      "aliases": [],
+      "status": "needs_patch",
+      "severity": "warn",
+      "minSmapiVersion": "",
+      "minModVersion": "",
+      "maxModVersion": "",
+      "testedMaxVersion": "2.5.3",
+      "recommendedPlugins": [
+        "SdvRadianceFix"
+      ],
+      "title": "建议开启 SDV-Radiance 移动优化补丁",
+      "reason": "配合移动优化补丁可为原版 SDV-Radiance 注入移动版着色器、TBDR 带宽与选择性 fp16 优化、水面倒影节流、三档 GPU 自动分级与内存上限保护，并修复切后台黑屏与 Soft4x 室内贴图错位。",
+      "suggestion": "请安装或启用下列兼容性补丁。"
+    },
     {
       "modId": "spacechase0.BiggerBackpack",
       "aliases": [],

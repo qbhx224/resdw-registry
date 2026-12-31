@@ -1,14 +1,14 @@
-{
-  "version": "4.5.2.6",
-  "buildCode": 6,
+﻿{
+  "version": "4.5.2.7",
+  "buildCode": 9,
   "minGameVersion": "1.6.15.3",
-  "changelog": "SMAPI 4.5.2.6 正式版（基于上游 4.5.2，buildCode 6）：新增 PC 1.6 通用菜单垫片与空值保护、农场选择悬停文本规范化、音乐 OGG 流式解码与 Cue 去重、45 秒有界纹理缓存、应急存档保护、结构化启动进度上报，并精简核心包体积。",
+  "changelog": "SMAPI 4.5.2.7 正式版（基于上游 4.5.2，buildCode 9）：新增通用 PC→Android IL 重写管线（尾部可选默认参数补全、字段类型与属性桥接、反射/Harmony 构造兜底、NetVersion 值类型复制构造）与 ShopMenu/CraftingPage/OptionsElement/CollectionsPage/SkillsPage/Trinket/SaveGame 等桌面垫片；公开重写目标垫片类可见性；优化补丁重写器执行时机、消除启动存档归档与智能存档竞态并细分重写缓存指纹。",
   "i18n": {
     "zh_Hant": {
-      "changelog": "SMAPI 4.5.2.6 正式版（基於上游 4.5.2，buildCode 6）：新增 PC 1.6 通用選單墊片與空值保護、農場選擇懸停文字規範化、音樂 OGG 串流解碼與 Cue 去重、45 秒有界貼圖快取、應急存檔保護、結構化啟動進度回報，並精簡核心包體積。"
+      "changelog": "SMAPI 4.5.2.7 正式版（基於上游 4.5.2，buildCode 9）：新增通用 PC→Android IL 重寫管線（尾部可選預設參數補全、欄位型別與屬性橋接、反射／Harmony 建構子兜底、NetVersion 實值型別複製建構）與 ShopMenu／CraftingPage／OptionsElement／CollectionsPage／SkillsPage／Trinket／SaveGame 等桌面端墊片；公開重寫目標墊片類別可見性；最佳化補丁重寫器執行時機、消除啟動存檔歸檔與智慧存檔競態並細分重寫快取指紋。"
     },
     "en": {
-      "changelog": "SMAPI 4.5.2.6 stable (upstream 4.5.2, buildCode 6): adds PC 1.6 menu compatibility shims with null-safe guards, farm chooser hoverText normalization, forced OGG music streaming with cue deduplication, bounded 45s decoded texture cache, emergency save guard, structured startup metrics, and a trimmed core archive."
+      "changelog": "SMAPI 4.5.2.7 stable (upstream 4.5.2, buildCode 9): adds universal PC-to-Android IL rewrite rules (trailing default-parameter injection, field type/property bridging, reflection/Harmony constructor fallbacks, NetVersion copy constructor) and desktop shims for ShopMenu, CraftingPage, OptionsElement, CollectionsPage, SkillsPage, Trinket, SaveGame, GameWindow, and KeyboardInput; makes rewrite-target shims public; hardens plugin rewriter timing, save backup ordering, and rewrite cache fingerprinting."
     }
   }
 }
