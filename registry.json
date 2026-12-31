@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-12-31T15:08:05Z",
+  "updatedAt": "2026-12-31T15:33:04Z",
   "mirrors": [
     {
       "id": "r2",
@@ -159,8 +159,8 @@
       "configEditor": "schema",
       "hotReload": false,
       "path": "plugins/MobileModUiFix-1.3.8.zip",
-      "sizeBytes": 29780,
-      "sha256": "18796f9b87f9cafd0a1edabea51153f43e5fab3554641c008c46e3b3767fdae1",
+      "sizeBytes": 30128,
+      "sha256": "b4ac7eaf9ef06eea39bda059477f20044bc5c7fbc8245e8bd724fd039ef758b4",
       "i18n": {
         "zh_Hant": {
           "name": "模組介面觸控與鍵盤支援",
@@ -667,11 +667,11 @@
     }
   ],
   "compat": {
-    "version": "2026.12.30.1",
-    "updatedAt": "2026-12-30T13:15:00Z",
+    "version": "2026.12.31.1",
+    "updatedAt": "2026-12-31T15:00:00Z",
     "ruleCount": 73,
     "path": "compat/mod-compat.json",
-    "sizeBytes": 35774,
-    "sha256": "bfef94f8ad53028a0dfa9fcd9a0cd61ea55b307157c6181abfae9d5075bd5c88"
+    "sizeBytes": 36202,
+    "sha256": "c4e2724d4841e1d8db2ef34d1aa388318d9fa9f3bc3cd7f5a00192acabb462ed"
   }
 }
