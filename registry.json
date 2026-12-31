@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "license": "GPL-3.0-only",
-  "updatedAt": "2026-12-30T15:15:39Z",
+  "updatedAt": "2026-12-31T15:02:04Z",
   "mirrors": [
     {
       "id": "r2",
@@ -623,11 +623,11 @@
     }
   ],
   "compat": {
-    "version": "2026.12.26.4",
-    "updatedAt": "2026-12-26T08:15:00Z",
-    "ruleCount": 72,
+    "version": "2026.12.31.1",
+    "updatedAt": "2026-12-31T15:00:00Z",
+    "ruleCount": 73,
     "path": "compat/mod-compat.json",
-    "sizeBytes": 34052,
-    "sha256": "10286db9f6825c4a2950528bcc14f8182747d110d48ca3a52be45d507864907b"
+    "sizeBytes": 35175,
+    "sha256": "60df1f2587716dcfb37280aad57ffb7c0fced8ce0c26394888d8d723bb8cd9ad"
   }
 }
