@@ -1,0 +1,14 @@
+{
+  "version": "4.5.2.8-beta.1",
+  "buildCode": 10,
+  "minGameVersion": "1.6.15.3",
+  "changelog": "SMAPI 4.5.2.8-beta.1（基于上游 4.5.2，buildCode 10）：新增 DialogueBox.transitionInitialized 同步补丁，修复安卓端 DialogueBox 未赋值该字段导致 FarmerPortraits 等 PC 头像模组不渲染的问题。",
+  "i18n": {
+    "zh_Hant": {
+      "changelog": "SMAPI 4.5.2.8-beta.1（基於上游 4.5.2，buildCode 10）：新增 DialogueBox.transitionInitialized 同步補丁，修復 Android 端 DialogueBox 未賦值該欄位導致 FarmerPortraits 等 PC 頭像模組不渲染的問題。"
+    },
+    "en": {
+      "changelog": "SMAPI 4.5.2.8-beta.1 (upstream 4.5.2, buildCode 10): mirrors PC DialogueBox.transitionInitialized initialization on Android so PC portrait mods such as FarmerPortraits render properly."
+    }
+  }
+}

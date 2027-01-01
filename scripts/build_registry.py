@@ -324,6 +324,29 @@ def build_coop_relays() -> list[dict]:
     return rows
 
 
+def build_cloud_config() -> dict | None:
+    path = ROOT / "cloud-config.json"
+    if not path.exists():
+        return None
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, UnicodeError, json.JSONDecodeError) as error:
+        raise SystemExit(f"ERROR: Invalid cloud-config.json: {error}") from error
+    if not isinstance(data, dict):
+        raise SystemExit("ERROR: cloud-config.json must be a JSON object")
+    fb = data.get("feedback")
+    if fb is not None:
+        if not isinstance(fb, dict):
+            raise SystemExit("ERROR: cloud-config.json feedback must be an object")
+        relay_url = fb.get("relayUrl", "")
+        if relay_url and (not isinstance(relay_url, str) or not relay_url.startswith("https://")):
+            raise SystemExit("ERROR: cloud-config.json feedback.relayUrl must start with https://")
+        enabled = fb.get("enabled", True)
+        if not isinstance(enabled, bool):
+            raise SystemExit("ERROR: cloud-config.json feedback.enabled must be a boolean")
+    return data
+
+
 def main() -> None:
     r2_base = os.environ.get("R2_PUBLIC_BASE_URL", "https://resdw.qbhx123.top").rstrip("/")
     cnb_repo = os.environ.get("CNB_REPO_PATH", "resdw/resdw-github-sync").strip("/")
@@ -333,6 +356,7 @@ def main() -> None:
     smapi = build_smapi_entry()
     shared_lib, plugins = build_plugins()
     compat = build_compat_entry()
+    cloud_config = build_cloud_config()
 
     registry = {
         "schemaVersion": 1,
@@ -366,6 +390,8 @@ def main() -> None:
     }
     if compat is not None:
         registry["compat"] = compat
+    if cloud_config is not None:
+        registry["cloudConfig"] = cloud_config
 
     OUTPUT.write_text(json.dumps(registry, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(
@@ -398,6 +424,8 @@ def main() -> None:
         beta_compat = build_compat_entry(BETA_DIR / "compat", "beta/compat") or compat
         if beta_compat is not None:
             beta_registry["compat"] = beta_compat
+        if cloud_config is not None:
+            beta_registry["cloudConfig"] = cloud_config
         BETA_OUTPUT.write_text(json.dumps(beta_registry, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(
             f"Generated beta/{BETA_OUTPUT.name}: launcher={beta_launcher['version'] if beta_launcher else 'none'}, "

@@ -3,7 +3,7 @@
   "enabled": true,
   "salt": "resdw-beta-v1",
   "passcodeHashes": [
-    "f4745c7a416853f723bf13170bcb42e8355a29f99e8948ee42465af062c1b01b"
+    "63b8575ff3a8e6ba681baef6f27b56b23fe32b6b8b495fd9fc081d02b91c3eb8"
   ],
-  "label": "Beta Channel (v1.0.1-beta)"
+  "label": "Beta Channel (v1.0.3-beta.1)"
 }

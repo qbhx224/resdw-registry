@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "channel": "beta",
   "license": "GPL-3.0-only",
-  "updatedAt": "2027-01-01T13:25:05Z",
+  "updatedAt": "2027-01-01T13:54:10Z",
   "mirrors": [
     {
       "id": "r2",
@@ -45,36 +45,36 @@
     }
   ],
   "launcher": {
-    "version": "1.0.2",
-    "versionCode": 118,
+    "version": "1.0.3-beta.1",
+    "versionCode": 119,
     "publishedAt": "2027-01-01",
-    "changelog": "• 后台 Mod 下载管理、3 层原生栈与沉浸式双语翻译：内置浏览器拦截下载升级为后台队列（支持去重、取消、重试、自定义目录与已安装自动比对），Android 16+ 支持实时进度胶囊通知；下载管理重构为独立 3 层原生返回栈；简体中文界面新增 Nexus 网页沉浸式双语翻译。\n• 全新新手引导与大包实时进度条：首次向导新增推荐兼容性补丁勾选页（6 个推荐 + 2 个选装）与 6 步跨页面聚光灯高亮引导（可在关于页重看）；批量备份 Mod、单 Mod 备份、导出整合包与恢复大型备份均支持全局顶层实时进度条。\n• Mod 配置与汉化升级优化：配置编辑器支持字符串布尔开关与双语选项名；Mod 原地升级自动兜底保留手动中文汉化文件；兼容补丁页新增 4 分类筛选并优化性能浮窗 RSS 变色预警。\n• SMAPI 4.5.2.7 与全量兼容性补丁升级：SMAPI 新增通用 PC→Android IL 重写管线与桌面垫片，大幅提升原版 PC Mod 直装兼容率；正式上线光影模组移动优化（SDV-Radiance v2.0.0）与虚拟轮盘增强（含摇杆共存虚拟鼠标光标），MobileModUiFix 新增表情轮盘长按自定义，并加固公共库 Shared 与 9 项核心补丁。",
-    "path": "launcher/resdw-launcher-1.0.2.apk",
-    "sizeBytes": 52146224,
-    "sha256": "40658cd9f9426ab1eb21989e84d97412b2ec1e2111e19cf72595377a6a99a4d1",
+    "changelog": "• 内置问题反馈中心与异常退出恢复：新增无需 GitHub 账号与代理的内置反馈闭环（支持截图与日志包上传、关注/社区浏览、Markdown 渲染、开发者头像回复、已解决禁评与 163 邮件进度通知），首页新增未读回复提醒与上次异常退出恢复卡片；接入在线云控配置支持免发版切换反馈中继。\n• 缺失前置模组一键补齐增强：内置 49 个高频星露谷前置目录并支持 smapi.io v4.0 在线查尾号与 Nexus 智能搜索兜底，一键启用已禁用前置或跳转内置浏览器下载，装完返回自动刷新；加固 IsRequired: false 非必要前置忽略；下载管理新增外部删除自动清理。\n• 设置页精简重构与联机云控：设置页收敛为「常规与功能 / 支持与关于」2 组 5 入口（合并「备份与存储」与「网络与扩展」，问题反馈外放一级）；异地联机公共节点改为完全走在线仓库云控分发并补齐无节点错误提示。",
+    "path": "beta/launcher/resdw-launcher-1.0.3-beta.1.apk",
+    "sizeBytes": 52420656,
+    "sha256": "ce711ae08cf5d8d15dd37d95936e6c9118c25d8711c02370ced5cbcc17bbc819",
     "i18n": {
       "zh_Hant": {
-        "changelog": "• 背景模組下載管理、3 層原生堆疊與沉浸式雙語翻譯：內建瀏覽器攔截下載升級為背景佇列（支援去重、取消、重試、自訂目錄與已安裝自動比對），Android 16+ 支援即時進度膠囊通知；下載管理重構為獨立 3 層原生返回堆疊；簡體中文介面新增 Nexus 網頁沉浸式雙語翻譯。\n• 全新新手引導與大型檔案即時進度條：首次嚮導新增推薦相容性補丁勾選頁（6 個推薦 + 2 個選裝）與 6 步跨分頁聚光燈高光引導（可於關於頁重看）；批次備份模組、單模組備份、匯出整合包與還原大型備份均支援全域頂層即時進度條。\n• 模組設定與語系升級最佳化：設定編輯器支援字串布林開關與雙語選項名；模組原地升級自動保留手動中文語系檔；相容補丁頁新增 4 分類篩選並最佳化效能浮窗 RSS 變色預警。\n• SMAPI 4.5.2.7 與全量相容性補丁升級：SMAPI 新增通用 PC→Android IL 重寫管線與桌面端墊片，大幅提升原版 PC 模組直裝相容率；正式上線光影模組行動最佳化（SDV-Radiance v2.0.0）與虛擬輪盤增強（含搖桿共存虛擬滑鼠游標），MobileModUiFix 新增表情輪盤長按自訂，並加固公共庫 Shared 與 9 項核心補丁。"
+        "changelog": "• 內建問題回饋中心與異常退出還原：新增無需 GitHub 帳號與代理的內建回饋閉環（支援截圖與日誌包上傳、關注/社群瀏覽、Markdown 渲染、開發者頭像回覆、已解決禁評與郵件進度通知），首頁新增未讀回覆提醒與上次異常退出還原卡片；接入線上雲控設定支援免發版切換回饋中繼。\n• 缺失前置模組一鍵補齊增強：內建 49 個高頻星露谷前置目錄並支援 smapi.io v4.0 線上查尾號與 Nexus 智慧搜尋兜底，一鍵啟用已停用前置或跳轉內建瀏覽器下載，裝完返回自動重新整理；加固 IsRequired: false 非必要前置忽略；下載管理新增外部刪除自動清理。\n• 設定頁精簡重構與連線雲控：設定頁收斂為「一般與功能 / 支援與關於」2 組 5 入口（合併「備份與儲存」與「網路與擴充」，問題回饋外放一級）；遠端連線公共節點改為完全走線上倉庫雲控分發並補齊無節點錯誤提示。"
       },
       "en": {
-        "changelog": "• Background Mod Downloads, 3-Layer Stack & Immersive Translation: Built-in browser downloads now run in a background queue with dedup, cancel/retry, custom folder, Installed UniqueID matching, and Android 16+ Live Updates progress capsules; Mod Downloads uses an independent 3-layer native back stack; Simplified Chinese UI adds immersive dual-language Nexus translation.\n• Starter Spotlight Guide & Global Pack Progress: Added a Recommended Compatibility Plugins picker to onboarding (6 recommended + 2 optional) and a 6-step cross-tab spotlight tour (replayable under About); added a global top-level real-time progress overlay for mod backups, mod pack exports, and large backup restores.\n• Config Editor & Translation Preservation: String true/false fields render as switches with bilingual option labels; in-place mod upgrades preserve untracked manual Chinese i18n files; Compatibility Plugins adds 4-category filtering and RSS color warnings.\n• SMAPI 4.5.2.7 & Full Compatibility Plugins Update: Universal PC-to-Android IL rewriter and desktop shims boost PC mod compatibility; ships SDV-Radiance mobile optimizer v2.0.0, Virtual Joypad Enhancer v1.0.2 (with coexisting virtual mouse cursor), MobileModUiFix v1.3.8 (long-press emote customization), Shared v2.0.4, and 9 hardened plugins."
+        "changelog": "• Built-in Feedback Hub & Crash Recovery: Added an in-app feedback workflow with screenshot/log-bundle upload, following & community browsing, Markdown rendering, developer avatar replies, closed-report locking, optional email notifications, home unread reminders, and abnormal exit recovery cards; relay URL is now cloud-controlled via the online registry.\n• Enhanced Missing-Dependency Resolver: Added a 49-entry Stardew dependency catalog with smapi.io v4.0 lookup and Nexus search fallback, one-tap enable/download, resume auto-refresh, hardened IsRequired: false handling, and external-deletion pruning in Mod Downloads.\n• Streamlined Settings & Cloud Co-op Relays: Consolidated Settings into 2 groups / 5 entries (Backups & Storage, Network & Extensions, top-level Feedback); remote co-op public relays now come exclusively from the online registry with clearer diagnostics."
       }
     }
   },
   "smapi": {
-    "version": "4.5.2.7",
+    "version": "4.5.2.8-beta.1",
     "minGameVersion": "1.6.15.3",
-    "changelog": "SMAPI 4.5.2.7 正式版（基于上游 4.5.2，buildCode 9）：新增通用 PC→Android IL 重写管线（尾部可选默认参数补全、字段类型与属性桥接、反射/Harmony 构造兜底、NetVersion 值类型复制构造）与 ShopMenu/CraftingPage/OptionsElement/CollectionsPage/SkillsPage/Trinket/SaveGame 等桌面垫片；公开重写目标垫片类可见性；优化补丁重写器执行时机、消除启动存档归档与智能存档竞态并细分重写缓存指纹。",
-    "path": "smapi/smapi-core-4.5.2.7.zip",
-    "sizeBytes": 1425477,
-    "sha256": "4102a8bbdf27f797bfc66587fa584b0de1a95ceb0e2a852bae775ad9f0a8b97a",
-    "buildCode": 9,
+    "changelog": "SMAPI 4.5.2.8-beta.1（基于上游 4.5.2，buildCode 10）：新增 DialogueBox.transitionInitialized 同步补丁，修复安卓端 DialogueBox 未赋值该字段导致 FarmerPortraits 等 PC 头像模组不渲染的问题。",
+    "path": "beta/smapi/SMAPI-Android-4.5.2.8-beta.1.zip",
+    "sizeBytes": 1449436,
+    "sha256": "9a38192d0bbd1df575fd0b4609a70853689ab200130a9d11c9209f1d251e81f7",
+    "buildCode": 10,
     "i18n": {
       "zh_Hant": {
-        "changelog": "SMAPI 4.5.2.7 正式版（基於上游 4.5.2，buildCode 9）：新增通用 PC→Android IL 重寫管線（尾部可選預設參數補全、欄位型別與屬性橋接、反射／Harmony 建構子兜底、NetVersion 實值型別複製建構）與 ShopMenu／CraftingPage／OptionsElement／CollectionsPage／SkillsPage／Trinket／SaveGame 等桌面端墊片；公開重寫目標墊片類別可見性；最佳化補丁重寫器執行時機、消除啟動存檔歸檔與智慧存檔競態並細分重寫快取指紋。"
+        "changelog": "SMAPI 4.5.2.8-beta.1（基於上游 4.5.2，buildCode 10）：新增 DialogueBox.transitionInitialized 同步補丁，修復 Android 端 DialogueBox 未賦值該欄位導致 FarmerPortraits 等 PC 頭像模組不渲染的問題。"
       },
       "en": {
-        "changelog": "SMAPI 4.5.2.7 stable (upstream 4.5.2, buildCode 9): adds universal PC-to-Android IL rewrite rules (trailing default-parameter injection, field type/property bridging, reflection/Harmony constructor fallbacks, NetVersion copy constructor) and desktop shims for ShopMenu, CraftingPage, OptionsElement, CollectionsPage, SkillsPage, Trinket, SaveGame, GameWindow, and KeyboardInput; makes rewrite-target shims public; hardens plugin rewriter timing, save backup ordering, and rewrite cache fingerprinting."
+        "changelog": "SMAPI 4.5.2.8-beta.1 (upstream 4.5.2, buildCode 10): mirrors PC DialogueBox.transitionInitialized initialization on Android so PC portrait mods such as FarmerPortraits render properly."
       }
     }
   },
@@ -154,14 +154,14 @@
     {
       "id": "MobileModUiFix",
       "name": "Mod 界面触控与键盘适配",
-      "version": "1.3.8",
+      "version": "1.3.9",
       "description": "为第三方模组的搜索框和命名框补全软键盘，为缺少返回按钮的界面补上原生按钮，放大剧情跳过按钮，并修复部分模组在安卓端的绘图兼容问题。",
       "targetModId": "",
       "configEditor": "schema",
       "hotReload": false,
-      "path": "plugins/MobileModUiFix-1.3.8.zip",
-      "sizeBytes": 30128,
-      "sha256": "b4ac7eaf9ef06eea39bda059477f20044bc5c7fbc8245e8bd724fd039ef758b4",
+      "path": "beta/plugins/MobileModUiFix-1.3.9.zip",
+      "sizeBytes": 30606,
+      "sha256": "cdc5cc25fc95ac6d165fc5a10e32526e67ffad51cab87f73fb710ac82823ce64",
       "i18n": {
         "zh_Hant": {
           "name": "模組介面觸控與鍵盤支援",
@@ -668,11 +668,17 @@
     }
   ],
   "compat": {
-    "version": "2026.12.31.1",
-    "updatedAt": "2026-12-31T15:00:00Z",
+    "version": "2027.01.01.1",
+    "updatedAt": "2027-01-01T05:30:00Z",
     "ruleCount": 73,
     "path": "compat/mod-compat.json",
-    "sizeBytes": 35175,
-    "sha256": "60df1f2587716dcfb37280aad57ffb7c0fced8ce0c26394888d8d723bb8cd9ad"
+    "sizeBytes": 46314,
+    "sha256": "f13328de5510b40b9f359957e8de5cb78820f5b9e8faa566ee650ad7707c61dd"
+  },
+  "cloudConfig": {
+    "feedback": {
+      "relayUrl": "https://1593504472-jyufpu76ib.ap-hongkong.tencentscf.com",
+      "enabled": true
+    }
   }
 }
