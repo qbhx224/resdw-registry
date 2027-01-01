@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "channel": "beta",
   "license": "GPL-3.0-only",
-  "updatedAt": "2027-01-01T14:11:14Z",
+  "updatedAt": "2027-01-01T14:20:22Z",
   "mirrors": [
     {
       "id": "r2",
@@ -66,8 +66,8 @@
     "minGameVersion": "1.6.15.3",
     "changelog": "SMAPI 4.5.2.8-beta.1（基于上游 4.5.2，buildCode 10）：新增 DialogueBox.transitionInitialized 同步补丁，修复安卓端 DialogueBox 未赋值该字段导致 FarmerPortraits 等 PC 头像模组不渲染的问题。",
     "path": "beta/smapi/SMAPI-Android-4.5.2.8-beta.1.zip",
-    "sizeBytes": 1449436,
-    "sha256": "9a38192d0bbd1df575fd0b4609a70853689ab200130a9d11c9209f1d251e81f7",
+    "sizeBytes": 1449494,
+    "sha256": "91c116bddff3bef2f758ea7ef6636be63ba59f85857d3460ea19776ff21920cb",
     "buildCode": 10,
     "i18n": {
       "zh_Hant": {
@@ -672,8 +672,8 @@
     "updatedAt": "2027-01-01T05:30:00Z",
     "ruleCount": 73,
     "path": "compat/mod-compat.json",
-    "sizeBytes": 45235,
-    "sha256": "f7d2dff5de17c30987bd94d529f068141ebc11b64302fc8b8834b3f820804db3"
+    "sizeBytes": 46314,
+    "sha256": "f13328de5510b40b9f359957e8de5cb78820f5b9e8faa566ee650ad7707c61dd"
   },
   "cloudConfig": {
     "feedback": {
