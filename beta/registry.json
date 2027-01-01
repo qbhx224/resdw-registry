@@ -528,14 +528,14 @@
     {
       "id": "VirtualJoypadEnhancer",
       "name": "虚拟轮盘增强",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "description": "重制原版虚拟摇杆与 A/B 键：支持浮动/固定双模式、圆盘/8向十字外观、多指防断触、右 A 键 4 向指定方向与 360° 弹弓瞄准，并可智能识别附近目标自动切换工具。",
       "targetModId": "",
       "configEditor": "schema",
       "hotReload": true,
-      "path": "plugins/VirtualJoypadEnhancer-1.0.2.zip",
-      "sizeBytes": 23624,
-      "sha256": "e5ee6b0ab4c62635e52f0a9f569ff3c9bc82d01b05955487afed6ca9b12071ef",
+      "path": "plugins/VirtualJoypadEnhancer-1.0.3.zip",
+      "sizeBytes": 23806,
+      "sha256": "188180198edec6df280f81584b87a483701c1b4fd643ffb1c348ad65442af2b3",
       "i18n": {
         "zh_Hant": {
           "name": "虛擬輪盤增強",
