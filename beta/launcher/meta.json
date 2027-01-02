@@ -1,15 +1,15 @@
 {
-  "version": "1.0.3-beta.1",
-  "versionCode": 119,
-  "publishedAt": "2027-01-01",
-  "file": "resdw-launcher-1.0.3-beta.1.apk",
-  "changelog": "• 内置问题反馈中心与异常退出恢复：新增无需 GitHub 账号与代理的内置反馈闭环（支持截图与日志包上传、关注/社区浏览、Markdown 渲染、开发者头像回复、已解决禁评与 163 邮件进度通知），首页新增未读回复提醒与上次异常退出恢复卡片；接入在线云控配置支持免发版切换反馈中继。\n• 缺失前置模组一键补齐增强：内置 49 个高频星露谷前置目录并支持 smapi.io v4.0 在线查尾号与 Nexus 智能搜索兜底，一键启用已禁用前置或跳转内置浏览器下载，装完返回自动刷新；加固 IsRequired: false 非必要前置忽略；下载管理新增外部删除自动清理。\n• 设置页精简重构与联机云控：设置页收敛为「常规与功能 / 支持与关于」2 组 5 入口（合并「备份与存储」与「网络与扩展」，问题反馈外放一级）；异地联机公共节点改为完全走在线仓库云控分发并补齐无节点错误提示。",
+  "version": "1.0.3-beta.2",
+  "versionCode": 120,
+  "publishedAt": "2027-01-02",
+  "file": "resdw-launcher-1.0.3-beta.2.apk",
+  "changelog": "• 异地联机页重构与 IPv6 P2P 加速：按设置页风格重构为极简主页面 + 独立「中继节点」二级页，新增支持群消息智能提取的底部添加节点弹窗、删除二次确认与建房前高延迟提醒；EasyTier 自动开启 IPv6 UDP 监听提升国内 P2P 直连成功率，并加固后台保活服务稳定性。\n• 反馈对话与草稿体验升级：反馈详情升级为左右对话气泡与国内加速 GitHub 头像代理，严格区分开发者徽标，新增返回手势存/弃草稿弹窗，并完成反馈中继服务鉴权与防刷安全加固。\n• AI 配置与备份存储重构：AI 日志诊断升级为独立整页并内置主流服务商分步引导；「备份与存储」重构为双 Tab 与分项占用条形图，修复模组备份大小统计并新增清缓存二次确认；诊断包支持目录隔离与超 3 MB 自动精简重打。",
   "i18n": {
     "zh_Hant": {
-      "changelog": "• 內建問題回饋中心與異常退出還原：新增無需 GitHub 帳號與代理的內建回饋閉環（支援截圖與日誌包上傳、關注/社群瀏覽、Markdown 渲染、開發者頭像回覆、已解決禁評與郵件進度通知），首頁新增未讀回覆提醒與上次異常退出還原卡片；接入線上雲控設定支援免發版切換回饋中繼。\n• 缺失前置模組一鍵補齊增強：內建 49 個高頻星露谷前置目錄並支援 smapi.io v4.0 線上查尾號與 Nexus 智慧搜尋兜底，一鍵啟用已停用前置或跳轉內建瀏覽器下載，裝完返回自動重新整理；加固 IsRequired: false 非必要前置忽略；下載管理新增外部刪除自動清理。\n• 設定頁精簡重構與連線雲控：設定頁收斂為「一般與功能 / 支援與關於」2 組 5 入口（合併「備份與儲存」與「網路與擴充」，問題回饋外放一級）；遠端連線公共節點改為完全走線上倉庫雲控分發並補齊無節點錯誤提示。"
+      "changelog": "• 異地連線頁重構與 IPv6 P2P 加速：依設定頁風格重構為極簡主頁面 + 獨立「中繼節點」二級頁，新增支援群組訊息智慧擷取的底部新增節點彈窗、移除二次確認與建房前高延遲提醒；EasyTier 自動開啟 IPv6 UDP 監聽提升 P2P 直連成功率，並加固背景保活服務穩定性。\n• 回饋對話與草稿體驗升級：回饋詳情升級為左右對話氣泡與加速 GitHub 頭像代理，嚴格區分開發者徽章，新增返回手勢存/棄草稿彈窗，並完成回饋中繼服務驗證與防濫用安全加固。\n• AI 設定與備份儲存重構：AI 日誌診斷升級為獨立整頁並內建主流服務商分步引導；「備份與儲存」重構為雙分頁與分項佔用條形圖，修正模組備份大小統計並新增清快取二次確認；診斷包支援目錄隔離與超 3 MB 自動精簡重打。"
     },
     "en": {
-      "changelog": "• Built-in Feedback Hub & Crash Recovery: Added an in-app feedback workflow with screenshot/log-bundle upload, following & community browsing, Markdown rendering, developer avatar replies, closed-report locking, optional email notifications, home unread reminders, and abnormal exit recovery cards; relay URL is now cloud-controlled via the online registry.\n• Enhanced Missing-Dependency Resolver: Added a 49-entry Stardew dependency catalog with smapi.io v4.0 lookup and Nexus search fallback, one-tap enable/download, resume auto-refresh, hardened IsRequired: false handling, and external-deletion pruning in Mod Downloads.\n• Streamlined Settings & Cloud Co-op Relays: Consolidated Settings into 2 groups / 5 entries (Backups & Storage, Network & Extensions, top-level Feedback); remote co-op public relays now come exclusively from the online registry with clearer diagnostics."
+      "changelog": "• Redesigned Remote Co-op & IPv6 P2P: Streamlined the Co-op home into a clean main screen + dedicated Relay Nodes subpage with a smart Add Node sheet, delete confirmation, and pre-launch high-latency warning; enabled EasyTier IPv6 UDP listeners for better P2P success and hardened the foreground keep-alive service.\n• Feedback Chat & Draft Polish: Upgraded feedback threads to left/right chat bubbles with proxied GitHub avatars, strict developer badges, back-gesture save/discard draft prompts, and fail-closed relay security hardening.\n• AI Setup & Storage Visualization: Replaced the cramped AI sheet with a full guided AiConfigPage; redesigned Backups & Storage into two tabs with visual storage breakdown, accurate backup sizing, and clear-cache confirmation; added isolated diagnostic exports with automatic compact fallback."
     }
   }
 }
